@@ -1,5 +1,5 @@
 {
- "generado_utc": "2026-11-29 07:59 UTC",
+ "generado_utc": "2026-11-29 19:38 UTC",
  "rango": {
   "desde": "2026-11-01",
   "hasta": "2026-11-30",
@@ -21,8 +21,8 @@
    "etapa_contada": "CERRADO GANADO",
    "negocios_contados": 22,
    "otras_etapas_con_fecha_en_el_mes": {},
-   "valor_contado": 36863000.0,
-   "ingreso_bitrix_de_esos_negocios": 36863000.0
+   "valor_contado": 37237000.0,
+   "ingreso_bitrix_de_esos_negocios": 37237000.0
   },
   "4": {
    "tipo_venta": "IFT",
@@ -606,8 +606,8 @@
    },
    "Empresarial": {
     "negocios": 2,
-    "valor_contado": 13058200.0,
-    "ingreso_bitrix": 13058200.0
+    "valor_contado": 13432200.0,
+    "ingreso_bitrix": 13432200.0
    }
   },
   "Bienvenida Lopez Hurtado": {
