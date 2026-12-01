@@ -1,4 +1,13 @@
 {
- "corrida_mes": "2026-11",
- "negocios": []
+ "corrida_mes": "2026-12",
+ "negocios": [
+  {
+   "negocio": "39382",
+   "asesor": "Maria Jose Garcia Guaman",
+   "mes_facturacion": "2026-11",
+   "fecha_facturacion": "2026-11-26",
+   "valor": 452700.0,
+   "decision": "ya contada en su mes (mismo ID de negocio)"
+  }
+ ]
 }
