@@ -1,5 +1,5 @@
 {
- "generado_utc": "2026-12-01 15:03 UTC",
+ "generado_utc": "2026-12-01 16:38 UTC",
  "rango": {
   "desde": "2026-12-01",
   "hasta": "2026-12-31",
@@ -45,7 +45,34 @@
  "valor_distinto": [],
  "valor_por_ingreso": [],
  "cantidades_raras": [],
- "no_ganados_del_mes": [],
+ "no_ganados_del_mes": [
+  {
+   "id": "39926",
+   "pipeline": "VENTA EMPRESARIAL",
+   "etapa": "IDENTIFICACIÓN NECESIDADES",
+   "asesor": "Oriana Yadith Felizzola Ortega",
+   "fecha_facturacion": null,
+   "fecha_cierre": "2026-12-01",
+   "fecha_creacion": "2026-12-01",
+   "semantica": "P",
+   "ingreso": 3160480.0,
+   "titulo": "AQUAMAG SA ESP (39926)",
+   "motivo": "No esta en la etapa ganada"
+  },
+  {
+   "id": "39930",
+   "pipeline": "VENTA EMPRESARIAL",
+   "etapa": "IDENTIFICACIÓN NECESIDADES",
+   "asesor": "Oriana Yadith Felizzola Ortega",
+   "fecha_facturacion": null,
+   "fecha_cierre": "2026-12-01",
+   "fecha_creacion": "2026-12-01",
+   "semantica": "P",
+   "ingreso": 1196384.0,
+   "titulo": "AGUAS DE ARACATACA SA ESP (39930)",
+   "motivo": "No esta en la etapa ganada"
+  }
+ ],
  "por_asesor": {},
  "batch_fallidos": 0,
  "batch_fallidos_detalle": [],
