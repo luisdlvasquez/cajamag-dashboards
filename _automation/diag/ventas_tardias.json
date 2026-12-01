@@ -8,6 +8,22 @@
    "fecha_facturacion": "2026-11-26",
    "valor": 452700.0,
    "decision": "ya contada en su mes (mismo ID de negocio)"
+  },
+  {
+   "negocio": "39975",
+   "asesor": "Holman Marin Romero",
+   "mes_facturacion": "2026-11",
+   "fecha_facturacion": "2026-11-30",
+   "valor": 2585000.0,
+   "decision": "ya contada en su mes (mismo ID de negocio)"
+  },
+  {
+   "negocio": "39985",
+   "asesor": "Holman Marin Romero",
+   "mes_facturacion": "2026-11",
+   "fecha_facturacion": "2026-11-30",
+   "valor": 560000.0,
+   "decision": "ya contada en su mes (mismo ID de negocio)"
   }
  ]
 }
