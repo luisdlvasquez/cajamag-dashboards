@@ -1,16 +1,16 @@
-# Cuadre de ventas 2026-12 (corrida 2026-12-02 09:30 UTC)
+# Cuadre de ventas 2026-12 (corrida 2026-12-02 18:49 UTC)
 
 Rango: 2026-12-01 a 2026-12-31. Se cuentan los negocios en la etapa ganada de cada pipeline de ventas con Fecha de facturacion dentro del rango.
 
 ## Alertas (lo primero que hay que revisar si Operaciones reporta diferencias)
-- **Ganados en el mes con Fecha de facturacion vacia o de otro mes: 3 negocios, $3.597.700**
+- **Ganados en el mes con Fecha de facturacion vacia o de otro mes: 4 negocios, $5.946.700**
 
 Posibles ventas no contadas, por asesor (revisar con Operaciones):
-- Holman Marin Romero: $3.145.000
+- Holman Marin Romero: $5.494.000
 - Maria Jose Garcia Guaman: $452.700
 
 ## Totales contados por pipeline
-- Individual (pipeline 2, etapa CERRADO GANADO): 4 negocios, $643.800
+- Individual (pipeline 2, etapa CERRADO GANADO): 5 negocios, $1.899.600
 - Empresarial (pipeline 1, etapa CERRADO GANADO): 0 negocios, $0
 - IFT (pipeline 4, etapa CERRADO MATRICULARO): 0 negocios, $0
 
@@ -18,13 +18,15 @@ Posibles ventas no contadas, por asesor (revisar con Operaciones):
 | Asesor | Tipo | Negocios | Contado | Ingreso Bitrix |
 |---|---|---:|---:|---:|
 | Karen Liseth Cantillo De la Cruz | Individual | 3 | $311.800 | $311.800 |
+| Maria Jose Garcia Guaman | Individual | 1 | $1.255.800 | $1.255.800 |
 | Oriana Yadith Felizzola Ortega | Individual | 1 | $332.000 | $332.000 |
 
-## Ganados este mes que NO se cuentan por la Fecha de facturacion (3)
+## Ganados este mes que NO se cuentan por la Fecha de facturacion (4)
 | ID | Asesor | Pipeline | Etapa | F. creacion | F. facturacion | F. cierre | Ingreso | Detalle |
 |---|---|---|---|---|---|---|---:|---|
 | 39975 | Holman Marin Romero | VENTA EMPRESARIAL | CERRADO GANADO | 2026-12-01 | 2026-11-30 | 2026-12-01 | $2.585.000 | Fecha de facturacion 2026-11-30 fuera del mes (cerrado 2026-12-01) |
 | 39985 | Holman Marin Romero | VENTA EMPRESARIAL | CERRADO GANADO | 2026-12-01 | 2026-11-30 | 2026-12-01 | $560.000 | Fecha de facturacion 2026-11-30 fuera del mes (cerrado 2026-12-01) |
+| 40116 | Holman Marin Romero | VENTA EMPRESARIAL | CERRADO GANADO | 2026-12-02 | 2026-11-30 | 2026-12-02 | $2.349.000 | Fecha de facturacion 2026-11-30 fuera del mes (cerrado 2026-12-02) |
 | 39382 | Maria Jose Garcia Guaman | VENTA INDIVIDUAL | CERRADO GANADO | 2026-11-27 | 2026-11-26 | 2026-12-01 | $452.700 | Fecha de facturacion 2026-11-26 fuera del mes (cerrado 2026-12-01) |
 
 ## Con Fecha de facturacion en el mes pero en otra etapa exitosa (0)
@@ -42,7 +44,7 @@ Ninguno.
 ## Lineas con precio/cantidad sospechosos (0)
 Ninguno.
 
-## Negocios creados o cerrados en el mes que NO estan ganados (abiertos o perdidos, con valor) (5)
+## Negocios creados o cerrados en el mes que NO estan ganados (abiertos o perdidos, con valor) (6)
 | ID | Asesor | Pipeline | Etapa | F. creacion | F. facturacion | F. cierre | Ingreso | Detalle |
 |---|---|---|---|---|---|---|---:|---|
 | 24745 | Bienvenida Lopez Hurtado | VENTA EMPRESARIAL | CERRADO PERDIDO | 2026-06-30 | - | 2026-12-01 | $3.161.800 | No esta en la etapa ganada |
@@ -50,6 +52,7 @@ Ninguno.
 | 40072 | Bienvenida Lopez Hurtado | VENTA EMPRESARIAL | CERRADO PERDIDO | 2026-12-01 | - | 2026-12-01 | $4.863.000 | No esta en la etapa ganada |
 | 39926 | Oriana Yadith Felizzola Ortega | VENTA EMPRESARIAL | IDENTIFICACIÓN NECESIDADES | 2026-12-01 | - | 2026-12-01 | $3.160.480 | No esta en la etapa ganada |
 | 39930 | Oriana Yadith Felizzola Ortega | VENTA EMPRESARIAL | IDENTIFICACIÓN NECESIDADES | 2026-12-01 | - | 2026-12-01 | $1.196.384 | No esta en la etapa ganada |
+| 40169 | Victoria Manjarres Jimenez | IFT | ASIGNACIÓN | 2026-12-02 | - | 2026-12-09 | $38.000 | No esta en la etapa ganada |
 
 ## Revision puntual de negocios (1)
 | ID | Asesor | Pipeline | Etapa | F. creacion | F. facturacion | F. cierre | Ingreso | Detalle |
@@ -57,33 +60,33 @@ Ninguno.
 | 30843 | Maria Jose Garcia Guaman | VENTA INDIVIDUAL | CERRADO GANADO | 2026-09-01 | 2026-09-01 | 2026-09-01 | $7.092.700 | Revision puntual [cat 2, stage C2:WON, fact. cruda '2026-08-31T19:00:00-05:00'] |
 
 ## Campos de servicio en Bitrix (cuantas ventas contadas los traen llenos)
-- Fecha de prestación del servicio (UF_CRM_1679953828661, tipo date, multiple=False, 0 opciones): Individual: 3/4
+- Fecha de prestación del servicio (UF_CRM_1679953828661, tipo date, multiple=False, 0 opciones): Individual: 3/5
     - crudo '2026-11-30T19:00:00-05:00' -> '2026-11-30T19:00:00-05:00'
     - crudo '2026-11-30T19:00:00-05:00' -> '2026-11-30T19:00:00-05:00'
     - crudo '2026-11-30T19:00:00-05:00' -> '2026-11-30T19:00:00-05:00'
-- Servicios a utilizar (UF_CRM_1681146110054, tipo enumeration, multiple=True, 18 opciones): Individual: 4/4
+- Servicios a utilizar (UF_CRM_1681146110054, tipo enumeration, multiple=True, 18 opciones): Individual: 4/5
     - crudo [97] -> 'Recreación'
     - crudo [97] -> 'Recreación'
     - crudo [97] -> 'Recreación'
-- Servicios a cotizar (UF_CRM_1681146530307, tipo enumeration, multiple=True, 28 opciones): Individual: 0/4
-- Lugar de prestación del servicio (UF_CRM_1681147127230, tipo string, multiple=False, 0 opciones): Individual: 0/4
-- Orden de servicio (UF_CRM_1681148244917, tipo file, multiple=False, 0 opciones): Individual: 0/4
-- Cotización servicio (UF_CRM_1698765695579, tipo file, multiple=False, 0 opciones): Individual: 0/4
-- Servicios (UF_CRM_1743799505479, tipo enumeration, multiple=True, 7 opciones): Individual: 0/4
-- Presentación portafolio de servicios (UF_CRM_1746571632920, tipo double, multiple=False, 0 opciones): Individual: 0/4
-- Feria de servicios (UF_CRM_1746571663870, tipo double, multiple=False, 0 opciones): Individual: 0/4
-- Charla de servicios (UF_CRM_1746571681662, tipo double, multiple=False, 0 opciones): Individual: 0/4
-- Servicio o área solicitante (UF_CRM_68B71BBA2BFC7, tipo enumeration, multiple=False, 13 opciones): Individual: 0/4
-- En cumplimiento de la Ley 1581 de 2012, autorizo que la información suministrada sea utilizada por Cajamag para realizar inscripción a su Agencia de Empleo y promoción de los servicios y actividades de la Caja.                                  (UF_CRM_1757437583566, tipo enumeration, multiple=False, 2 opciones): Individual: 0/4
-- Fecha orden de servicio (UF_CRM_1759868249553, tipo date, multiple=False, 0 opciones): Individual: 0/4
-- Orden de Servicio (UF_CRM_1759868270967, tipo file, multiple=False, 0 opciones): Individual: 0/4
-- Aprobación Servicios Sociales (P) (UF_CRM_1774136849, tipo boolean, multiple=False, 0 opciones): Individual: 4/4
+- Servicios a cotizar (UF_CRM_1681146530307, tipo enumeration, multiple=True, 28 opciones): Individual: 0/5
+- Lugar de prestación del servicio (UF_CRM_1681147127230, tipo string, multiple=False, 0 opciones): Individual: 0/5
+- Orden de servicio (UF_CRM_1681148244917, tipo file, multiple=False, 0 opciones): Individual: 0/5
+- Cotización servicio (UF_CRM_1698765695579, tipo file, multiple=False, 0 opciones): Individual: 0/5
+- Servicios (UF_CRM_1743799505479, tipo enumeration, multiple=True, 7 opciones): Individual: 0/5
+- Presentación portafolio de servicios (UF_CRM_1746571632920, tipo double, multiple=False, 0 opciones): Individual: 0/5
+- Feria de servicios (UF_CRM_1746571663870, tipo double, multiple=False, 0 opciones): Individual: 0/5
+- Charla de servicios (UF_CRM_1746571681662, tipo double, multiple=False, 0 opciones): Individual: 0/5
+- Servicio o área solicitante (UF_CRM_68B71BBA2BFC7, tipo enumeration, multiple=False, 13 opciones): Individual: 0/5
+- En cumplimiento de la Ley 1581 de 2012, autorizo que la información suministrada sea utilizada por Cajamag para realizar inscripción a su Agencia de Empleo y promoción de los servicios y actividades de la Caja.                                  (UF_CRM_1757437583566, tipo enumeration, multiple=False, 2 opciones): Individual: 0/5
+- Fecha orden de servicio (UF_CRM_1759868249553, tipo date, multiple=False, 0 opciones): Individual: 0/5
+- Orden de Servicio (UF_CRM_1759868270967, tipo file, multiple=False, 0 opciones): Individual: 0/5
+- Aprobación Servicios Sociales (P) (UF_CRM_1774136849, tipo boolean, multiple=False, 0 opciones): Individual: 5/5
     - crudo '0' -> '0'
     - crudo '0' -> '0'
     - crudo '0' -> '0'
-- Fecha sugerida por el servicio para iniciar la promoción (p) (UF_CRM_1775067706043, tipo date, multiple=False, 0 opciones): Individual: 0/4
-- Fecha de visto bueno del servicio (p) (UF_CRM_1776784114702, tipo date, multiple=False, 0 opciones): Individual: 0/4
-- Fecha sugerida por el servicio para iniciar promoción  (UF_CRM_1783756151828, tipo date, multiple=False, 0 opciones): Individual: 0/4
+- Fecha sugerida por el servicio para iniciar la promoción (p) (UF_CRM_1775067706043, tipo date, multiple=False, 0 opciones): Individual: 0/5
+- Fecha de visto bueno del servicio (p) (UF_CRM_1776784114702, tipo date, multiple=False, 0 opciones): Individual: 0/5
+- Fecha sugerida por el servicio para iniciar promoción  (UF_CRM_1783756151828, tipo date, multiple=False, 0 opciones): Individual: 0/5
 
 ## Ventas contadas por seccion del catalogo de productos de Bitrix
 Sin datos (las lineas no traen producto del catalogo).
