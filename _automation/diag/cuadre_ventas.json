@@ -1,5 +1,5 @@
 {
- "generado_utc": "2026-12-02 19:11 UTC",
+ "generado_utc": "2026-12-02 22:03 UTC",
  "rango": {
   "desde": "2026-12-01",
   "hasta": "2026-12-31",
@@ -9,10 +9,10 @@
   "2": {
    "tipo_venta": "Individual",
    "etapa_contada": "CERRADO GANADO",
-   "negocios_contados": 4,
+   "negocios_contados": 5,
    "otras_etapas_con_fecha_en_el_mes": {},
-   "valor_contado": 643800.0,
-   "ingreso_bitrix_de_esos_negocios": 643800.0
+   "valor_contado": 2410300.0,
+   "ingreso_bitrix_de_esos_negocios": 2410300.0
   },
   "1": {
    "tipo_venta": "Empresarial",
@@ -23,8 +23,10 @@
   "4": {
    "tipo_venta": "IFT",
    "etapa_contada": "CERRADO MATRICULARO",
-   "negocios_contados": 0,
-   "otras_etapas_con_fecha_en_el_mes": {}
+   "negocios_contados": 1,
+   "otras_etapas_con_fecha_en_el_mes": {},
+   "valor_contado": 38000.0,
+   "ingreso_bitrix_de_esos_negocios": 38000.0
   }
  },
  "fuera_por_fecha": [
@@ -190,19 +192,6 @@
    "ingreso": 4863000.0,
    "titulo": "BANCO DE BOGOTA S.A. (40072)",
    "motivo": "No esta en la etapa ganada"
-  },
-  {
-   "id": "40169",
-   "pipeline": "IFT",
-   "etapa": "ASIGNACIÓN",
-   "asesor": "Victoria Manjarres Jimenez",
-   "fecha_facturacion": null,
-   "fecha_cierre": "2026-12-09",
-   "fecha_creacion": "2026-12-02",
-   "semantica": "P",
-   "ingreso": 38000.0,
-   "titulo": "Negociación #40169",
-   "motivo": "No esta en la etapa ganada"
   }
  ],
  "por_asesor": {
@@ -218,6 +207,20 @@
     "negocios": 3,
     "valor_contado": 311800.0,
     "ingreso_bitrix": 311800.0
+   }
+  },
+  "Maria Jose Garcia Guaman": {
+   "Individual": {
+    "negocios": 1,
+    "valor_contado": 1766500.0,
+    "ingreso_bitrix": 1766500.0
+   }
+  },
+  "Victoria Manjarres Jimenez": {
+   "IFT": {
+    "negocios": 1,
+    "valor_contado": 38000.0,
+    "ingreso_bitrix": 38000.0
    }
   }
  },
@@ -251,8 +254,12 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 4,
+     "ventas": 5,
      "con_valor": 3
+    },
+    "IFT": {
+     "ventas": 1,
+     "con_valor": 0
     }
    },
    "ejemplos": [
@@ -277,8 +284,12 @@
    "opciones_en_lista": 18,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 4,
-     "con_valor": 4
+     "ventas": 5,
+     "con_valor": 5
+    },
+    "IFT": {
+     "ventas": 1,
+     "con_valor": 0
     }
    },
    "ejemplos": [
@@ -305,6 +316,12 @@
       7439
      ],
      "texto": "CFM"
+    },
+    {
+     "crudo": [
+      99
+     ],
+     "texto": "Teyuna"
     }
    ]
   },
@@ -315,7 +332,11 @@
    "opciones_en_lista": 28,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 4,
+     "ventas": 5,
+     "con_valor": 0
+    },
+    "IFT": {
+     "ventas": 1,
      "con_valor": 0
     }
    },
@@ -328,7 +349,11 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 4,
+     "ventas": 5,
+     "con_valor": 0
+    },
+    "IFT": {
+     "ventas": 1,
      "con_valor": 0
     }
    },
@@ -341,7 +366,11 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 4,
+     "ventas": 5,
+     "con_valor": 0
+    },
+    "IFT": {
+     "ventas": 1,
      "con_valor": 0
     }
    },
@@ -354,7 +383,11 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 4,
+     "ventas": 5,
+     "con_valor": 0
+    },
+    "IFT": {
+     "ventas": 1,
      "con_valor": 0
     }
    },
@@ -367,7 +400,11 @@
    "opciones_en_lista": 7,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 4,
+     "ventas": 5,
+     "con_valor": 0
+    },
+    "IFT": {
+     "ventas": 1,
      "con_valor": 0
     }
    },
@@ -380,7 +417,11 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 4,
+     "ventas": 5,
+     "con_valor": 0
+    },
+    "IFT": {
+     "ventas": 1,
      "con_valor": 0
     }
    },
@@ -393,7 +434,11 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 4,
+     "ventas": 5,
+     "con_valor": 0
+    },
+    "IFT": {
+     "ventas": 1,
      "con_valor": 0
     }
    },
@@ -406,7 +451,11 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 4,
+     "ventas": 5,
+     "con_valor": 0
+    },
+    "IFT": {
+     "ventas": 1,
      "con_valor": 0
     }
    },
@@ -419,7 +468,11 @@
    "opciones_en_lista": 13,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 4,
+     "ventas": 5,
+     "con_valor": 0
+    },
+    "IFT": {
+     "ventas": 1,
      "con_valor": 0
     }
    },
@@ -432,7 +485,11 @@
    "opciones_en_lista": 2,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 4,
+     "ventas": 5,
+     "con_valor": 0
+    },
+    "IFT": {
+     "ventas": 1,
      "con_valor": 0
     }
    },
@@ -445,7 +502,11 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 4,
+     "ventas": 5,
+     "con_valor": 0
+    },
+    "IFT": {
+     "ventas": 1,
      "con_valor": 0
     }
    },
@@ -458,7 +519,11 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 4,
+     "ventas": 5,
+     "con_valor": 0
+    },
+    "IFT": {
+     "ventas": 1,
      "con_valor": 0
     }
    },
@@ -471,11 +536,23 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 4,
-     "con_valor": 4
+     "ventas": 5,
+     "con_valor": 5
+    },
+    "IFT": {
+     "ventas": 1,
+     "con_valor": 1
     }
    },
    "ejemplos": [
+    {
+     "crudo": "0",
+     "texto": "0"
+    },
+    {
+     "crudo": "0",
+     "texto": "0"
+    },
     {
      "crudo": "0",
      "texto": "0"
@@ -501,7 +578,11 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 4,
+     "ventas": 5,
+     "con_valor": 0
+    },
+    "IFT": {
+     "ventas": 1,
      "con_valor": 0
     }
    },
@@ -514,7 +595,11 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 4,
+     "ventas": 5,
+     "con_valor": 0
+    },
+    "IFT": {
+     "ventas": 1,
      "con_valor": 0
     }
    },
@@ -527,7 +612,11 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 4,
+     "ventas": 5,
+     "con_valor": 0
+    },
+    "IFT": {
+     "ventas": 1,
      "con_valor": 0
     }
    },
