@@ -1,5 +1,5 @@
 {
- "generado_utc": "2026-12-02 18:49 UTC",
+ "generado_utc": "2026-12-02 19:11 UTC",
  "rango": {
   "desde": "2026-12-01",
   "hasta": "2026-12-31",
@@ -9,10 +9,10 @@
   "2": {
    "tipo_venta": "Individual",
    "etapa_contada": "CERRADO GANADO",
-   "negocios_contados": 5,
+   "negocios_contados": 4,
    "otras_etapas_con_fecha_en_el_mes": {},
-   "valor_contado": 1899600.0,
-   "ingreso_bitrix_de_esos_negocios": 1899600.0
+   "valor_contado": 643800.0,
+   "ingreso_bitrix_de_esos_negocios": 643800.0
   },
   "1": {
    "tipo_venta": "Empresarial",
@@ -40,6 +40,45 @@
    "ingreso": 452700.0,
    "titulo": " (39382)",
    "motivo": "Fecha de facturacion 2026-11-26 fuera del mes (cerrado 2026-12-01)"
+  },
+  {
+   "id": "40178",
+   "pipeline": "VENTA INDIVIDUAL",
+   "etapa": "CERRADO GANADO",
+   "asesor": "Maria Jose Garcia Guaman",
+   "fecha_facturacion": "2026-11-30",
+   "fecha_cierre": "2026-12-02",
+   "fecha_creacion": "2026-12-02",
+   "semantica": "S",
+   "ingreso": 1255800.0,
+   "titulo": " (40178)",
+   "motivo": "Fecha de facturacion 2026-11-30 fuera del mes (cerrado 2026-12-02)"
+  },
+  {
+   "id": "40180",
+   "pipeline": "VENTA INDIVIDUAL",
+   "etapa": "CERRADO GANADO",
+   "asesor": "Maria Jose Garcia Guaman",
+   "fecha_facturacion": "2026-11-30",
+   "fecha_cierre": "2026-12-02",
+   "fecha_creacion": "2026-12-02",
+   "semantica": "S",
+   "ingreso": 2782200.0,
+   "titulo": " (40180)",
+   "motivo": "Fecha de facturacion 2026-11-30 fuera del mes (cerrado 2026-12-02)"
+  },
+  {
+   "id": "40181",
+   "pipeline": "VENTA INDIVIDUAL",
+   "etapa": "CERRADO GANADO",
+   "asesor": "Maria Jose Garcia Guaman",
+   "fecha_facturacion": "2026-11-30",
+   "fecha_cierre": "2026-12-02",
+   "fecha_creacion": "2026-12-02",
+   "semantica": "S",
+   "ingreso": 2511600.0,
+   "titulo": " (40181)",
+   "motivo": "Fecha de facturacion 2026-11-30 fuera del mes (cerrado 2026-12-02)"
   },
   {
    "id": "39975",
@@ -180,13 +219,6 @@
     "valor_contado": 311800.0,
     "ingreso_bitrix": 311800.0
    }
-  },
-  "Maria Jose Garcia Guaman": {
-   "Individual": {
-    "negocios": 1,
-    "valor_contado": 1255800.0,
-    "ingreso_bitrix": 1255800.0
-   }
   }
  },
  "batch_fallidos": 0,
@@ -219,7 +251,7 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 5,
+     "ventas": 4,
      "con_valor": 3
     }
    },
@@ -245,7 +277,7 @@
    "opciones_en_lista": 18,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 5,
+     "ventas": 4,
      "con_valor": 4
     }
    },
@@ -283,7 +315,7 @@
    "opciones_en_lista": 28,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 5,
+     "ventas": 4,
      "con_valor": 0
     }
    },
@@ -296,7 +328,7 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 5,
+     "ventas": 4,
      "con_valor": 0
     }
    },
@@ -309,7 +341,7 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 5,
+     "ventas": 4,
      "con_valor": 0
     }
    },
@@ -322,7 +354,7 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 5,
+     "ventas": 4,
      "con_valor": 0
     }
    },
@@ -335,7 +367,7 @@
    "opciones_en_lista": 7,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 5,
+     "ventas": 4,
      "con_valor": 0
     }
    },
@@ -348,7 +380,7 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 5,
+     "ventas": 4,
      "con_valor": 0
     }
    },
@@ -361,7 +393,7 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 5,
+     "ventas": 4,
      "con_valor": 0
     }
    },
@@ -374,7 +406,7 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 5,
+     "ventas": 4,
      "con_valor": 0
     }
    },
@@ -387,7 +419,7 @@
    "opciones_en_lista": 13,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 5,
+     "ventas": 4,
      "con_valor": 0
     }
    },
@@ -400,7 +432,7 @@
    "opciones_en_lista": 2,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 5,
+     "ventas": 4,
      "con_valor": 0
     }
    },
@@ -413,7 +445,7 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 5,
+     "ventas": 4,
      "con_valor": 0
     }
    },
@@ -426,7 +458,7 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 5,
+     "ventas": 4,
      "con_valor": 0
     }
    },
@@ -439,15 +471,11 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 5,
-     "con_valor": 5
+     "ventas": 4,
+     "con_valor": 4
     }
    },
    "ejemplos": [
-    {
-     "crudo": "0",
-     "texto": "0"
-    },
     {
      "crudo": "0",
      "texto": "0"
@@ -473,7 +501,7 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 5,
+     "ventas": 4,
      "con_valor": 0
     }
    },
@@ -486,7 +514,7 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 5,
+     "ventas": 4,
      "con_valor": 0
     }
    },
@@ -499,7 +527,7 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 5,
+     "ventas": 4,
      "con_valor": 0
     }
    },
