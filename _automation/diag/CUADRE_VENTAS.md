@@ -1,4 +1,4 @@
-# Cuadre de ventas 2026-12 (corrida 2026-12-04 01:30 UTC)
+# Cuadre de ventas 2026-12 (corrida 2026-12-04 08:47 UTC)
 
 Rango: 2026-12-01 a 2026-12-31. Se cuentan los negocios en la etapa ganada de cada pipeline de ventas con Fecha de facturacion dentro del rango.
 
