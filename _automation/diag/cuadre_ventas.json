@@ -1,5 +1,5 @@
 {
- "generado_utc": "2026-12-04 13:41 UTC",
+ "generado_utc": "2026-12-04 19:59 UTC",
  "rango": {
   "desde": "2026-12-01",
   "hasta": "2026-12-31",
@@ -9,18 +9,18 @@
   "2": {
    "tipo_venta": "Individual",
    "etapa_contada": "CERRADO GANADO",
-   "negocios_contados": 9,
+   "negocios_contados": 16,
    "otras_etapas_con_fecha_en_el_mes": {},
-   "valor_contado": 2747900.0,
-   "ingreso_bitrix_de_esos_negocios": 2747900.0
+   "valor_contado": 3592500.0,
+   "ingreso_bitrix_de_esos_negocios": 3592500.0
   },
   "1": {
    "tipo_venta": "Empresarial",
    "etapa_contada": "CERRADO GANADO",
-   "negocios_contados": 1,
+   "negocios_contados": 2,
    "otras_etapas_con_fecha_en_el_mes": {},
-   "valor_contado": 226400.0,
-   "ingreso_bitrix_de_esos_negocios": 226400.0
+   "valor_contado": 6926400.0,
+   "ingreso_bitrix_de_esos_negocios": 6926400.0
   },
   "4": {
    "tipo_venta": "IFT",
@@ -32,6 +32,279 @@
   }
  },
  "fuera_por_fecha": [
+  {
+   "id": "12835",
+   "pipeline": "VENTA INDIVIDUAL",
+   "etapa": "CERRADO GANADO",
+   "asesor": "Martha Cabrera Montes",
+   "fecha_facturacion": "2026-10-03",
+   "fecha_cierre": "2026-12-04",
+   "fecha_creacion": "2025-10-08",
+   "semantica": "S",
+   "ingreso": 50000.0,
+   "titulo": " (12835)",
+   "motivo": "Fecha de facturacion 2026-10-03 fuera del mes (cerrado 2026-12-04)"
+  },
+  {
+   "id": "18978",
+   "pipeline": "VENTA INDIVIDUAL",
+   "etapa": "CERRADO GANADO",
+   "asesor": "Martha Cabrera Montes",
+   "fecha_facturacion": "2026-03-03",
+   "fecha_cierre": "2026-12-04",
+   "fecha_creacion": "2026-03-15",
+   "semantica": "S",
+   "ingreso": 216000.0,
+   "titulo": " (18978)",
+   "motivo": "Fecha de facturacion 2026-03-03 fuera del mes (cerrado 2026-12-04)"
+  },
+  {
+   "id": "18980",
+   "pipeline": "VENTA INDIVIDUAL",
+   "etapa": "CERRADO GANADO",
+   "asesor": "Martha Cabrera Montes",
+   "fecha_facturacion": "2026-03-02",
+   "fecha_cierre": "2026-12-04",
+   "fecha_creacion": "2026-03-15",
+   "semantica": "S",
+   "ingreso": 174000.0,
+   "titulo": " (18980)",
+   "motivo": "Fecha de facturacion 2026-03-02 fuera del mes (cerrado 2026-12-04)"
+  },
+  {
+   "id": "18981",
+   "pipeline": "VENTA INDIVIDUAL",
+   "etapa": "CERRADO GANADO",
+   "asesor": "Martha Cabrera Montes",
+   "fecha_facturacion": "2026-03-02",
+   "fecha_cierre": "2026-12-04",
+   "fecha_creacion": "2026-03-15",
+   "semantica": "S",
+   "ingreso": 348000.0,
+   "titulo": " (18981)",
+   "motivo": "Fecha de facturacion 2026-03-02 fuera del mes (cerrado 2026-12-04)"
+  },
+  {
+   "id": "24067",
+   "pipeline": "VENTA INDIVIDUAL",
+   "etapa": "CERRADO GANADO",
+   "asesor": "Martha Cabrera Montes",
+   "fecha_facturacion": "2026-06-29",
+   "fecha_cierre": "2026-12-04",
+   "fecha_creacion": "2026-06-29",
+   "semantica": "S",
+   "ingreso": 36400.0,
+   "titulo": " (24067)",
+   "motivo": "Fecha de facturacion 2026-06-29 fuera del mes (cerrado 2026-12-04)"
+  },
+  {
+   "id": "24086",
+   "pipeline": "VENTA INDIVIDUAL",
+   "etapa": "CERRADO GANADO",
+   "asesor": "Martha Cabrera Montes",
+   "fecha_facturacion": "2026-06-29",
+   "fecha_cierre": "2026-12-04",
+   "fecha_creacion": "2026-06-29",
+   "semantica": "S",
+   "ingreso": 18200.0,
+   "titulo": " (24086)",
+   "motivo": "Fecha de facturacion 2026-06-29 fuera del mes (cerrado 2026-12-04)"
+  },
+  {
+   "id": "24708",
+   "pipeline": "VENTA INDIVIDUAL",
+   "etapa": "CERRADO GANADO",
+   "asesor": "Martha Cabrera Montes",
+   "fecha_facturacion": "2026-06-30",
+   "fecha_cierre": "2026-12-04",
+   "fecha_creacion": "2026-06-30",
+   "semantica": "S",
+   "ingreso": 62800.0,
+   "titulo": " (24708)",
+   "motivo": "Fecha de facturacion 2026-06-30 fuera del mes (cerrado 2026-12-04)"
+  },
+  {
+   "id": "24710",
+   "pipeline": "VENTA INDIVIDUAL",
+   "etapa": "CERRADO GANADO",
+   "asesor": "Martha Cabrera Montes",
+   "fecha_facturacion": "2026-06-30",
+   "fecha_cierre": "2026-12-04",
+   "fecha_creacion": "2026-06-30",
+   "semantica": "S",
+   "ingreso": 49500.0,
+   "titulo": " (24710)",
+   "motivo": "Fecha de facturacion 2026-06-30 fuera del mes (cerrado 2026-12-04)"
+  },
+  {
+   "id": "24711",
+   "pipeline": "VENTA INDIVIDUAL",
+   "etapa": "CERRADO GANADO",
+   "asesor": "Martha Cabrera Montes",
+   "fecha_facturacion": "2026-06-30",
+   "fecha_cierre": "2026-12-04",
+   "fecha_creacion": "2026-06-30",
+   "semantica": "S",
+   "ingreso": 47100.0,
+   "titulo": " (24711)",
+   "motivo": "Fecha de facturacion 2026-06-30 fuera del mes (cerrado 2026-12-04)"
+  },
+  {
+   "id": "24713",
+   "pipeline": "VENTA INDIVIDUAL",
+   "etapa": "CERRADO GANADO",
+   "asesor": "Martha Cabrera Montes",
+   "fecha_facturacion": "2026-06-30",
+   "fecha_cierre": "2026-12-04",
+   "fecha_creacion": "2026-06-30",
+   "semantica": "S",
+   "ingreso": 47100.0,
+   "titulo": " (24713)",
+   "motivo": "Fecha de facturacion 2026-06-30 fuera del mes (cerrado 2026-12-04)"
+  },
+  {
+   "id": "24715",
+   "pipeline": "VENTA INDIVIDUAL",
+   "etapa": "CERRADO GANADO",
+   "asesor": "Martha Cabrera Montes",
+   "fecha_facturacion": "2026-06-30",
+   "fecha_cierre": "2026-12-04",
+   "fecha_creacion": "2026-06-30",
+   "semantica": "S",
+   "ingreso": 31400.0,
+   "titulo": " (24715)",
+   "motivo": "Fecha de facturacion 2026-06-30 fuera del mes (cerrado 2026-12-04)"
+  },
+  {
+   "id": "24717",
+   "pipeline": "VENTA INDIVIDUAL",
+   "etapa": "CERRADO GANADO",
+   "asesor": "Martha Cabrera Montes",
+   "fecha_facturacion": "2026-06-30",
+   "fecha_cierre": "2026-12-04",
+   "fecha_creacion": "2026-06-30",
+   "semantica": "S",
+   "ingreso": 47100.0,
+   "titulo": " (24717)",
+   "motivo": "Fecha de facturacion 2026-06-30 fuera del mes (cerrado 2026-12-04)"
+  },
+  {
+   "id": "24718",
+   "pipeline": "VENTA INDIVIDUAL",
+   "etapa": "CERRADO GANADO",
+   "asesor": "Martha Cabrera Montes",
+   "fecha_facturacion": "2026-06-30",
+   "fecha_cierre": "2026-12-04",
+   "fecha_creacion": "2026-06-30",
+   "semantica": "S",
+   "ingreso": 47100.0,
+   "titulo": " (24718)",
+   "motivo": "Fecha de facturacion 2026-06-30 fuera del mes (cerrado 2026-12-04)"
+  },
+  {
+   "id": "24723",
+   "pipeline": "VENTA INDIVIDUAL",
+   "etapa": "CERRADO GANADO",
+   "asesor": "Martha Cabrera Montes",
+   "fecha_facturacion": "2026-06-30",
+   "fecha_cierre": "2026-12-04",
+   "fecha_creacion": "2026-06-30",
+   "semantica": "S",
+   "ingreso": 54600.0,
+   "titulo": " (24723)",
+   "motivo": "Fecha de facturacion 2026-06-30 fuera del mes (cerrado 2026-12-04)"
+  },
+  {
+   "id": "24727",
+   "pipeline": "VENTA INDIVIDUAL",
+   "etapa": "CERRADO GANADO",
+   "asesor": "Martha Cabrera Montes",
+   "fecha_facturacion": "2026-06-30",
+   "fecha_cierre": "2026-12-04",
+   "fecha_creacion": "2026-06-30",
+   "semantica": "S",
+   "ingreso": 18200.0,
+   "titulo": " (24727)",
+   "motivo": "Fecha de facturacion 2026-06-30 fuera del mes (cerrado 2026-12-04)"
+  },
+  {
+   "id": "24728",
+   "pipeline": "VENTA INDIVIDUAL",
+   "etapa": "CERRADO GANADO",
+   "asesor": "Martha Cabrera Montes",
+   "fecha_facturacion": "2026-06-30",
+   "fecha_cierre": "2026-12-04",
+   "fecha_creacion": "2026-06-30",
+   "semantica": "S",
+   "ingreso": 18200.0,
+   "titulo": " (24728)",
+   "motivo": "Fecha de facturacion 2026-06-30 fuera del mes (cerrado 2026-12-04)"
+  },
+  {
+   "id": "24730",
+   "pipeline": "VENTA INDIVIDUAL",
+   "etapa": "CERRADO GANADO",
+   "asesor": "Martha Cabrera Montes",
+   "fecha_facturacion": "2026-06-03",
+   "fecha_cierre": "2026-12-04",
+   "fecha_creacion": "2026-06-30",
+   "semantica": "S",
+   "ingreso": 54600.0,
+   "titulo": " (24730)",
+   "motivo": "Fecha de facturacion 2026-06-03 fuera del mes (cerrado 2026-12-04)"
+  },
+  {
+   "id": "25395",
+   "pipeline": "VENTA INDIVIDUAL",
+   "etapa": "CERRADO GANADO",
+   "asesor": "Martha Cabrera Montes",
+   "fecha_facturacion": "2026-07-09",
+   "fecha_cierre": "2026-12-04",
+   "fecha_creacion": "2026-07-09",
+   "semantica": "S",
+   "ingreso": 62800.0,
+   "titulo": " (25395)",
+   "motivo": "Fecha de facturacion 2026-07-09 fuera del mes (cerrado 2026-12-04)"
+  },
+  {
+   "id": "25463",
+   "pipeline": "VENTA INDIVIDUAL",
+   "etapa": "CERRADO GANADO",
+   "asesor": "Martha Cabrera Montes",
+   "fecha_facturacion": "2026-07-02",
+   "fecha_cierre": "2026-12-04",
+   "fecha_creacion": "2026-07-09",
+   "semantica": "S",
+   "ingreso": 36400.0,
+   "titulo": " (25463)",
+   "motivo": "Fecha de facturacion 2026-07-02 fuera del mes (cerrado 2026-12-04)"
+  },
+  {
+   "id": "25769",
+   "pipeline": "VENTA INDIVIDUAL",
+   "etapa": "CERRADO GANADO",
+   "asesor": "Martha Cabrera Montes",
+   "fecha_facturacion": "2026-07-04",
+   "fecha_cierre": "2026-12-04",
+   "fecha_creacion": "2026-07-09",
+   "semantica": "S",
+   "ingreso": 145600.0,
+   "titulo": " (25769)",
+   "motivo": "Fecha de facturacion 2026-07-04 fuera del mes (cerrado 2026-12-04)"
+  },
+  {
+   "id": "38052",
+   "pipeline": "VENTA INDIVIDUAL",
+   "etapa": "CERRADO GANADO",
+   "asesor": "Martha Cabrera Montes",
+   "fecha_facturacion": "2026-11-17",
+   "fecha_cierre": "2026-12-04",
+   "fecha_creacion": "2026-11-17",
+   "semantica": "S",
+   "ingreso": 70000.0,
+   "titulo": " (38052)",
+   "motivo": "Fecha de facturacion 2026-11-17 fuera del mes (cerrado 2026-12-04)"
+  },
   {
    "id": "39382",
    "pipeline": "VENTA INDIVIDUAL",
@@ -141,8 +414,38 @@
  "otras_categorias": [],
  "valor_distinto": [],
  "valor_por_ingreso": [],
- "cantidades_raras": [],
+ "cantidades_raras": [
+  {
+   "id": "37298",
+   "pipeline": "VENTA EMPRESARIAL",
+   "etapa": "CERRADO GANADO",
+   "asesor": "Victoria Manjarres Jimenez",
+   "fecha_facturacion": "2026-12-04",
+   "fecha_cierre": "2026-12-04",
+   "fecha_creacion": "2026-11-06",
+   "semantica": "S",
+   "ingreso": 6700000.0,
+   "titulo": "IROTAMA S A S (37298)",
+   "motivo": "Precio/cantidad sospechosos",
+   "producto": "Perros calientes mas bebidad",
+   "precio": 12000.0,
+   "cantidad": 500.0
+  }
+ ],
  "no_ganados_del_mes": [
+  {
+   "id": "40370",
+   "pipeline": "VENTA INDIVIDUAL",
+   "etapa": "SEGUIMIENTO",
+   "asesor": "Victoria Manjarres Jimenez",
+   "fecha_facturacion": null,
+   "fecha_cierre": "2026-12-04",
+   "fecha_creacion": "2026-12-04",
+   "semantica": "P",
+   "ingreso": 1641500.0,
+   "titulo": " (40370)",
+   "motivo": "No esta en la etapa ganada"
+  },
   {
    "id": "24745",
    "pipeline": "VENTA EMPRESARIAL",
@@ -236,6 +539,13 @@
   }
  ],
  "por_asesor": {
+  "Martha Cabrera Montes": {
+   "Individual": {
+    "negocios": 2,
+    "valor_contado": 82400.0,
+    "ingreso_bitrix": 82400.0
+   }
+  },
   "Oriana Yadith Felizzola Ortega": {
    "Individual": {
     "negocios": 3,
@@ -262,11 +572,42 @@
     "ingreso_bitrix": 1766500.0
    }
   },
+  "Martha Lorena Celedon de la Rosa": {
+   "Individual": {
+    "negocios": 1,
+    "valor_contado": 64200.0,
+    "ingreso_bitrix": 64200.0
+   }
+  },
+  "Holman Marin Romero": {
+   "Individual": {
+    "negocios": 2,
+    "valor_contado": 138000.0,
+    "ingreso_bitrix": 138000.0
+   }
+  },
   "Victoria Manjarres Jimenez": {
+   "Individual": {
+    "negocios": 1,
+    "valor_contado": 468000.0,
+    "ingreso_bitrix": 468000.0
+   },
+   "Empresarial": {
+    "negocios": 1,
+    "valor_contado": 6700000.0,
+    "ingreso_bitrix": 6700000.0
+   },
    "IFT": {
     "negocios": 2,
     "valor_contado": 76000.0,
     "ingreso_bitrix": 76000.0
+   }
+  },
+  "Bienvenida Lopez Hurtado": {
+   "Individual": {
+    "negocios": 1,
+    "valor_contado": 92000.0,
+    "ingreso_bitrix": 92000.0
    }
   }
  },
@@ -300,11 +641,11 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 9,
-     "con_valor": 5
+     "ventas": 16,
+     "con_valor": 8
     },
     "Empresarial": {
-     "ventas": 1,
+     "ventas": 2,
      "con_valor": 0
     },
     "IFT": {
@@ -313,6 +654,10 @@
     }
    },
    "ejemplos": [
+    {
+     "crudo": "2026-06-28T19:00:00-05:00",
+     "texto": "2026-06-28T19:00:00-05:00"
+    },
     {
      "crudo": "2026-11-30T19:00:00-05:00",
      "texto": "2026-11-30T19:00:00-05:00"
@@ -342,12 +687,12 @@
    "opciones_en_lista": 18,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 9,
-     "con_valor": 9
+     "ventas": 16,
+     "con_valor": 12
     },
     "Empresarial": {
-     "ventas": 1,
-     "con_valor": 0
+     "ventas": 2,
+     "con_valor": 1
     },
     "IFT": {
      "ventas": 2,
@@ -355,6 +700,12 @@
     }
    },
    "ejemplos": [
+    {
+     "crudo": [
+      97
+     ],
+     "texto": "Recreación"
+    },
     {
      "crudo": [
       97
@@ -384,12 +735,6 @@
       99
      ],
      "texto": "Teyuna"
-    },
-    {
-     "crudo": [
-      7441
-     ],
-     "texto": "Centro de capacitación"
     }
    ]
   },
@@ -400,11 +745,11 @@
    "opciones_en_lista": 28,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 9,
-     "con_valor": 0
+     "ventas": 16,
+     "con_valor": 1
     },
     "Empresarial": {
-     "ventas": 1,
+     "ventas": 2,
      "con_valor": 0
     },
     "IFT": {
@@ -412,7 +757,14 @@
      "con_valor": 0
     }
    },
-   "ejemplos": []
+   "ejemplos": [
+    {
+     "crudo": [
+      8506
+     ],
+     "texto": "RECREACION. STA MTA"
+    }
+   ]
   },
   "UF_CRM_1681147127230": {
    "nombre": "Lugar de prestación del servicio",
@@ -421,11 +773,11 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 9,
+     "ventas": 16,
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 1,
+     "ventas": 2,
      "con_valor": 0
     },
     "IFT": {
@@ -442,11 +794,11 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 9,
+     "ventas": 16,
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 1,
+     "ventas": 2,
      "con_valor": 0
     },
     "IFT": {
@@ -463,11 +815,11 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 9,
+     "ventas": 16,
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 1,
+     "ventas": 2,
      "con_valor": 0
     },
     "IFT": {
@@ -484,11 +836,11 @@
    "opciones_en_lista": 7,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 9,
+     "ventas": 16,
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 1,
+     "ventas": 2,
      "con_valor": 0
     },
     "IFT": {
@@ -505,11 +857,11 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 9,
+     "ventas": 16,
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 1,
+     "ventas": 2,
      "con_valor": 0
     },
     "IFT": {
@@ -526,11 +878,11 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 9,
+     "ventas": 16,
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 1,
+     "ventas": 2,
      "con_valor": 0
     },
     "IFT": {
@@ -547,11 +899,11 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 9,
+     "ventas": 16,
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 1,
+     "ventas": 2,
      "con_valor": 0
     },
     "IFT": {
@@ -568,11 +920,11 @@
    "opciones_en_lista": 13,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 9,
+     "ventas": 16,
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 1,
+     "ventas": 2,
      "con_valor": 0
     },
     "IFT": {
@@ -589,11 +941,11 @@
    "opciones_en_lista": 2,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 9,
+     "ventas": 16,
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 1,
+     "ventas": 2,
      "con_valor": 0
     },
     "IFT": {
@@ -610,11 +962,11 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 9,
+     "ventas": 16,
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 1,
+     "ventas": 2,
      "con_valor": 0
     },
     "IFT": {
@@ -631,11 +983,11 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 9,
+     "ventas": 16,
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 1,
+     "ventas": 2,
      "con_valor": 0
     },
     "IFT": {
@@ -652,12 +1004,12 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 9,
-     "con_valor": 9
+     "ventas": 16,
+     "con_valor": 16
     },
     "Empresarial": {
-     "ventas": 1,
-     "con_valor": 1
+     "ventas": 2,
+     "con_valor": 2
     },
     "IFT": {
      "ventas": 2,
@@ -698,11 +1050,11 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 9,
+     "ventas": 16,
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 1,
+     "ventas": 2,
      "con_valor": 0
     },
     "IFT": {
@@ -719,11 +1071,11 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 9,
+     "ventas": 16,
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 1,
+     "ventas": 2,
      "con_valor": 0
     },
     "IFT": {
@@ -740,11 +1092,11 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 9,
+     "ventas": 16,
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 1,
+     "ventas": 2,
      "con_valor": 0
     },
     "IFT": {

@@ -2,6 +2,260 @@
  "corrida_mes": "2026-12",
  "negocios": [
   {
+   "negocio": "12835",
+   "asesor": "Martha Cabrera Montes",
+   "mes_facturacion": "2026-10",
+   "fecha_facturacion": "2026-10-03",
+   "valor": 50000.0,
+   "decision": "SUMADA a 2026-10"
+  },
+  {
+   "negocio": "18978",
+   "asesor": "Martha Cabrera Montes",
+   "mes_facturacion": "2026-03",
+   "fecha_facturacion": "2026-03-03",
+   "valor": 216000.0,
+   "decision": "ya contada en su mes (coincide asesor, cliente, valor y fecha)",
+   "coincide_con": [
+    {
+     "fecha": "2026-03-03",
+     "valor": 216000.0,
+     "detalle": "Venta de entradas para teatro función estelar PIPE PELAEZ ",
+     "cliente": "LUIS CARLOS GARCIA MOSCOTE"
+    }
+   ]
+  },
+  {
+   "negocio": "18980",
+   "asesor": "Martha Cabrera Montes",
+   "mes_facturacion": "2026-03",
+   "fecha_facturacion": "2026-03-02",
+   "valor": 174000.0,
+   "decision": "ya contada en su mes (coincide asesor, cliente, valor y fecha)",
+   "coincide_con": [
+    {
+     "fecha": "2026-03-02",
+     "valor": 174000.0,
+     "detalle": "VENTA DE ENTRADAS AL TEATRO, FUNCION ESTELAR DE PIPE PELAEZ",
+     "cliente": "MONICA FRANCO AGUDELO"
+    }
+   ]
+  },
+  {
+   "negocio": "18981",
+   "asesor": "Martha Cabrera Montes",
+   "mes_facturacion": "2026-03",
+   "fecha_facturacion": "2026-03-02",
+   "valor": 348000.0,
+   "decision": "ya contada en su mes (coincide asesor, cliente, valor y fecha)",
+   "coincide_con": [
+    {
+     "fecha": "2026-03-02",
+     "valor": 348000.0,
+     "detalle": "Venta de boletas para teatro función estelar de Pipe Peláez",
+     "cliente": "ROXANA PACHECO REYES"
+    }
+   ]
+  },
+  {
+   "negocio": "24067",
+   "asesor": "Martha Cabrera Montes",
+   "mes_facturacion": "2026-06",
+   "fecha_facturacion": "2026-06-29",
+   "valor": 36400.0,
+   "decision": "SUMADA a 2026-06"
+  },
+  {
+   "negocio": "24086",
+   "asesor": "Martha Cabrera Montes",
+   "mes_facturacion": "2026-06",
+   "fecha_facturacion": "2026-06-29",
+   "valor": 18200.0,
+   "decision": "SUMADA a 2026-06"
+  },
+  {
+   "negocio": "24708",
+   "asesor": "Martha Cabrera Montes",
+   "mes_facturacion": "2026-06",
+   "fecha_facturacion": "2026-06-30",
+   "valor": 62800.0,
+   "decision": "ya contada en su mes (coincide asesor, cliente, valor y fecha)",
+   "coincide_con": [
+    {
+     "fecha": "2026-06-30",
+     "valor": 62800.0,
+     "detalle": "ENTRADAS A PANACA VIAJERO DEL 30 DE JUNIO AL 2 DE JULIO",
+     "cliente": "VIVIANA RIOS BALLESTEROS "
+    }
+   ]
+  },
+  {
+   "negocio": "24710",
+   "asesor": "Martha Cabrera Montes",
+   "mes_facturacion": "2026-06",
+   "fecha_facturacion": "2026-06-30",
+   "valor": 49500.0,
+   "decision": "ya contada en su mes (coincide asesor, cliente, valor y fecha)",
+   "coincide_con": [
+    {
+     "fecha": "2026-06-30",
+     "valor": 49500.0,
+     "detalle": "ENTRADAS A PANACA VIAJERO DEL 30 DE JUNIO AL 2 DE JULIO",
+     "cliente": "ADRIANA JIMENEZ OSPINO"
+    }
+   ]
+  },
+  {
+   "negocio": "24711",
+   "asesor": "Martha Cabrera Montes",
+   "mes_facturacion": "2026-06",
+   "fecha_facturacion": "2026-06-30",
+   "valor": 47100.0,
+   "decision": "ya contada en su mes (coincide asesor, cliente, valor y fecha)",
+   "coincide_con": [
+    {
+     "fecha": "2026-06-30",
+     "valor": 47100.0,
+     "detalle": "ENTRADAS A PANACA VIAJERO DEL 30 DE JUNIO AL 2 DE JULIO",
+     "cliente": "CARLOS OSPINO CASELLES "
+    }
+   ]
+  },
+  {
+   "negocio": "24713",
+   "asesor": "Martha Cabrera Montes",
+   "mes_facturacion": "2026-06",
+   "fecha_facturacion": "2026-06-30",
+   "valor": 47100.0,
+   "decision": "ya contada en su mes (coincide asesor, cliente, valor y fecha)",
+   "coincide_con": [
+    {
+     "fecha": "2026-06-30",
+     "valor": 47100.0,
+     "detalle": "ENTRADAS A PANACA VIAJERO DEL 30 DE JUNIO AL 2 DE JULIO",
+     "cliente": "KATY BARRIOS VALDEZ "
+    }
+   ]
+  },
+  {
+   "negocio": "24715",
+   "asesor": "Martha Cabrera Montes",
+   "mes_facturacion": "2026-06",
+   "fecha_facturacion": "2026-06-30",
+   "valor": 31400.0,
+   "decision": "SUMADA a 2026-06"
+  },
+  {
+   "negocio": "24717",
+   "asesor": "Martha Cabrera Montes",
+   "mes_facturacion": "2026-06",
+   "fecha_facturacion": "2026-06-30",
+   "valor": 47100.0,
+   "decision": "ya contada en su mes (coincide asesor, cliente, valor y fecha)",
+   "coincide_con": [
+    {
+     "fecha": "2026-06-30",
+     "valor": 47100.0,
+     "detalle": "ENTRADAS A PANACA VIAJERO DEL 30 DE JUNIO AL 2 DE JULIO",
+     "cliente": "FRANCISCO  PARDO MARTINEZ"
+    }
+   ]
+  },
+  {
+   "negocio": "24718",
+   "asesor": "Martha Cabrera Montes",
+   "mes_facturacion": "2026-06",
+   "fecha_facturacion": "2026-06-30",
+   "valor": 47100.0,
+   "decision": "ya contada en su mes (coincide asesor, cliente, valor y fecha)",
+   "coincide_con": [
+    {
+     "fecha": "2026-06-30",
+     "valor": 47100.0,
+     "detalle": "ENTRADAS A PANACA VIAJERO DEL 30 DE JUNIO AL 2 DE JULIO ",
+     "cliente": "MELVIS MONTES JIMENEZ"
+    }
+   ]
+  },
+  {
+   "negocio": "24723",
+   "asesor": "Martha Cabrera Montes",
+   "mes_facturacion": "2026-06",
+   "fecha_facturacion": "2026-06-30",
+   "valor": 54600.0,
+   "decision": "SUMADA a 2026-06"
+  },
+  {
+   "negocio": "24727",
+   "asesor": "Martha Cabrera Montes",
+   "mes_facturacion": "2026-06",
+   "fecha_facturacion": "2026-06-30",
+   "valor": 18200.0,
+   "decision": "SUMADA a 2026-06"
+  },
+  {
+   "negocio": "24728",
+   "asesor": "Martha Cabrera Montes",
+   "mes_facturacion": "2026-06",
+   "fecha_facturacion": "2026-06-30",
+   "valor": 18200.0,
+   "decision": "SUMADA a 2026-06"
+  },
+  {
+   "negocio": "24730",
+   "asesor": "Martha Cabrera Montes",
+   "mes_facturacion": "2026-06",
+   "fecha_facturacion": "2026-06-03",
+   "valor": 54600.0,
+   "decision": "SUMADA a 2026-06"
+  },
+  {
+   "negocio": "25395",
+   "asesor": "Martha Cabrera Montes",
+   "mes_facturacion": "2026-07",
+   "fecha_facturacion": "2026-07-09",
+   "valor": 62800.0,
+   "decision": "SUMADA a 2026-07"
+  },
+  {
+   "negocio": "25463",
+   "asesor": "Martha Cabrera Montes",
+   "mes_facturacion": "2026-07",
+   "fecha_facturacion": "2026-07-02",
+   "valor": 36400.0,
+   "decision": "SUMADA a 2026-07"
+  },
+  {
+   "negocio": "25769",
+   "asesor": "Martha Cabrera Montes",
+   "mes_facturacion": "2026-07",
+   "fecha_facturacion": "2026-07-04",
+   "valor": 145600.0,
+   "decision": "ya contada en su mes (coincide asesor, cliente, valor y fecha)",
+   "coincide_con": [
+    {
+     "fecha": "2026-07-04",
+     "valor": 72800.0,
+     "detalle": "Producto Bitrix: ENTRADAS A  PANACA VIAJERO",
+     "cliente": "CUAVAS BALAGUERA ANGELY MERCEDES CUAVAS BALAGUERA"
+    },
+    {
+     "fecha": "2026-07-04",
+     "valor": 72800.0,
+     "detalle": "Producto Bitrix: ENTRADAS A PANACA VIAJERO",
+     "cliente": "CUAVAS BALAGUERA ANGELY MERCEDES CUAVAS BALAGUERA"
+    }
+   ]
+  },
+  {
+   "negocio": "38052",
+   "asesor": "Martha Cabrera Montes",
+   "mes_facturacion": "2026-11",
+   "fecha_facturacion": "2026-11-17",
+   "valor": 70000.0,
+   "decision": "ya contada en su mes (mismo ID de negocio)"
+  },
+  {
    "negocio": "39382",
    "asesor": "Maria Jose Garcia Guaman",
    "mes_facturacion": "2026-11",
