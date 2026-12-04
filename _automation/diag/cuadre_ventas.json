@@ -1,5 +1,5 @@
 {
- "generado_utc": "2026-12-03 13:54 UTC",
+ "generado_utc": "2026-12-04 01:30 UTC",
  "rango": {
   "desde": "2026-12-01",
   "hasta": "2026-12-31",
@@ -9,24 +9,26 @@
   "2": {
    "tipo_venta": "Individual",
    "etapa_contada": "CERRADO GANADO",
-   "negocios_contados": 5,
+   "negocios_contados": 9,
    "otras_etapas_con_fecha_en_el_mes": {},
-   "valor_contado": 2410300.0,
-   "ingreso_bitrix_de_esos_negocios": 2410300.0
+   "valor_contado": 2747900.0,
+   "ingreso_bitrix_de_esos_negocios": 2747900.0
   },
   "1": {
    "tipo_venta": "Empresarial",
    "etapa_contada": "CERRADO GANADO",
-   "negocios_contados": 0,
-   "otras_etapas_con_fecha_en_el_mes": {}
+   "negocios_contados": 1,
+   "otras_etapas_con_fecha_en_el_mes": {},
+   "valor_contado": 226400.0,
+   "ingreso_bitrix_de_esos_negocios": 226400.0
   },
   "4": {
    "tipo_venta": "IFT",
    "etapa_contada": "CERRADO MATRICULARO",
-   "negocios_contados": 1,
+   "negocios_contados": 2,
    "otras_etapas_con_fecha_en_el_mes": {},
-   "valor_contado": 38000.0,
-   "ingreso_bitrix_de_esos_negocios": 38000.0
+   "valor_contado": 76000.0,
+   "ingreso_bitrix_de_esos_negocios": 76000.0
   }
  },
  "fuera_por_fecha": [
@@ -81,6 +83,19 @@
    "ingreso": 2511600.0,
    "titulo": " (40181)",
    "motivo": "Fecha de facturacion 2026-11-30 fuera del mes (cerrado 2026-12-02)"
+  },
+  {
+   "id": "40299",
+   "pipeline": "VENTA INDIVIDUAL",
+   "etapa": "CERRADO GANADO",
+   "asesor": "Bienvenida Lopez Hurtado",
+   "fecha_facturacion": "2026-11-30",
+   "fecha_cierre": "2026-12-03",
+   "fecha_creacion": "2026-12-03",
+   "semantica": "S",
+   "ingreso": 2042700.0,
+   "titulo": " (40299)",
+   "motivo": "Fecha de facturacion 2026-11-30 fuera del mes (cerrado 2026-12-03)"
   },
   {
    "id": "39975",
@@ -155,6 +170,32 @@
    "motivo": "No esta en la etapa ganada"
   },
   {
+   "id": "36442",
+   "pipeline": "VENTA EMPRESARIAL",
+   "etapa": "CERRADO PERDIDO",
+   "asesor": "Oriana Yadith Felizzola Ortega",
+   "fecha_facturacion": null,
+   "fecha_cierre": "2026-12-03",
+   "fecha_creacion": "2026-10-26",
+   "semantica": "F",
+   "ingreso": 141500.0,
+   "titulo": "ADMINISTRACION PUBLICA COOPERATIVA DE SERVICIOS PUBLICOS DE PUEBLOVIEJO LIMITADA (36442)",
+   "motivo": "No esta en la etapa ganada"
+  },
+  {
+   "id": "36984",
+   "pipeline": "VENTA EMPRESARIAL",
+   "etapa": "CERRADO PERDIDO",
+   "asesor": "Oriana Yadith Felizzola Ortega",
+   "fecha_facturacion": null,
+   "fecha_cierre": "2026-12-03",
+   "fecha_creacion": "2026-11-03",
+   "semantica": "F",
+   "ingreso": 4368000.0,
+   "titulo": "INSTITUTO NUEVA ENSE ANZA (36984)",
+   "motivo": "No esta en la etapa ganada"
+  },
+  {
    "id": "39926",
    "pipeline": "VENTA EMPRESARIAL",
    "etapa": "IDENTIFICACIÓN NECESIDADES",
@@ -197,16 +238,21 @@
  "por_asesor": {
   "Oriana Yadith Felizzola Ortega": {
    "Individual": {
+    "negocios": 3,
+    "valor_contado": 623600.0,
+    "ingreso_bitrix": 623600.0
+   },
+   "Empresarial": {
     "negocios": 1,
-    "valor_contado": 332000.0,
-    "ingreso_bitrix": 332000.0
+    "valor_contado": 226400.0,
+    "ingreso_bitrix": 226400.0
    }
   },
   "Karen Liseth Cantillo De la Cruz": {
    "Individual": {
-    "negocios": 3,
-    "valor_contado": 311800.0,
-    "ingreso_bitrix": 311800.0
+    "negocios": 5,
+    "valor_contado": 357800.0,
+    "ingreso_bitrix": 357800.0
    }
   },
   "Maria Jose Garcia Guaman": {
@@ -218,9 +264,9 @@
   },
   "Victoria Manjarres Jimenez": {
    "IFT": {
-    "negocios": 1,
-    "valor_contado": 38000.0,
-    "ingreso_bitrix": 38000.0
+    "negocios": 2,
+    "valor_contado": 76000.0,
+    "ingreso_bitrix": 76000.0
    }
   }
  },
@@ -254,11 +300,15 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 5,
-     "con_valor": 3
+     "ventas": 9,
+     "con_valor": 5
+    },
+    "Empresarial": {
+     "ventas": 1,
+     "con_valor": 0
     },
     "IFT": {
-     "ventas": 1,
+     "ventas": 2,
      "con_valor": 0
     }
    },
@@ -274,6 +324,14 @@
     {
      "crudo": "2026-11-30T19:00:00-05:00",
      "texto": "2026-11-30T19:00:00-05:00"
+    },
+    {
+     "crudo": "2026-12-02T19:00:00-05:00",
+     "texto": "2026-12-02T19:00:00-05:00"
+    },
+    {
+     "crudo": "2026-12-01T19:00:00-05:00",
+     "texto": "2026-12-01T19:00:00-05:00"
     }
    ]
   },
@@ -284,11 +342,15 @@
    "opciones_en_lista": 18,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 5,
-     "con_valor": 5
+     "ventas": 9,
+     "con_valor": 9
+    },
+    "Empresarial": {
+     "ventas": 1,
+     "con_valor": 0
     },
     "IFT": {
-     "ventas": 1,
+     "ventas": 2,
      "con_valor": 0
     }
    },
@@ -322,6 +384,12 @@
       99
      ],
      "texto": "Teyuna"
+    },
+    {
+     "crudo": [
+      7441
+     ],
+     "texto": "Centro de capacitación"
     }
    ]
   },
@@ -332,11 +400,15 @@
    "opciones_en_lista": 28,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 5,
+     "ventas": 9,
+     "con_valor": 0
+    },
+    "Empresarial": {
+     "ventas": 1,
      "con_valor": 0
     },
     "IFT": {
-     "ventas": 1,
+     "ventas": 2,
      "con_valor": 0
     }
    },
@@ -349,11 +421,15 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 5,
+     "ventas": 9,
+     "con_valor": 0
+    },
+    "Empresarial": {
+     "ventas": 1,
      "con_valor": 0
     },
     "IFT": {
-     "ventas": 1,
+     "ventas": 2,
      "con_valor": 0
     }
    },
@@ -366,11 +442,15 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 5,
+     "ventas": 9,
+     "con_valor": 0
+    },
+    "Empresarial": {
+     "ventas": 1,
      "con_valor": 0
     },
     "IFT": {
-     "ventas": 1,
+     "ventas": 2,
      "con_valor": 0
     }
    },
@@ -383,11 +463,15 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 5,
+     "ventas": 9,
+     "con_valor": 0
+    },
+    "Empresarial": {
+     "ventas": 1,
      "con_valor": 0
     },
     "IFT": {
-     "ventas": 1,
+     "ventas": 2,
      "con_valor": 0
     }
    },
@@ -400,11 +484,15 @@
    "opciones_en_lista": 7,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 5,
+     "ventas": 9,
+     "con_valor": 0
+    },
+    "Empresarial": {
+     "ventas": 1,
      "con_valor": 0
     },
     "IFT": {
-     "ventas": 1,
+     "ventas": 2,
      "con_valor": 0
     }
    },
@@ -417,11 +505,15 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 5,
+     "ventas": 9,
+     "con_valor": 0
+    },
+    "Empresarial": {
+     "ventas": 1,
      "con_valor": 0
     },
     "IFT": {
-     "ventas": 1,
+     "ventas": 2,
      "con_valor": 0
     }
    },
@@ -434,11 +526,15 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 5,
+     "ventas": 9,
+     "con_valor": 0
+    },
+    "Empresarial": {
+     "ventas": 1,
      "con_valor": 0
     },
     "IFT": {
-     "ventas": 1,
+     "ventas": 2,
      "con_valor": 0
     }
    },
@@ -451,11 +547,15 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 5,
+     "ventas": 9,
+     "con_valor": 0
+    },
+    "Empresarial": {
+     "ventas": 1,
      "con_valor": 0
     },
     "IFT": {
-     "ventas": 1,
+     "ventas": 2,
      "con_valor": 0
     }
    },
@@ -468,11 +568,15 @@
    "opciones_en_lista": 13,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 5,
+     "ventas": 9,
+     "con_valor": 0
+    },
+    "Empresarial": {
+     "ventas": 1,
      "con_valor": 0
     },
     "IFT": {
-     "ventas": 1,
+     "ventas": 2,
      "con_valor": 0
     }
    },
@@ -485,11 +589,15 @@
    "opciones_en_lista": 2,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 5,
+     "ventas": 9,
+     "con_valor": 0
+    },
+    "Empresarial": {
+     "ventas": 1,
      "con_valor": 0
     },
     "IFT": {
-     "ventas": 1,
+     "ventas": 2,
      "con_valor": 0
     }
    },
@@ -502,11 +610,15 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 5,
+     "ventas": 9,
+     "con_valor": 0
+    },
+    "Empresarial": {
+     "ventas": 1,
      "con_valor": 0
     },
     "IFT": {
-     "ventas": 1,
+     "ventas": 2,
      "con_valor": 0
     }
    },
@@ -519,11 +631,15 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 5,
+     "ventas": 9,
+     "con_valor": 0
+    },
+    "Empresarial": {
+     "ventas": 1,
      "con_valor": 0
     },
     "IFT": {
-     "ventas": 1,
+     "ventas": 2,
      "con_valor": 0
     }
    },
@@ -536,12 +652,16 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 5,
-     "con_valor": 5
+     "ventas": 9,
+     "con_valor": 9
     },
-    "IFT": {
+    "Empresarial": {
      "ventas": 1,
      "con_valor": 1
+    },
+    "IFT": {
+     "ventas": 2,
+     "con_valor": 2
     }
    },
    "ejemplos": [
@@ -578,11 +698,15 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 5,
+     "ventas": 9,
+     "con_valor": 0
+    },
+    "Empresarial": {
+     "ventas": 1,
      "con_valor": 0
     },
     "IFT": {
-     "ventas": 1,
+     "ventas": 2,
      "con_valor": 0
     }
    },
@@ -595,11 +719,15 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 5,
+     "ventas": 9,
+     "con_valor": 0
+    },
+    "Empresarial": {
+     "ventas": 1,
      "con_valor": 0
     },
     "IFT": {
-     "ventas": 1,
+     "ventas": 2,
      "con_valor": 0
     }
    },
@@ -612,11 +740,15 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 5,
+     "ventas": 9,
+     "con_valor": 0
+    },
+    "Empresarial": {
+     "ventas": 1,
      "con_valor": 0
     },
     "IFT": {
-     "ventas": 1,
+     "ventas": 2,
      "con_valor": 0
     }
    },
