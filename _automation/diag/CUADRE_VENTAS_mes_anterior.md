@@ -1,4 +1,4 @@
-# Cuadre de ventas 2026-11 (corrida 2026-12-07 08:52 UTC)
+# Cuadre de ventas 2026-11 (corrida 2026-12-07 21:15 UTC)
 
 Rango: 2026-11-01 a 2026-11-30. Se cuentan los negocios en la etapa ganada de cada pipeline de ventas con Fecha de facturacion dentro del rango.
 
@@ -96,8 +96,8 @@ Ninguno.
 | 36984 | Oriana Yadith Felizzola Ortega | VENTA EMPRESARIAL | CERRADO PERDIDO | 2026-11-03 | - | 2026-12-03 | $4.368.000 | No esta en la etapa ganada |
 | 37393 | Oriana Yadith Felizzola Ortega | VENTA INDIVIDUAL | NUEVA OPORTUNIDAD | 2026-11-09 | - | 2026-11-09 | $47.400 | No esta en la etapa ganada |
 | 37395 | Oriana Yadith Felizzola Ortega | VENTA INDIVIDUAL | PRIMER CONTACTO | 2026-11-09 | - | 2026-11-09 | $47.400 | No esta en la etapa ganada |
-| 37800 | Oriana Yadith Felizzola Ortega | VENTA INDIVIDUAL | SEGUIMIENTO | 2026-11-12 | - | 2026-11-12 | $2.400.600 | No esta en la etapa ganada |
-| 39114 | Oriana Yadith Felizzola Ortega | VENTA EMPRESARIAL | PROPUESTA ENVIADA | 2026-11-25 | - | 2026-11-25 | $410.600 | No esta en la etapa ganada |
+| 37800 | Oriana Yadith Felizzola Ortega | VENTA INDIVIDUAL | CERRADO GANADO | 2026-11-12 | 2026-12-03 | 2026-12-07 | $2.400.600 | No esta en la etapa ganada |
+| 39114 | Oriana Yadith Felizzola Ortega | VENTA EMPRESARIAL | CERRADO PERDIDO | 2026-11-25 | - | 2026-12-07 | $410.600 | No esta en la etapa ganada |
 | 37298 | Victoria Manjarres Jimenez | VENTA EMPRESARIAL | CERRADO GANADO | 2026-11-06 | 2026-12-04 | 2026-12-04 | $6.700.000 | No esta en la etapa ganada |
 | 38068 | Victoria Manjarres Jimenez | IFT | ASIGNACIÓN | 2026-11-18 | - | 2026-11-25 | $38.000 | No esta en la etapa ganada |
 | 38761 | Victoria Manjarres Jimenez | IFT | ASIGNACIÓN | 2026-11-23 | - | 2026-11-30 | $38.000 | No esta en la etapa ganada |
