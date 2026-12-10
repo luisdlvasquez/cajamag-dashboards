@@ -296,6 +296,14 @@
    "decision": "ya contada en su mes (mismo ID de negocio)"
   },
   {
+   "negocio": "40561",
+   "asesor": "Oriana Yadith Felizzola Ortega",
+   "mes_facturacion": "2026-11",
+   "fecha_facturacion": "2026-11-24",
+   "valor": 16200.0,
+   "decision": "ya contada en su mes (mismo ID de negocio)"
+  },
+  {
    "negocio": "39975",
    "asesor": "Holman Marin Romero",
    "mes_facturacion": "2026-11",

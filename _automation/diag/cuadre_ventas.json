@@ -1,5 +1,5 @@
 {
- "generado_utc": "2026-12-09 13:41 UTC",
+ "generado_utc": "2026-12-10 01:48 UTC",
  "rango": {
   "desde": "2026-12-01",
   "hasta": "2026-12-31",
@@ -9,18 +9,18 @@
   "2": {
    "tipo_venta": "Individual",
    "etapa_contada": "CERRADO GANADO",
-   "negocios_contados": 24,
+   "negocios_contados": 35,
    "otras_etapas_con_fecha_en_el_mes": {},
-   "valor_contado": 54403200.0,
-   "ingreso_bitrix_de_esos_negocios": 54403200.0
+   "valor_contado": 55368800.0,
+   "ingreso_bitrix_de_esos_negocios": 55368800.0
   },
   "1": {
    "tipo_venta": "Empresarial",
    "etapa_contada": "CERRADO GANADO",
-   "negocios_contados": 2,
+   "negocios_contados": 3,
    "otras_etapas_con_fecha_en_el_mes": {},
-   "valor_contado": 6926400.0,
-   "ingreso_bitrix_de_esos_negocios": 6926400.0
+   "valor_contado": 8788900.0,
+   "ingreso_bitrix_de_esos_negocios": 8788900.0
   },
   "4": {
    "tipo_venta": "IFT",
@@ -371,6 +371,19 @@
    "motivo": "Fecha de facturacion 2026-11-30 fuera del mes (cerrado 2026-12-03)"
   },
   {
+   "id": "40561",
+   "pipeline": "VENTA INDIVIDUAL",
+   "etapa": "CERRADO GANADO",
+   "asesor": "Oriana Yadith Felizzola Ortega",
+   "fecha_facturacion": "2026-11-24",
+   "fecha_cierre": "2026-12-09",
+   "fecha_creacion": "2026-12-09",
+   "semantica": "S",
+   "ingreso": 16200.0,
+   "titulo": " (40561)",
+   "motivo": "Fecha de facturacion 2026-11-24 fuera del mes (cerrado 2026-12-09)"
+  },
+  {
    "id": "39975",
    "pipeline": "VENTA EMPRESARIAL",
    "etapa": "CERRADO GANADO",
@@ -549,6 +562,19 @@
    "ingreso": 4863000.0,
    "titulo": "BANCO DE BOGOTA S.A. (40072)",
    "motivo": "No esta en la etapa ganada"
+  },
+  {
+   "id": "40228",
+   "pipeline": "VENTA EMPRESARIAL",
+   "etapa": "PROPUESTA ENVIADA",
+   "asesor": "Oriana Yadith Felizzola Ortega",
+   "fecha_facturacion": null,
+   "fecha_cierre": "2026-12-03",
+   "fecha_creacion": "2026-12-03",
+   "semantica": "P",
+   "ingreso": 2272200.0,
+   "titulo": "INVERSIONES ATEP SAS (40228)",
+   "motivo": "No esta en la etapa ganada"
   }
  ],
  "por_asesor": {
@@ -561,9 +587,9 @@
   },
   "Oriana Yadith Felizzola Ortega": {
    "Individual": {
-    "negocios": 5,
-    "valor_contado": 3040400.0,
-    "ingreso_bitrix": 3040400.0
+    "negocios": 7,
+    "valor_contado": 3331600.0,
+    "ingreso_bitrix": 3331600.0
    },
    "Empresarial": {
     "negocios": 1,
@@ -580,9 +606,16 @@
   },
   "Maria Jose Garcia Guaman": {
    "Individual": {
-    "negocios": 3,
-    "valor_contado": 4409600.0,
-    "ingreso_bitrix": 4409600.0
+    "negocios": 4,
+    "valor_contado": 4478600.0,
+    "ingreso_bitrix": 4478600.0
+   }
+  },
+  "Bienvenida Lopez Hurtado": {
+   "Individual": {
+    "negocios": 9,
+    "valor_contado": 697400.0,
+    "ingreso_bitrix": 697400.0
    }
   },
   "Martha Lorena Celedon de la Rosa": {
@@ -590,6 +623,11 @@
     "negocios": 1,
     "valor_contado": 64200.0,
     "ingreso_bitrix": 64200.0
+   },
+   "Empresarial": {
+    "negocios": 1,
+    "valor_contado": 1862500.0,
+    "ingreso_bitrix": 1862500.0
    }
   },
   "Holman Marin Romero": {
@@ -614,13 +652,6 @@
     "negocios": 2,
     "valor_contado": 76000.0,
     "ingreso_bitrix": 76000.0
-   }
-  },
-  "Bienvenida Lopez Hurtado": {
-   "Individual": {
-    "negocios": 1,
-    "valor_contado": 92000.0,
-    "ingreso_bitrix": 92000.0
    }
   },
   "Eliana Del Socorro Atuesta Oñate": {
@@ -661,11 +692,11 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 24,
-     "con_valor": 8
+     "ventas": 35,
+     "con_valor": 16
     },
     "Empresarial": {
-     "ventas": 2,
+     "ventas": 3,
      "con_valor": 0
     },
     "IFT": {
@@ -707,11 +738,11 @@
    "opciones_en_lista": 18,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 24,
-     "con_valor": 17
+     "ventas": 35,
+     "con_valor": 28
     },
     "Empresarial": {
-     "ventas": 2,
+     "ventas": 3,
      "con_valor": 1
     },
     "IFT": {
@@ -765,11 +796,11 @@
    "opciones_en_lista": 28,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 24,
-     "con_valor": 1
+     "ventas": 35,
+     "con_valor": 9
     },
     "Empresarial": {
-     "ventas": 2,
+     "ventas": 3,
      "con_valor": 0
     },
     "IFT": {
@@ -778,6 +809,36 @@
     }
    },
    "ejemplos": [
+    {
+     "crudo": [
+      8506
+     ],
+     "texto": "RECREACION. STA MTA"
+    },
+    {
+     "crudo": [
+      8511
+     ],
+     "texto": "DEPORTES STA MTA"
+    },
+    {
+     "crudo": [
+      8506
+     ],
+     "texto": "RECREACION. STA MTA"
+    },
+    {
+     "crudo": [
+      8506
+     ],
+     "texto": "RECREACION. STA MTA"
+    },
+    {
+     "crudo": [
+      8506
+     ],
+     "texto": "RECREACION. STA MTA"
+    },
     {
      "crudo": [
       8506
@@ -793,11 +854,11 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 24,
+     "ventas": 35,
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 2,
+     "ventas": 3,
      "con_valor": 0
     },
     "IFT": {
@@ -814,11 +875,11 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 24,
+     "ventas": 35,
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 2,
+     "ventas": 3,
      "con_valor": 0
     },
     "IFT": {
@@ -835,11 +896,11 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 24,
+     "ventas": 35,
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 2,
+     "ventas": 3,
      "con_valor": 0
     },
     "IFT": {
@@ -856,11 +917,11 @@
    "opciones_en_lista": 7,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 24,
+     "ventas": 35,
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 2,
+     "ventas": 3,
      "con_valor": 0
     },
     "IFT": {
@@ -877,11 +938,11 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 24,
+     "ventas": 35,
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 2,
+     "ventas": 3,
      "con_valor": 0
     },
     "IFT": {
@@ -898,11 +959,11 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 24,
+     "ventas": 35,
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 2,
+     "ventas": 3,
      "con_valor": 0
     },
     "IFT": {
@@ -919,11 +980,11 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 24,
+     "ventas": 35,
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 2,
+     "ventas": 3,
      "con_valor": 0
     },
     "IFT": {
@@ -940,11 +1001,11 @@
    "opciones_en_lista": 13,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 24,
+     "ventas": 35,
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 2,
+     "ventas": 3,
      "con_valor": 0
     },
     "IFT": {
@@ -961,11 +1022,11 @@
    "opciones_en_lista": 2,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 24,
+     "ventas": 35,
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 2,
+     "ventas": 3,
      "con_valor": 0
     },
     "IFT": {
@@ -982,11 +1043,11 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 24,
+     "ventas": 35,
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 2,
+     "ventas": 3,
      "con_valor": 0
     },
     "IFT": {
@@ -1003,11 +1064,11 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 24,
+     "ventas": 35,
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 2,
+     "ventas": 3,
      "con_valor": 0
     },
     "IFT": {
@@ -1024,12 +1085,12 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 24,
-     "con_valor": 24
+     "ventas": 35,
+     "con_valor": 35
     },
     "Empresarial": {
-     "ventas": 2,
-     "con_valor": 2
+     "ventas": 3,
+     "con_valor": 3
     },
     "IFT": {
      "ventas": 2,
@@ -1070,11 +1131,11 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 24,
+     "ventas": 35,
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 2,
+     "ventas": 3,
      "con_valor": 0
     },
     "IFT": {
@@ -1091,11 +1152,11 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 24,
+     "ventas": 35,
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 2,
+     "ventas": 3,
      "con_valor": 0
     },
     "IFT": {
@@ -1112,11 +1173,11 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 24,
+     "ventas": 35,
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 2,
+     "ventas": 3,
      "con_valor": 0
     },
     "IFT": {

@@ -1,20 +1,19 @@
-# Cuadre de ventas 2026-11 (corrida 2026-12-09 13:36 UTC)
+# Cuadre de ventas 2026-11 (corrida 2026-12-10 01:44 UTC)
 
 Rango: 2026-11-01 a 2026-11-30. Se cuentan los negocios en la etapa ganada de cada pipeline de ventas con Fecha de facturacion dentro del rango.
 
 ## Alertas (lo primero que hay que revisar si Operaciones reporta diferencias)
 - Sin alertas: todo negocio ganado del mes quedo contado.
 
-## El mismo soporte de pago en mas de un negocio: 5 casos (2 con el mismo valor)
+## El mismo soporte de pago en mas de un negocio: 4 casos (2 con el mismo valor)
 Mismo archivo y mismo valor = casi seguro venta duplicada. Mismo archivo con valores distintos suele ser un solo pago para varias compras.
 - **MISMO VALOR** #37413 Jessica Luque Garcia $47.400 (2026-11-05); #37527 Jessica Luque Garcia $47.400 (2026-11-05)
 - **MISMO VALOR** #38050 Martha Cabrera Montes $70.000 (2026-11-17); #38052 Martha Cabrera Montes $70.000 (2026-11-17); #38062 Martha Cabrera Montes $70.000 (2026-11-17)
-- #30624 Martha Lorena Celedon de la Rosa $0 (2026-11-05); #37167 Martha Lorena Celedon de la Rosa $169.400 (2026-11-05)
 - #37196 Bienvenida Lopez Hurtado $46.000 (2026-11-04); #37507 Bienvenida Lopez Hurtado $54.800 (2026-11-06)
 - #40180 Maria Jose Garcia Guaman $2.782.200 (2026-11-30); #40181 Maria Jose Garcia Guaman $2.511.600 (2026-11-30)
 
 ## Totales contados por pipeline
-- Individual (pipeline 2, etapa CERRADO GANADO): 273 negocios, $55.369.592
+- Individual (pipeline 2, etapa CERRADO GANADO): 273 negocios, $55.431.792
 - Empresarial (pipeline 1, etapa CERRADO GANADO): 28 negocios, $45.317.100
 - IFT (pipeline 4, etapa CERRADO MATRICULARO): 6 negocios, $228.000
 
@@ -34,9 +33,9 @@ Mismo archivo y mismo valor = casi seguro venta duplicada. Mismo archivo con val
 | Martha Cabrera Montes | Empresarial | 4 | $4.138.200 | $4.138.200 |
 | Martha Cabrera Montes | Individual | 30 | $2.359.692 | $2.359.692 |
 | Martha Lorena Celedon de la Rosa | Empresarial | 4 | $8.136.300 | $8.136.300 |
-| Martha Lorena Celedon de la Rosa | Individual | 43 | $2.614.600 | $2.614.600 |
+| Martha Lorena Celedon de la Rosa | Individual | 42 | $2.660.600 | $2.660.600 |
 | Oriana Yadith Felizzola Ortega | Empresarial | 1 | $216.300 | $216.300 |
-| Oriana Yadith Felizzola Ortega | Individual | 87 | $19.556.400 | $19.556.400 |
+| Oriana Yadith Felizzola Ortega | Individual | 88 | $19.572.600 | $19.572.600 |
 | Victoria Manjarres Jimenez | IFT | 6 | $228.000 | $228.000 |
 | Victoria Manjarres Jimenez | Individual | 8 | $551.700 | $551.700 |
 
@@ -112,7 +111,7 @@ Ninguno.
     - crudo '2026-11-02T19:00:00-05:00' -> '2026-11-02T19:00:00-05:00'
     - crudo '2026-11-02T19:00:00-05:00' -> '2026-11-02T19:00:00-05:00'
     - crudo '2026-11-02T19:00:00-05:00' -> '2026-11-02T19:00:00-05:00'
-- Servicios a utilizar (UF_CRM_1681146110054, tipo enumeration, multiple=True, 18 opciones): Individual: 208/273, Empresarial: 15/28, IFT: 0/6
+- Servicios a utilizar (UF_CRM_1681146110054, tipo enumeration, multiple=True, 18 opciones): Individual: 209/273, Empresarial: 15/28, IFT: 0/6
     - crudo [97] -> 'Recreación'
     - crudo [100] -> 'Teatro'
     - crudo [100] -> 'Teatro'
