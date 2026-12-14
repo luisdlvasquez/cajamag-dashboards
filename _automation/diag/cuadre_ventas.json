@@ -1,5 +1,5 @@
 {
- "generado_utc": "2026-12-14 02:43 UTC",
+ "generado_utc": "2026-12-14 14:54 UTC",
  "rango": {
   "desde": "2026-12-01",
   "hasta": "2026-12-31",
@@ -449,13 +449,13 @@
   {
    "id": "40370",
    "pipeline": "VENTA INDIVIDUAL",
-   "etapa": "SEGUIMIENTO",
+   "etapa": "CERRADO GANADO",
    "asesor": "Victoria Manjarres Jimenez",
-   "fecha_facturacion": null,
-   "fecha_cierre": "2026-12-04",
+   "fecha_facturacion": "2026-12-14",
+   "fecha_cierre": "2026-12-14",
    "fecha_creacion": "2026-12-04",
-   "semantica": "P",
-   "ingreso": 1641500.0,
+   "semantica": "S",
+   "ingreso": 1736500.0,
    "titulo": " (40370)",
    "motivo": "No esta en la etapa ganada"
   },

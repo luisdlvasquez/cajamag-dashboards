@@ -1,4 +1,4 @@
-# Cuadre de ventas 2026-12 (corrida 2026-12-14 02:43 UTC)
+# Cuadre de ventas 2026-12 (corrida 2026-12-14 14:54 UTC)
 
 Rango: 2026-12-01 a 2026-12-31. Se cuentan los negocios en la etapa ganada de cada pipeline de ventas con Fecha de facturacion dentro del rango.
 
@@ -97,7 +97,7 @@ Ninguno.
 | 39926 | Oriana Yadith Felizzola Ortega | VENTA EMPRESARIAL | EN ESPERA DE OC | 2026-12-01 | - | 2026-12-01 | $3.160.480 | No esta en la etapa ganada |
 | 39930 | Oriana Yadith Felizzola Ortega | VENTA EMPRESARIAL | EN ESPERA DE OC | 2026-12-01 | - | 2026-12-01 | $1.196.384 | No esta en la etapa ganada |
 | 40228 | Oriana Yadith Felizzola Ortega | VENTA EMPRESARIAL | CERRADO PERDIDO | 2026-12-03 | - | 2026-12-10 | $2.272.200 | No esta en la etapa ganada |
-| 40370 | Victoria Manjarres Jimenez | VENTA INDIVIDUAL | SEGUIMIENTO | 2026-12-04 | - | 2026-12-04 | $1.641.500 | No esta en la etapa ganada |
+| 40370 | Victoria Manjarres Jimenez | VENTA INDIVIDUAL | CERRADO GANADO | 2026-12-04 | 2026-12-14 | 2026-12-14 | $1.736.500 | No esta en la etapa ganada |
 
 ## Revision puntual de negocios (1)
 | ID | Asesor | Pipeline | Etapa | F. creacion | F. facturacion | F. cierre | Ingreso | Detalle |
