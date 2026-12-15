@@ -1,5 +1,5 @@
 {
- "generado_utc": "2026-12-15 09:00 UTC",
+ "generado_utc": "2026-12-15 13:38 UTC",
  "rango": {
   "desde": "2026-12-01",
   "hasta": "2026-12-31",
@@ -25,10 +25,10 @@
   "4": {
    "tipo_venta": "IFT",
    "etapa_contada": "CERRADO MATRICULARO",
-   "negocios_contados": 2,
+   "negocios_contados": 3,
    "otras_etapas_con_fecha_en_el_mes": {},
-   "valor_contado": 76000.0,
-   "ingreso_bitrix_de_esos_negocios": 76000.0
+   "valor_contado": 1900800.0,
+   "ingreso_bitrix_de_esos_negocios": 1900800.0
   }
  },
  "fuera_por_fecha": [
@@ -641,9 +641,9 @@
     "ingreso_bitrix": 6700000.0
    },
    "IFT": {
-    "negocios": 2,
-    "valor_contado": 76000.0,
-    "ingreso_bitrix": 76000.0
+    "negocios": 3,
+    "valor_contado": 1900800.0,
+    "ingreso_bitrix": 1900800.0
    }
   },
   "Eliana Del Socorro Atuesta Oñate": {
@@ -699,7 +699,7 @@
      "con_valor": 0
     },
     "IFT": {
-     "ventas": 2,
+     "ventas": 3,
      "con_valor": 0
     }
    },
@@ -745,7 +745,7 @@
      "con_valor": 2
     },
     "IFT": {
-     "ventas": 2,
+     "ventas": 3,
      "con_valor": 0
     }
    },
@@ -803,7 +803,7 @@
      "con_valor": 0
     },
     "IFT": {
-     "ventas": 2,
+     "ventas": 3,
      "con_valor": 0
     }
    },
@@ -861,7 +861,7 @@
      "con_valor": 0
     },
     "IFT": {
-     "ventas": 2,
+     "ventas": 3,
      "con_valor": 0
     }
    },
@@ -882,7 +882,7 @@
      "con_valor": 0
     },
     "IFT": {
-     "ventas": 2,
+     "ventas": 3,
      "con_valor": 0
     }
    },
@@ -903,7 +903,7 @@
      "con_valor": 0
     },
     "IFT": {
-     "ventas": 2,
+     "ventas": 3,
      "con_valor": 0
     }
    },
@@ -924,7 +924,7 @@
      "con_valor": 0
     },
     "IFT": {
-     "ventas": 2,
+     "ventas": 3,
      "con_valor": 0
     }
    },
@@ -945,7 +945,7 @@
      "con_valor": 0
     },
     "IFT": {
-     "ventas": 2,
+     "ventas": 3,
      "con_valor": 0
     }
    },
@@ -966,7 +966,7 @@
      "con_valor": 0
     },
     "IFT": {
-     "ventas": 2,
+     "ventas": 3,
      "con_valor": 0
     }
    },
@@ -987,7 +987,7 @@
      "con_valor": 0
     },
     "IFT": {
-     "ventas": 2,
+     "ventas": 3,
      "con_valor": 0
     }
    },
@@ -1008,7 +1008,7 @@
      "con_valor": 0
     },
     "IFT": {
-     "ventas": 2,
+     "ventas": 3,
      "con_valor": 0
     }
    },
@@ -1029,7 +1029,7 @@
      "con_valor": 0
     },
     "IFT": {
-     "ventas": 2,
+     "ventas": 3,
      "con_valor": 0
     }
    },
@@ -1050,7 +1050,7 @@
      "con_valor": 0
     },
     "IFT": {
-     "ventas": 2,
+     "ventas": 3,
      "con_valor": 0
     }
    },
@@ -1071,7 +1071,7 @@
      "con_valor": 0
     },
     "IFT": {
-     "ventas": 2,
+     "ventas": 3,
      "con_valor": 0
     }
    },
@@ -1092,8 +1092,8 @@
      "con_valor": 5
     },
     "IFT": {
-     "ventas": 2,
-     "con_valor": 2
+     "ventas": 3,
+     "con_valor": 3
     }
    },
    "ejemplos": [
@@ -1138,7 +1138,7 @@
      "con_valor": 0
     },
     "IFT": {
-     "ventas": 2,
+     "ventas": 3,
      "con_valor": 0
     }
    },
@@ -1159,7 +1159,7 @@
      "con_valor": 0
     },
     "IFT": {
-     "ventas": 2,
+     "ventas": 3,
      "con_valor": 0
     }
    },
@@ -1180,7 +1180,7 @@
      "con_valor": 0
     },
     "IFT": {
-     "ventas": 2,
+     "ventas": 3,
      "con_valor": 0
     }
    },
