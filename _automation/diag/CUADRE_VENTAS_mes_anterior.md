@@ -1,9 +1,9 @@
-# Cuadre de ventas 2026-11 (corrida 2026-12-15 13:34 UTC)
+# Cuadre de ventas 2026-11 (corrida 2026-12-15 19:49 UTC)
 
 Rango: 2026-11-01 a 2026-11-30. Se cuentan los negocios en la etapa ganada de cada pipeline de ventas con Fecha de facturacion dentro del rango.
 
 ## Alertas (lo primero que hay que revisar si Operaciones reporta diferencias)
-- Sin alertas: todo negocio ganado del mes quedo contado.
+- Consultas a Bitrix fallidas: 1
 
 ## El mismo soporte de pago en mas de un negocio: 4 casos (2 con el mismo valor)
 Mismo archivo y mismo valor = casi seguro venta duplicada. Mismo archivo con valores distintos suele ser un solo pago para varias compras.
@@ -148,4 +148,4 @@ Ninguno.
 ## Ventas contadas por seccion del catalogo de productos de Bitrix
 Sin datos (las lineas no traen producto del catalogo).
 
-Consultas a Bitrix que fallaron tras reintentos: 0 []
+Consultas a Bitrix que fallaron tras reintentos: 1 ['crm.company.get?ID=9340']

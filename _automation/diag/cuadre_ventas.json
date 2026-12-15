@@ -1,5 +1,5 @@
 {
- "generado_utc": "2026-12-15 13:38 UTC",
+ "generado_utc": "2026-12-15 19:55 UTC",
  "rango": {
   "desde": "2026-12-01",
   "hasta": "2026-12-31",
@@ -9,18 +9,18 @@
   "2": {
    "tipo_venta": "Individual",
    "etapa_contada": "CERRADO GANADO",
-   "negocios_contados": 59,
+   "negocios_contados": 62,
    "otras_etapas_con_fecha_en_el_mes": {},
-   "valor_contado": 60892210.79,
-   "ingreso_bitrix_de_esos_negocios": 60892210.79
+   "valor_contado": 65993610.79,
+   "ingreso_bitrix_de_esos_negocios": 65993610.79
   },
   "1": {
    "tipo_venta": "Empresarial",
    "etapa_contada": "CERRADO GANADO",
-   "negocios_contados": 5,
+   "negocios_contados": 7,
    "otras_etapas_con_fecha_en_el_mes": {},
-   "valor_contado": 10467700.0,
-   "ingreso_bitrix_de_esos_negocios": 10467700.0
+   "valor_contado": 14824564.0,
+   "ingreso_bitrix_de_esos_negocios": 14824564.0
   },
   "4": {
    "tipo_venta": "IFT",
@@ -525,19 +525,6 @@
    "motivo": "No esta en la etapa ganada"
   },
   {
-   "id": "39930",
-   "pipeline": "VENTA EMPRESARIAL",
-   "etapa": "EN ESPERA DE OC",
-   "asesor": "Oriana Yadith Felizzola Ortega",
-   "fecha_facturacion": null,
-   "fecha_cierre": "2026-12-01",
-   "fecha_creacion": "2026-12-01",
-   "semantica": "P",
-   "ingreso": 1196384.0,
-   "titulo": "AGUAS DE ARACATACA SA ESP (39930)",
-   "motivo": "No esta en la etapa ganada"
-  },
-  {
    "id": "40072",
    "pipeline": "VENTA EMPRESARIAL",
    "etapa": "CERRADO PERDIDO",
@@ -579,9 +566,9 @@
     "ingreso_bitrix": 3331600.0
    },
    "Empresarial": {
-    "negocios": 1,
-    "valor_contado": 226400.0,
-    "ingreso_bitrix": 226400.0
+    "negocios": 2,
+    "valor_contado": 1422784.0,
+    "ingreso_bitrix": 1422784.0
    }
   },
   "Karen Liseth Cantillo De la Cruz": {
@@ -593,9 +580,9 @@
   },
   "Maria Jose Garcia Guaman": {
    "Individual": {
-    "negocios": 12,
-    "valor_contado": 7004100.0,
-    "ingreso_bitrix": 7004100.0
+    "negocios": 14,
+    "valor_contado": 12012100.0,
+    "ingreso_bitrix": 12012100.0
    }
   },
   "Bienvenida Lopez Hurtado": {
@@ -631,9 +618,9 @@
   },
   "Victoria Manjarres Jimenez": {
    "Individual": {
-    "negocios": 2,
-    "valor_contado": 2204500.0,
-    "ingreso_bitrix": 2204500.0
+    "negocios": 3,
+    "valor_contado": 2297900.0,
+    "ingreso_bitrix": 2297900.0
    },
    "Empresarial": {
     "negocios": 1,
@@ -659,10 +646,19 @@
     "valor_contado": 115000.0,
     "ingreso_bitrix": 115000.0
    }
+  },
+  "Jessica Luque Garcia": {
+   "Empresarial": {
+    "negocios": 1,
+    "valor_contado": 3160480.0,
+    "ingreso_bitrix": 3160480.0
+   }
   }
  },
- "batch_fallidos": 0,
- "batch_fallidos_detalle": [],
+ "batch_fallidos": 1,
+ "batch_fallidos_detalle": [
+  "crm.company.get?ID=9340"
+ ],
  "secciones_producto": {},
  "lineas_sin_producto_catalogo": 0,
  "negocios_consultados": [
@@ -691,11 +687,11 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 59,
-     "con_valor": 29
+     "ventas": 62,
+     "con_valor": 30
     },
     "Empresarial": {
-     "ventas": 5,
+     "ventas": 7,
      "con_valor": 0
     },
     "IFT": {
@@ -737,11 +733,11 @@
    "opciones_en_lista": 18,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 59,
+     "ventas": 62,
      "con_valor": 42
     },
     "Empresarial": {
-     "ventas": 5,
+     "ventas": 7,
      "con_valor": 2
     },
     "IFT": {
@@ -795,11 +791,11 @@
    "opciones_en_lista": 28,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 59,
+     "ventas": 62,
      "con_valor": 22
     },
     "Empresarial": {
-     "ventas": 5,
+     "ventas": 7,
      "con_valor": 0
     },
     "IFT": {
@@ -853,11 +849,11 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 59,
+     "ventas": 62,
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 5,
+     "ventas": 7,
      "con_valor": 0
     },
     "IFT": {
@@ -874,11 +870,11 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 59,
+     "ventas": 62,
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 5,
+     "ventas": 7,
      "con_valor": 0
     },
     "IFT": {
@@ -895,11 +891,11 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 59,
+     "ventas": 62,
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 5,
+     "ventas": 7,
      "con_valor": 0
     },
     "IFT": {
@@ -916,11 +912,11 @@
    "opciones_en_lista": 7,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 59,
+     "ventas": 62,
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 5,
+     "ventas": 7,
      "con_valor": 0
     },
     "IFT": {
@@ -937,11 +933,11 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 59,
+     "ventas": 62,
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 5,
+     "ventas": 7,
      "con_valor": 0
     },
     "IFT": {
@@ -958,11 +954,11 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 59,
+     "ventas": 62,
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 5,
+     "ventas": 7,
      "con_valor": 0
     },
     "IFT": {
@@ -979,11 +975,11 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 59,
+     "ventas": 62,
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 5,
+     "ventas": 7,
      "con_valor": 0
     },
     "IFT": {
@@ -1000,11 +996,11 @@
    "opciones_en_lista": 13,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 59,
+     "ventas": 62,
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 5,
+     "ventas": 7,
      "con_valor": 0
     },
     "IFT": {
@@ -1021,11 +1017,11 @@
    "opciones_en_lista": 2,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 59,
+     "ventas": 62,
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 5,
+     "ventas": 7,
      "con_valor": 0
     },
     "IFT": {
@@ -1042,11 +1038,11 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 59,
+     "ventas": 62,
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 5,
+     "ventas": 7,
      "con_valor": 0
     },
     "IFT": {
@@ -1063,11 +1059,11 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 59,
+     "ventas": 62,
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 5,
+     "ventas": 7,
      "con_valor": 0
     },
     "IFT": {
@@ -1084,12 +1080,12 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 59,
-     "con_valor": 59
+     "ventas": 62,
+     "con_valor": 62
     },
     "Empresarial": {
-     "ventas": 5,
-     "con_valor": 5
+     "ventas": 7,
+     "con_valor": 7
     },
     "IFT": {
      "ventas": 3,
@@ -1130,11 +1126,11 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 59,
+     "ventas": 62,
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 5,
+     "ventas": 7,
      "con_valor": 0
     },
     "IFT": {
@@ -1151,11 +1147,11 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 59,
+     "ventas": 62,
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 5,
+     "ventas": 7,
      "con_valor": 0
     },
     "IFT": {
@@ -1172,11 +1168,11 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 59,
+     "ventas": 62,
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 5,
+     "ventas": 7,
      "con_valor": 0
     },
     "IFT": {
