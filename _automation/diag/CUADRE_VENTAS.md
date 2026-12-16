@@ -1,4 +1,4 @@
-# Cuadre de ventas 2026-12 (corrida 2026-12-16 12:01 UTC)
+# Cuadre de ventas 2026-12 (corrida 2026-12-16 15:33 UTC)
 
 Rango: 2026-12-01 a 2026-12-31. Se cuentan los negocios en la etapa ganada de cada pipeline de ventas con Fecha de facturacion dentro del rango.
 
@@ -26,13 +26,12 @@ Posibles ventas no contadas, por asesor (revisar con Operaciones):
 | Eliana Del Socorro Atuesta Oñate | Individual | 1 | $45.516.411 | $45.516.411 |
 | Elicenith Carvajalino Del Toro | Individual | 2 | $115.000 | $115.000 |
 | Holman Marin Romero | Individual | 2 | $138.000 | $138.000 |
-| Jessica Luque Garcia | Empresarial | 1 | $3.160.480 | $3.160.480 |
 | Karen Liseth Cantillo De la Cruz | Individual | 5 | $357.800 | $357.800 |
 | Maria Jose Garcia Guaman | Individual | 15 | $12.238.500 | $12.238.500 |
 | Martha Cabrera Montes | Individual | 5 | $316.800 | $316.800 |
 | Martha Lorena Celedon de la Rosa | Empresarial | 2 | $2.414.300 | $2.414.300 |
 | Martha Lorena Celedon de la Rosa | Individual | 1 | $64.200 | $64.200 |
-| Oriana Yadith Felizzola Ortega | Empresarial | 2 | $1.422.784 | $1.422.784 |
+| Oriana Yadith Felizzola Ortega | Empresarial | 3 | $4.583.264 | $4.583.264 |
 | Oriana Yadith Felizzola Ortega | Individual | 7 | $3.331.600 | $3.331.600 |
 | Victoria Manjarres Jimenez | Empresarial | 1 | $6.700.000 | $6.700.000 |
 | Victoria Manjarres Jimenez | IFT | 3 | $1.900.800 | $1.900.800 |

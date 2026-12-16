@@ -1,5 +1,5 @@
 {
- "generado_utc": "2026-12-16 12:01 UTC",
+ "generado_utc": "2026-12-16 15:33 UTC",
  "rango": {
   "desde": "2026-12-01",
   "hasta": "2026-12-31",
@@ -566,9 +566,9 @@
     "ingreso_bitrix": 3331600.0
    },
    "Empresarial": {
-    "negocios": 2,
-    "valor_contado": 1422784.0,
-    "ingreso_bitrix": 1422784.0
+    "negocios": 3,
+    "valor_contado": 4583264.0,
+    "ingreso_bitrix": 4583264.0
    }
   },
   "Karen Liseth Cantillo De la Cruz": {
@@ -645,13 +645,6 @@
     "negocios": 2,
     "valor_contado": 115000.0,
     "ingreso_bitrix": 115000.0
-   }
-  },
-  "Jessica Luque Garcia": {
-   "Empresarial": {
-    "negocios": 1,
-    "valor_contado": 3160480.0,
-    "ingreso_bitrix": 3160480.0
    }
   }
  },
