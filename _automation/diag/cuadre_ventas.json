@@ -1,5 +1,5 @@
 {
- "generado_utc": "2026-12-16 20:31 UTC",
+ "generado_utc": "2026-12-17 01:41 UTC",
  "rango": {
   "desde": "2026-12-01",
   "hasta": "2026-12-31",
@@ -17,10 +17,10 @@
   "1": {
    "tipo_venta": "Empresarial",
    "etapa_contada": "CERRADO GANADO",
-   "negocios_contados": 7,
+   "negocios_contados": 11,
    "otras_etapas_con_fecha_en_el_mes": {},
-   "valor_contado": 14824564.0,
-   "ingreso_bitrix_de_esos_negocios": 14824564.0
+   "valor_contado": 27101564.0,
+   "ingreso_bitrix_de_esos_negocios": 27101564.0
   },
   "4": {
    "tipo_venta": "IFT",
@@ -443,6 +443,38 @@
    "producto": "Perros calientes mas bebidad",
    "precio": 12000.0,
    "cantidad": 500.0
+  },
+  {
+   "id": "40883",
+   "pipeline": "VENTA EMPRESARIAL",
+   "etapa": "CERRADO GANADO",
+   "asesor": "Holman Marin Romero",
+   "fecha_facturacion": "2026-12-14",
+   "fecha_cierre": "2026-12-16",
+   "fecha_creacion": "2026-12-16",
+   "semantica": "S",
+   "ingreso": 3888000.0,
+   "titulo": "CLINICA LA MILAGROSA SA (40883)",
+   "motivo": "Precio/cantidad sospechosos",
+   "producto": "Almuerzo: 150 gr de pollo - 150 gr Cerdo- papa cocida- marzorca y salsa criolla",
+   "precio": 26000.0,
+   "cantidad": 125.0
+  },
+  {
+   "id": "40883",
+   "pipeline": "VENTA EMPRESARIAL",
+   "etapa": "CERRADO GANADO",
+   "asesor": "Holman Marin Romero",
+   "fecha_facturacion": "2026-12-14",
+   "fecha_cierre": "2026-12-16",
+   "fecha_creacion": "2026-12-16",
+   "semantica": "S",
+   "ingreso": 3888000.0,
+   "titulo": "CLINICA LA MILAGROSA SA (40883)",
+   "motivo": "Precio/cantidad sospechosos",
+   "producto": "Gaseosa Pet 400 mlt",
+   "precio": 5000.0,
+   "cantidad": 125.0
   }
  ],
  "no_ganados_del_mes": [
@@ -614,6 +646,11 @@
     "negocios": 2,
     "valor_contado": 138000.0,
     "ingreso_bitrix": 138000.0
+   },
+   "Empresarial": {
+    "negocios": 4,
+    "valor_contado": 12277000.0,
+    "ingreso_bitrix": 12277000.0
    }
   },
   "Victoria Manjarres Jimenez": {
@@ -684,7 +721,7 @@
      "con_valor": 30
     },
     "Empresarial": {
-     "ventas": 7,
+     "ventas": 11,
      "con_valor": 0
     },
     "IFT": {
@@ -730,7 +767,7 @@
      "con_valor": 42
     },
     "Empresarial": {
-     "ventas": 7,
+     "ventas": 11,
      "con_valor": 2
     },
     "IFT": {
@@ -788,7 +825,7 @@
      "con_valor": 22
     },
     "Empresarial": {
-     "ventas": 7,
+     "ventas": 11,
      "con_valor": 0
     },
     "IFT": {
@@ -846,7 +883,7 @@
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 7,
+     "ventas": 11,
      "con_valor": 0
     },
     "IFT": {
@@ -867,7 +904,7 @@
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 7,
+     "ventas": 11,
      "con_valor": 0
     },
     "IFT": {
@@ -888,7 +925,7 @@
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 7,
+     "ventas": 11,
      "con_valor": 0
     },
     "IFT": {
@@ -909,7 +946,7 @@
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 7,
+     "ventas": 11,
      "con_valor": 0
     },
     "IFT": {
@@ -930,7 +967,7 @@
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 7,
+     "ventas": 11,
      "con_valor": 0
     },
     "IFT": {
@@ -951,7 +988,7 @@
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 7,
+     "ventas": 11,
      "con_valor": 0
     },
     "IFT": {
@@ -972,7 +1009,7 @@
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 7,
+     "ventas": 11,
      "con_valor": 0
     },
     "IFT": {
@@ -993,7 +1030,7 @@
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 7,
+     "ventas": 11,
      "con_valor": 0
     },
     "IFT": {
@@ -1014,7 +1051,7 @@
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 7,
+     "ventas": 11,
      "con_valor": 0
     },
     "IFT": {
@@ -1035,7 +1072,7 @@
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 7,
+     "ventas": 11,
      "con_valor": 0
     },
     "IFT": {
@@ -1056,7 +1093,7 @@
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 7,
+     "ventas": 11,
      "con_valor": 0
     },
     "IFT": {
@@ -1077,8 +1114,8 @@
      "con_valor": 67
     },
     "Empresarial": {
-     "ventas": 7,
-     "con_valor": 7
+     "ventas": 11,
+     "con_valor": 11
     },
     "IFT": {
      "ventas": 6,
@@ -1123,7 +1160,7 @@
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 7,
+     "ventas": 11,
      "con_valor": 0
     },
     "IFT": {
@@ -1144,7 +1181,7 @@
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 7,
+     "ventas": 11,
      "con_valor": 0
     },
     "IFT": {
@@ -1165,7 +1202,7 @@
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 7,
+     "ventas": 11,
      "con_valor": 0
     },
     "IFT": {
