@@ -1,4 +1,4 @@
-# Cuadre de ventas 2026-12 (corrida 2026-12-17 17:27 UTC)
+# Cuadre de ventas 2026-12 (corrida 2026-12-17 21:36 UTC)
 
 Rango: 2026-12-01 a 2026-12-31. Se cuentan los negocios en la etapa ganada de cada pipeline de ventas con Fecha de facturacion dentro del rango.
 
@@ -14,7 +14,7 @@ Posibles ventas no contadas, por asesor (revisar con Operaciones):
 - Oriana Yadith Felizzola Ortega: $16.200
 
 ## Totales contados por pipeline
-- Individual (pipeline 2, etapa CERRADO GANADO): 72 negocios, $68.840.611
+- Individual (pipeline 2, etapa CERRADO GANADO): 77 negocios, $69.103.611
 - Empresarial (pipeline 1, etapa CERRADO GANADO): 11 negocios, $27.101.564
 - IFT (pipeline 4, etapa CERRADO MATRICULARO): 6 negocios, $2.014.800
 
@@ -28,7 +28,7 @@ Posibles ventas no contadas, por asesor (revisar con Operaciones):
 | Holman Marin Romero | Empresarial | 4 | $12.277.000 | $12.277.000 |
 | Holman Marin Romero | Individual | 2 | $138.000 | $138.000 |
 | Karen Liseth Cantillo De la Cruz | Individual | 5 | $357.800 | $357.800 |
-| Maria Jose Garcia Guaman | Individual | 19 | $12.445.500 | $12.445.500 |
+| Maria Jose Garcia Guaman | Individual | 24 | $12.708.500 | $12.708.500 |
 | Martha Cabrera Montes | Individual | 5 | $316.800 | $316.800 |
 | Martha Lorena Celedon de la Rosa | Empresarial | 2 | $2.414.300 | $2.414.300 |
 | Martha Lorena Celedon de la Rosa | Individual | 1 | $64.200 | $64.200 |
@@ -111,36 +111,36 @@ Ninguno.
 | 30843 | Maria Jose Garcia Guaman | VENTA INDIVIDUAL | CERRADO GANADO | 2026-09-01 | 2026-09-01 | 2026-09-01 | $7.092.700 | Revision puntual [cat 2, stage C2:WON, fact. cruda '2026-08-31T19:00:00-05:00'] |
 
 ## Campos de servicio en Bitrix (cuantas ventas contadas los traen llenos)
-- Fecha de prestación del servicio (UF_CRM_1679953828661, tipo date, multiple=False, 0 opciones): Individual: 35/72, Empresarial: 0/11, IFT: 0/6
+- Fecha de prestación del servicio (UF_CRM_1679953828661, tipo date, multiple=False, 0 opciones): Individual: 35/77, Empresarial: 0/11, IFT: 0/6
     - crudo '2026-06-28T19:00:00-05:00' -> '2026-06-28T19:00:00-05:00'
     - crudo '2026-11-30T19:00:00-05:00' -> '2026-11-30T19:00:00-05:00'
     - crudo '2026-11-30T19:00:00-05:00' -> '2026-11-30T19:00:00-05:00'
-- Servicios a utilizar (UF_CRM_1681146110054, tipo enumeration, multiple=True, 18 opciones): Individual: 47/72, Empresarial: 2/11, IFT: 0/6
+- Servicios a utilizar (UF_CRM_1681146110054, tipo enumeration, multiple=True, 18 opciones): Individual: 47/77, Empresarial: 2/11, IFT: 0/6
     - crudo [97] -> 'Recreación'
     - crudo [102] -> 'Turismo Social'
     - crudo [97] -> 'Recreación'
-- Servicios a cotizar (UF_CRM_1681146530307, tipo enumeration, multiple=True, 28 opciones): Individual: 27/72, Empresarial: 0/11, IFT: 0/6
+- Servicios a cotizar (UF_CRM_1681146530307, tipo enumeration, multiple=True, 28 opciones): Individual: 27/77, Empresarial: 0/11, IFT: 0/6
     - crudo [8506] -> 'RECREACION. STA MTA'
     - crudo [8511] -> 'DEPORTES STA MTA'
     - crudo [8506] -> 'RECREACION. STA MTA'
-- Lugar de prestación del servicio (UF_CRM_1681147127230, tipo string, multiple=False, 0 opciones): Individual: 0/72, Empresarial: 0/11, IFT: 0/6
-- Orden de servicio (UF_CRM_1681148244917, tipo file, multiple=False, 0 opciones): Individual: 0/72, Empresarial: 0/11, IFT: 0/6
-- Cotización servicio (UF_CRM_1698765695579, tipo file, multiple=False, 0 opciones): Individual: 0/72, Empresarial: 0/11, IFT: 0/6
-- Servicios (UF_CRM_1743799505479, tipo enumeration, multiple=True, 7 opciones): Individual: 0/72, Empresarial: 0/11, IFT: 0/6
-- Presentación portafolio de servicios (UF_CRM_1746571632920, tipo double, multiple=False, 0 opciones): Individual: 0/72, Empresarial: 0/11, IFT: 0/6
-- Feria de servicios (UF_CRM_1746571663870, tipo double, multiple=False, 0 opciones): Individual: 0/72, Empresarial: 0/11, IFT: 0/6
-- Charla de servicios (UF_CRM_1746571681662, tipo double, multiple=False, 0 opciones): Individual: 0/72, Empresarial: 0/11, IFT: 0/6
-- Servicio o área solicitante (UF_CRM_68B71BBA2BFC7, tipo enumeration, multiple=False, 13 opciones): Individual: 0/72, Empresarial: 0/11, IFT: 0/6
-- En cumplimiento de la Ley 1581 de 2012, autorizo que la información suministrada sea utilizada por Cajamag para realizar inscripción a su Agencia de Empleo y promoción de los servicios y actividades de la Caja.                                  (UF_CRM_1757437583566, tipo enumeration, multiple=False, 2 opciones): Individual: 0/72, Empresarial: 0/11, IFT: 0/6
-- Fecha orden de servicio (UF_CRM_1759868249553, tipo date, multiple=False, 0 opciones): Individual: 0/72, Empresarial: 0/11, IFT: 0/6
-- Orden de Servicio (UF_CRM_1759868270967, tipo file, multiple=False, 0 opciones): Individual: 0/72, Empresarial: 0/11, IFT: 0/6
-- Aprobación Servicios Sociales (P) (UF_CRM_1774136849, tipo boolean, multiple=False, 0 opciones): Individual: 72/72, Empresarial: 11/11, IFT: 6/6
+- Lugar de prestación del servicio (UF_CRM_1681147127230, tipo string, multiple=False, 0 opciones): Individual: 0/77, Empresarial: 0/11, IFT: 0/6
+- Orden de servicio (UF_CRM_1681148244917, tipo file, multiple=False, 0 opciones): Individual: 0/77, Empresarial: 0/11, IFT: 0/6
+- Cotización servicio (UF_CRM_1698765695579, tipo file, multiple=False, 0 opciones): Individual: 0/77, Empresarial: 0/11, IFT: 0/6
+- Servicios (UF_CRM_1743799505479, tipo enumeration, multiple=True, 7 opciones): Individual: 0/77, Empresarial: 0/11, IFT: 0/6
+- Presentación portafolio de servicios (UF_CRM_1746571632920, tipo double, multiple=False, 0 opciones): Individual: 0/77, Empresarial: 0/11, IFT: 0/6
+- Feria de servicios (UF_CRM_1746571663870, tipo double, multiple=False, 0 opciones): Individual: 0/77, Empresarial: 0/11, IFT: 0/6
+- Charla de servicios (UF_CRM_1746571681662, tipo double, multiple=False, 0 opciones): Individual: 0/77, Empresarial: 0/11, IFT: 0/6
+- Servicio o área solicitante (UF_CRM_68B71BBA2BFC7, tipo enumeration, multiple=False, 13 opciones): Individual: 0/77, Empresarial: 0/11, IFT: 0/6
+- En cumplimiento de la Ley 1581 de 2012, autorizo que la información suministrada sea utilizada por Cajamag para realizar inscripción a su Agencia de Empleo y promoción de los servicios y actividades de la Caja.                                  (UF_CRM_1757437583566, tipo enumeration, multiple=False, 2 opciones): Individual: 0/77, Empresarial: 0/11, IFT: 0/6
+- Fecha orden de servicio (UF_CRM_1759868249553, tipo date, multiple=False, 0 opciones): Individual: 0/77, Empresarial: 0/11, IFT: 0/6
+- Orden de Servicio (UF_CRM_1759868270967, tipo file, multiple=False, 0 opciones): Individual: 0/77, Empresarial: 0/11, IFT: 0/6
+- Aprobación Servicios Sociales (P) (UF_CRM_1774136849, tipo boolean, multiple=False, 0 opciones): Individual: 77/77, Empresarial: 11/11, IFT: 6/6
     - crudo '0' -> '0'
     - crudo '0' -> '0'
     - crudo '0' -> '0'
-- Fecha sugerida por el servicio para iniciar la promoción (p) (UF_CRM_1775067706043, tipo date, multiple=False, 0 opciones): Individual: 0/72, Empresarial: 0/11, IFT: 0/6
-- Fecha de visto bueno del servicio (p) (UF_CRM_1776784114702, tipo date, multiple=False, 0 opciones): Individual: 0/72, Empresarial: 0/11, IFT: 0/6
-- Fecha sugerida por el servicio para iniciar promoción  (UF_CRM_1783756151828, tipo date, multiple=False, 0 opciones): Individual: 0/72, Empresarial: 0/11, IFT: 0/6
+- Fecha sugerida por el servicio para iniciar la promoción (p) (UF_CRM_1775067706043, tipo date, multiple=False, 0 opciones): Individual: 0/77, Empresarial: 0/11, IFT: 0/6
+- Fecha de visto bueno del servicio (p) (UF_CRM_1776784114702, tipo date, multiple=False, 0 opciones): Individual: 0/77, Empresarial: 0/11, IFT: 0/6
+- Fecha sugerida por el servicio para iniciar promoción  (UF_CRM_1783756151828, tipo date, multiple=False, 0 opciones): Individual: 0/77, Empresarial: 0/11, IFT: 0/6
 
 ## Ventas contadas por seccion del catalogo de productos de Bitrix
 Sin datos (las lineas no traen producto del catalogo).
