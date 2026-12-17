@@ -1,5 +1,5 @@
 {
- "generado_utc": "2026-12-17 06:34 UTC",
+ "generado_utc": "2026-12-17 17:27 UTC",
  "rango": {
   "desde": "2026-12-01",
   "hasta": "2026-12-31",
@@ -531,6 +531,19 @@
    "motivo": "No esta en la etapa ganada"
   },
   {
+   "id": "37936",
+   "pipeline": "VENTA EMPRESARIAL",
+   "etapa": "CERRADO PERDIDO",
+   "asesor": "Karen Liseth Cantillo De la Cruz",
+   "fecha_facturacion": null,
+   "fecha_cierre": "2026-12-17",
+   "fecha_creacion": "2026-11-17",
+   "semantica": "F",
+   "ingreso": 1984000.0,
+   "titulo": "METALICAS Y ALUMINIOS WILLIAMS S A S (37936)",
+   "motivo": "No esta en la etapa ganada"
+  },
+  {
    "id": "39114",
    "pipeline": "VENTA EMPRESARIAL",
    "etapa": "CERRADO PERDIDO",
@@ -580,6 +593,19 @@
    "semantica": "F",
    "ingreso": 2272200.0,
    "titulo": "INVERSIONES ATEP SAS (40228)",
+   "motivo": "No esta en la etapa ganada"
+  },
+  {
+   "id": "40904",
+   "pipeline": "VENTA EMPRESARIAL",
+   "etapa": "AFINACIÓN PROPUESTA",
+   "asesor": "Karen Liseth Cantillo De la Cruz",
+   "fecha_facturacion": null,
+   "fecha_cierre": "2026-12-17",
+   "fecha_creacion": "2026-12-17",
+   "semantica": "P",
+   "ingreso": 3563000.0,
+   "titulo": "ER INGENIERIA & CONFORT S A S (40904)",
    "motivo": "No esta en la etapa ganada"
   }
  ],

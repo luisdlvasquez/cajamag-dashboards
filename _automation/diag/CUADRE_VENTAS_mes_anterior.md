@@ -1,4 +1,4 @@
-# Cuadre de ventas 2026-11 (corrida 2026-12-17 06:29 UTC)
+# Cuadre de ventas 2026-11 (corrida 2026-12-17 17:21 UTC)
 
 Rango: 2026-11-01 a 2026-11-30. Se cuentan los negocios en la etapa ganada de cada pipeline de ventas con Fecha de facturacion dentro del rango.
 
@@ -71,7 +71,7 @@ Ninguno.
 | 27708 | Karen Liseth Cantillo De la Cruz | VENTA INDIVIDUAL | CERRADO PERDIDO | 2026-08-05 | - | 2026-11-19 | $591.700 | No esta en la etapa ganada |
 | 29718 | Karen Liseth Cantillo De la Cruz | VENTA INDIVIDUAL | CERRADO PERDIDO | 2026-08-24 | - | 2026-11-19 | $1.824.800 | No esta en la etapa ganada |
 | 35912 | Karen Liseth Cantillo De la Cruz | VENTA EMPRESARIAL | CERRADO PERDIDO | 2026-10-19 | - | 2026-11-09 | $2.387.500 | No esta en la etapa ganada |
-| 37936 | Karen Liseth Cantillo De la Cruz | VENTA EMPRESARIAL | EN ESPERA DE OC | 2026-11-17 | - | 2026-11-17 | $1.984.000 | No esta en la etapa ganada |
+| 37936 | Karen Liseth Cantillo De la Cruz | VENTA EMPRESARIAL | CERRADO PERDIDO | 2026-11-17 | - | 2026-12-17 | $1.984.000 | No esta en la etapa ganada |
 | 38088 | Karen Liseth Cantillo De la Cruz | VENTA EMPRESARIAL | CERRADO PERDIDO | 2026-11-18 | - | 2026-11-18 | $14.570.000 | No esta en la etapa ganada |
 | 39080 | Karen Liseth Cantillo De la Cruz | VENTA EMPRESARIAL | CERRADO PERDIDO | 2026-11-24 | - | 2026-11-27 | $680.000 | No esta en la etapa ganada |
 | 39672 | Karen Liseth Cantillo De la Cruz | VENTA EMPRESARIAL | CERRADO PERDIDO | 2026-11-30 | - | 2026-11-30 | $7.097.500 | No esta en la etapa ganada |

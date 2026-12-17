@@ -1,4 +1,4 @@
-# Cuadre de ventas 2026-12 (corrida 2026-12-17 06:34 UTC)
+# Cuadre de ventas 2026-12 (corrida 2026-12-17 17:27 UTC)
 
 Rango: 2026-12-01 a 2026-12-31. Se cuentan los negocios en la etapa ganada de cada pipeline de ventas con Fecha de facturacion dentro del rango.
 
@@ -91,12 +91,14 @@ Ninguno.
 | 40883 | Holman Marin Romero | VENTA EMPRESARIAL | CERRADO GANADO | 2026-12-16 | 2026-12-14 | 2026-12-16 | $3.888.000 | Precio/cantidad sospechosos (Gaseosa Pet 400 mlt: precio 5000.0, cant. 125.0) |
 | 37298 | Victoria Manjarres Jimenez | VENTA EMPRESARIAL | CERRADO GANADO | 2026-11-06 | 2026-12-04 | 2026-12-04 | $6.700.000 | Precio/cantidad sospechosos (Perros calientes mas bebidad: precio 12000.0, cant. 500.0) |
 
-## Negocios creados o cerrados en el mes que NO estan ganados (abiertos o perdidos, con valor) (8)
+## Negocios creados o cerrados en el mes que NO estan ganados (abiertos o perdidos, con valor) (10)
 | ID | Asesor | Pipeline | Etapa | F. creacion | F. facturacion | F. cierre | Ingreso | Detalle |
 |---|---|---|---|---|---|---|---:|---|
 | 24745 | Bienvenida Lopez Hurtado | VENTA EMPRESARIAL | CERRADO PERDIDO | 2026-06-30 | - | 2026-12-01 | $3.161.800 | No esta en la etapa ganada |
 | 26824 | Bienvenida Lopez Hurtado | VENTA EMPRESARIAL | CERRADO PERDIDO | 2026-07-25 | - | 2026-12-01 | $832.400 | No esta en la etapa ganada |
 | 40072 | Bienvenida Lopez Hurtado | VENTA EMPRESARIAL | CERRADO PERDIDO | 2026-12-01 | - | 2026-12-01 | $4.863.000 | No esta en la etapa ganada |
+| 37936 | Karen Liseth Cantillo De la Cruz | VENTA EMPRESARIAL | CERRADO PERDIDO | 2026-11-17 | - | 2026-12-17 | $1.984.000 | No esta en la etapa ganada |
+| 40904 | Karen Liseth Cantillo De la Cruz | VENTA EMPRESARIAL | AFINACIÓN PROPUESTA | 2026-12-17 | - | 2026-12-17 | $3.563.000 | No esta en la etapa ganada |
 | 36442 | Oriana Yadith Felizzola Ortega | VENTA EMPRESARIAL | CERRADO PERDIDO | 2026-10-26 | - | 2026-12-03 | $141.500 | No esta en la etapa ganada |
 | 36984 | Oriana Yadith Felizzola Ortega | VENTA EMPRESARIAL | CERRADO PERDIDO | 2026-11-03 | - | 2026-12-03 | $4.368.000 | No esta en la etapa ganada |
 | 39114 | Oriana Yadith Felizzola Ortega | VENTA EMPRESARIAL | CERRADO PERDIDO | 2026-11-25 | - | 2026-12-07 | $410.600 | No esta en la etapa ganada |
