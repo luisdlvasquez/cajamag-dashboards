@@ -1,4 +1,4 @@
-# Cuadre de ventas 2026-11 (corrida 2026-12-18 16:58 UTC)
+# Cuadre de ventas 2026-11 (corrida 2026-12-18 21:19 UTC)
 
 Rango: 2026-11-01 a 2026-11-30. Se cuentan los negocios en la etapa ganada de cada pipeline de ventas con Fecha de facturacion dentro del rango.
 
@@ -77,7 +77,7 @@ Ninguno.
 | 39672 | Karen Liseth Cantillo De la Cruz | VENTA EMPRESARIAL | CERRADO PERDIDO | 2026-11-30 | - | 2026-11-30 | $7.097.500 | No esta en la etapa ganada |
 | 37659 | Maria Jose Garcia Guaman | VENTA EMPRESARIAL | CERRADO PERDIDO | 2026-11-11 | - | 2026-11-11 | $22.815.000 | No esta en la etapa ganada |
 | 38140 | Maria Jose Garcia Guaman | VENTA EMPRESARIAL | CERRADO PERDIDO | 2026-11-18 | - | 2026-11-18 | $18.875.000 | No esta en la etapa ganada |
-| 38148 | Maria Jose Garcia Guaman | VENTA EMPRESARIAL | IDENTIFICACIÓN EMPRESA | 2026-11-18 | - | 2026-11-18 | $4.208.864 | No esta en la etapa ganada |
+| 38148 | Maria Jose Garcia Guaman | VENTA EMPRESARIAL | CERRADO PERDIDO | 2026-11-18 | - | 2026-12-18 | $4.208.864 | No esta en la etapa ganada |
 | 13438 | Martha Cabrera Montes | VENTA EMPRESARIAL | CERRADO PERDIDO | 2025-10-23 | - | 2026-11-27 | $1.892.200 | No esta en la etapa ganada |
 | 37449 | Martha Cabrera Montes | VENTA EMPRESARIAL | CERRADO PERDIDO | 2026-11-09 | - | 2026-11-16 | $6.076.100 | No esta en la etapa ganada |
 | 37462 | Martha Cabrera Montes | VENTA EMPRESARIAL | AFINACIÓN PROPUESTA | 2026-11-09 | - | 2026-11-09 | $3.446.000 | No esta en la etapa ganada |
