@@ -1,5 +1,5 @@
 {
- "generado_utc": "2026-12-18 05:56 UTC",
+ "generado_utc": "2026-12-18 17:06 UTC",
  "rango": {
   "desde": "2026-12-01",
   "hasta": "2026-12-31",
@@ -9,10 +9,10 @@
   "2": {
    "tipo_venta": "Individual",
    "etapa_contada": "CERRADO GANADO",
-   "negocios_contados": 77,
+   "negocios_contados": 78,
    "otras_etapas_con_fecha_en_el_mes": {},
-   "valor_contado": 69103610.79,
-   "ingreso_bitrix_de_esos_negocios": 69103610.79
+   "valor_contado": 69407410.79,
+   "ingreso_bitrix_de_esos_negocios": 69407410.79
   },
   "1": {
    "tipo_venta": "Empresarial",
@@ -544,6 +544,19 @@
    "motivo": "No esta en la etapa ganada"
   },
   {
+   "id": "38148",
+   "pipeline": "VENTA EMPRESARIAL",
+   "etapa": "CERRADO PERDIDO",
+   "asesor": "Maria Jose Garcia Guaman",
+   "fecha_facturacion": null,
+   "fecha_cierre": "2026-12-18",
+   "fecha_creacion": "2026-11-18",
+   "semantica": "F",
+   "ingreso": 4208864.0,
+   "titulo": "GASEOSAS POSADA TOBON S A (38148)",
+   "motivo": "No esta en la etapa ganada"
+  },
+  {
    "id": "39114",
    "pipeline": "VENTA EMPRESARIAL",
    "etapa": "CERRADO PERDIDO",
@@ -638,9 +651,9 @@
   },
   "Maria Jose Garcia Guaman": {
    "Individual": {
-    "negocios": 24,
-    "valor_contado": 12708500.0,
-    "ingreso_bitrix": 12708500.0
+    "negocios": 25,
+    "valor_contado": 13012300.0,
+    "ingreso_bitrix": 13012300.0
    }
   },
   "Bienvenida Lopez Hurtado": {
@@ -743,7 +756,7 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 77,
+     "ventas": 78,
      "con_valor": 35
     },
     "Empresarial": {
@@ -789,7 +802,7 @@
    "opciones_en_lista": 18,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 77,
+     "ventas": 78,
      "con_valor": 47
     },
     "Empresarial": {
@@ -847,7 +860,7 @@
    "opciones_en_lista": 28,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 77,
+     "ventas": 78,
      "con_valor": 27
     },
     "Empresarial": {
@@ -905,7 +918,7 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 77,
+     "ventas": 78,
      "con_valor": 0
     },
     "Empresarial": {
@@ -926,7 +939,7 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 77,
+     "ventas": 78,
      "con_valor": 0
     },
     "Empresarial": {
@@ -947,7 +960,7 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 77,
+     "ventas": 78,
      "con_valor": 0
     },
     "Empresarial": {
@@ -968,7 +981,7 @@
    "opciones_en_lista": 7,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 77,
+     "ventas": 78,
      "con_valor": 0
     },
     "Empresarial": {
@@ -989,7 +1002,7 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 77,
+     "ventas": 78,
      "con_valor": 0
     },
     "Empresarial": {
@@ -1010,7 +1023,7 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 77,
+     "ventas": 78,
      "con_valor": 0
     },
     "Empresarial": {
@@ -1031,7 +1044,7 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 77,
+     "ventas": 78,
      "con_valor": 0
     },
     "Empresarial": {
@@ -1052,7 +1065,7 @@
    "opciones_en_lista": 13,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 77,
+     "ventas": 78,
      "con_valor": 0
     },
     "Empresarial": {
@@ -1073,7 +1086,7 @@
    "opciones_en_lista": 2,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 77,
+     "ventas": 78,
      "con_valor": 0
     },
     "Empresarial": {
@@ -1094,7 +1107,7 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 77,
+     "ventas": 78,
      "con_valor": 0
     },
     "Empresarial": {
@@ -1115,7 +1128,7 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 77,
+     "ventas": 78,
      "con_valor": 0
     },
     "Empresarial": {
@@ -1136,8 +1149,8 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 77,
-     "con_valor": 77
+     "ventas": 78,
+     "con_valor": 78
     },
     "Empresarial": {
      "ventas": 11,
@@ -1182,7 +1195,7 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 77,
+     "ventas": 78,
      "con_valor": 0
     },
     "Empresarial": {
@@ -1203,7 +1216,7 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 77,
+     "ventas": 78,
      "con_valor": 0
     },
     "Empresarial": {
@@ -1224,7 +1237,7 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 77,
+     "ventas": 78,
      "con_valor": 0
     },
     "Empresarial": {
