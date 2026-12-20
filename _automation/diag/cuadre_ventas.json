@@ -1,5 +1,5 @@
 {
- "generado_utc": "2026-12-20 20:22 UTC",
+ "generado_utc": "2026-12-20 23:54 UTC",
  "rango": {
   "desde": "2026-12-01",
   "hasta": "2026-12-31",
@@ -17,10 +17,10 @@
   "1": {
    "tipo_venta": "Empresarial",
    "etapa_contada": "CERRADO GANADO",
-   "negocios_contados": 11,
+   "negocios_contados": 12,
    "otras_etapas_con_fecha_en_el_mes": {},
-   "valor_contado": 27101564.0,
-   "ingreso_bitrix_de_esos_negocios": 27101564.0
+   "valor_contado": 28866564.0,
+   "ingreso_bitrix_de_esos_negocios": 28866564.0
   },
   "4": {
    "tipo_venta": "IFT",
@@ -676,9 +676,9 @@
     "ingreso_bitrix": 4257400.0
    },
    "Empresarial": {
-    "negocios": 1,
-    "valor_contado": 1127000.0,
-    "ingreso_bitrix": 1127000.0
+    "negocios": 2,
+    "valor_contado": 2892000.0,
+    "ingreso_bitrix": 2892000.0
    }
   },
   "Martha Lorena Celedon de la Rosa": {
@@ -773,8 +773,8 @@
      "con_valor": 36
     },
     "Empresarial": {
-     "ventas": 11,
-     "con_valor": 0
+     "ventas": 12,
+     "con_valor": 1
     },
     "IFT": {
      "ventas": 6,
@@ -819,8 +819,8 @@
      "con_valor": 47
     },
     "Empresarial": {
-     "ventas": 11,
-     "con_valor": 2
+     "ventas": 12,
+     "con_valor": 3
     },
     "IFT": {
      "ventas": 6,
@@ -877,7 +877,7 @@
      "con_valor": 27
     },
     "Empresarial": {
-     "ventas": 11,
+     "ventas": 12,
      "con_valor": 0
     },
     "IFT": {
@@ -935,15 +935,20 @@
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 11,
-     "con_valor": 0
+     "ventas": 12,
+     "con_valor": 1
     },
     "IFT": {
      "ventas": 6,
      "con_valor": 0
     }
    },
-   "ejemplos": []
+   "ejemplos": [
+    {
+     "crudo": "ZONA RESTRIGIDA BOMBERO AEROCIVIL",
+     "texto": "ZONA RESTRIGIDA BOMBERO AEROCIVIL"
+    }
+   ]
   },
   "UF_CRM_1681148244917": {
    "nombre": "Orden de servicio",
@@ -956,15 +961,24 @@
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 11,
-     "con_valor": 0
+     "ventas": 12,
+     "con_valor": 1
     },
     "IFT": {
      "ventas": 6,
      "con_valor": 0
     }
    },
-   "ejemplos": []
+   "ejemplos": [
+    {
+     "crudo": {
+      "id": 58777,
+      "showUrl": "/bitrix/components/bitrix/crm.deal.show/show_file.php?ownerId=41079&fieldName=UF_CRM_1681148244917&dynamic=Y&fileId=58777",
+      "downloadUrl": "/bitrix/components/bitrix/crm.deal.show/show_file.php?auth=&ownerId=41079&fieldName=UF_CRM_1681148244917&dynamic=Y&fileId=58777"
+     },
+     "texto": "{'id': 58777, 'showUrl': '/bitrix/components/bitrix/crm.deal.show/show_file.php?ownerId=41079&fieldName=UF_CRM_1681148244917&dynamic=Y&fileId=58777', 'downloadUrl': '/bitrix/components/bitrix/crm.deal.show/show_file.php?auth=&ownerId=41079&fieldName=UF_CRM_1681148244917&dynamic=Y&fileId=58777'}"
+    }
+   ]
   },
   "UF_CRM_1698765695579": {
    "nombre": "Cotización servicio",
@@ -977,15 +991,24 @@
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 11,
-     "con_valor": 0
+     "ventas": 12,
+     "con_valor": 1
     },
     "IFT": {
      "ventas": 6,
      "con_valor": 0
     }
    },
-   "ejemplos": []
+   "ejemplos": [
+    {
+     "crudo": {
+      "id": 58776,
+      "showUrl": "/bitrix/components/bitrix/crm.deal.show/show_file.php?ownerId=41079&fieldName=UF_CRM_1698765695579&dynamic=Y&fileId=58776",
+      "downloadUrl": "/bitrix/components/bitrix/crm.deal.show/show_file.php?auth=&ownerId=41079&fieldName=UF_CRM_1698765695579&dynamic=Y&fileId=58776"
+     },
+     "texto": "{'id': 58776, 'showUrl': '/bitrix/components/bitrix/crm.deal.show/show_file.php?ownerId=41079&fieldName=UF_CRM_1698765695579&dynamic=Y&fileId=58776', 'downloadUrl': '/bitrix/components/bitrix/crm.deal.show/show_file.php?auth=&ownerId=41079&fieldName=UF_CRM_1698765695579&dynamic=Y&fileId=58776'}"
+    }
+   ]
   },
   "UF_CRM_1743799505479": {
    "nombre": "Servicios",
@@ -998,7 +1021,7 @@
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 11,
+     "ventas": 12,
      "con_valor": 0
     },
     "IFT": {
@@ -1019,7 +1042,7 @@
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 11,
+     "ventas": 12,
      "con_valor": 0
     },
     "IFT": {
@@ -1040,7 +1063,7 @@
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 11,
+     "ventas": 12,
      "con_valor": 0
     },
     "IFT": {
@@ -1061,7 +1084,7 @@
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 11,
+     "ventas": 12,
      "con_valor": 0
     },
     "IFT": {
@@ -1082,7 +1105,7 @@
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 11,
+     "ventas": 12,
      "con_valor": 0
     },
     "IFT": {
@@ -1103,7 +1126,7 @@
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 11,
+     "ventas": 12,
      "con_valor": 0
     },
     "IFT": {
@@ -1124,7 +1147,7 @@
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 11,
+     "ventas": 12,
      "con_valor": 0
     },
     "IFT": {
@@ -1145,7 +1168,7 @@
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 11,
+     "ventas": 12,
      "con_valor": 0
     },
     "IFT": {
@@ -1166,8 +1189,8 @@
      "con_valor": 82
     },
     "Empresarial": {
-     "ventas": 11,
-     "con_valor": 11
+     "ventas": 12,
+     "con_valor": 12
     },
     "IFT": {
      "ventas": 6,
@@ -1212,7 +1235,7 @@
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 11,
+     "ventas": 12,
      "con_valor": 0
     },
     "IFT": {
@@ -1233,7 +1256,7 @@
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 11,
+     "ventas": 12,
      "con_valor": 0
     },
     "IFT": {
@@ -1254,7 +1277,7 @@
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 11,
+     "ventas": 12,
      "con_valor": 0
     },
     "IFT": {
