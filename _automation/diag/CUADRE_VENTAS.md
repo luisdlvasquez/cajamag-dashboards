@@ -1,4 +1,4 @@
-# Cuadre de ventas 2026-12 (corrida 2026-12-20 16:24 UTC)
+# Cuadre de ventas 2026-12 (corrida 2026-12-20 20:22 UTC)
 
 Rango: 2026-12-01 a 2026-12-31. Se cuentan los negocios en la etapa ganada de cada pipeline de ventas con Fecha de facturacion dentro del rango.
 
@@ -91,12 +91,13 @@ Ninguno.
 | 40883 | Holman Marin Romero | VENTA EMPRESARIAL | CERRADO GANADO | 2026-12-16 | 2026-12-14 | 2026-12-16 | $3.888.000 | Precio/cantidad sospechosos (Gaseosa Pet 400 mlt: precio 5000.0, cant. 125.0) |
 | 37298 | Victoria Manjarres Jimenez | VENTA EMPRESARIAL | CERRADO GANADO | 2026-11-06 | 2026-12-04 | 2026-12-04 | $6.700.000 | Precio/cantidad sospechosos (Perros calientes mas bebidad: precio 12000.0, cant. 500.0) |
 
-## Negocios creados o cerrados en el mes que NO estan ganados (abiertos o perdidos, con valor) (11)
+## Negocios creados o cerrados en el mes que NO estan ganados (abiertos o perdidos, con valor) (12)
 | ID | Asesor | Pipeline | Etapa | F. creacion | F. facturacion | F. cierre | Ingreso | Detalle |
 |---|---|---|---|---|---|---|---:|---|
 | 24745 | Bienvenida Lopez Hurtado | VENTA EMPRESARIAL | CERRADO PERDIDO | 2026-06-30 | - | 2026-12-01 | $3.161.800 | No esta en la etapa ganada |
 | 26824 | Bienvenida Lopez Hurtado | VENTA EMPRESARIAL | CERRADO PERDIDO | 2026-07-25 | - | 2026-12-01 | $832.400 | No esta en la etapa ganada |
 | 40072 | Bienvenida Lopez Hurtado | VENTA EMPRESARIAL | CERRADO PERDIDO | 2026-12-01 | - | 2026-12-01 | $4.863.000 | No esta en la etapa ganada |
+| 41073 | Bienvenida Lopez Hurtado | VENTA EMPRESARIAL | CERRADO PERDIDO | 2026-12-20 | - | 2026-12-20 | $2.169.085 | No esta en la etapa ganada |
 | 37936 | Karen Liseth Cantillo De la Cruz | VENTA EMPRESARIAL | CERRADO PERDIDO | 2026-11-17 | - | 2026-12-17 | $1.984.000 | No esta en la etapa ganada |
 | 40904 | Karen Liseth Cantillo De la Cruz | VENTA EMPRESARIAL | AFINACIÓN PROPUESTA | 2026-12-17 | - | 2026-12-17 | $3.563.000 | No esta en la etapa ganada |
 | 38148 | Maria Jose Garcia Guaman | VENTA EMPRESARIAL | CERRADO PERDIDO | 2026-11-18 | - | 2026-12-18 | $4.208.864 | No esta en la etapa ganada |

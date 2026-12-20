@@ -1,5 +1,5 @@
 {
- "generado_utc": "2026-12-20 16:24 UTC",
+ "generado_utc": "2026-12-20 20:22 UTC",
  "rango": {
   "desde": "2026-12-01",
   "hasta": "2026-12-31",
@@ -619,6 +619,19 @@
    "semantica": "P",
    "ingreso": 3563000.0,
    "titulo": "ER INGENIERIA & CONFORT S A S (40904)",
+   "motivo": "No esta en la etapa ganada"
+  },
+  {
+   "id": "41073",
+   "pipeline": "VENTA EMPRESARIAL",
+   "etapa": "CERRADO PERDIDO",
+   "asesor": "Bienvenida Lopez Hurtado",
+   "fecha_facturacion": null,
+   "fecha_cierre": "2026-12-20",
+   "fecha_creacion": "2026-12-20",
+   "semantica": "F",
+   "ingreso": 2169085.0,
+   "titulo": "ASOCIACION DE PADRES DE FAMILIA DE HOGARES COMUNITARIOS DE BIENESTAR KENNEDY (41073)",
    "motivo": "No esta en la etapa ganada"
   }
  ],
