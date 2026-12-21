@@ -1,5 +1,5 @@
 {
- "generado_utc": "2026-12-21 13:46 UTC",
+ "generado_utc": "2026-12-21 20:33 UTC",
  "rango": {
   "desde": "2026-12-01",
   "hasta": "2026-12-31",
@@ -17,10 +17,10 @@
   "1": {
    "tipo_venta": "Empresarial",
    "etapa_contada": "CERRADO GANADO",
-   "negocios_contados": 14,
+   "negocios_contados": 15,
    "otras_etapas_con_fecha_en_el_mes": {},
-   "valor_contado": 30295564.0,
-   "ingreso_bitrix_de_esos_negocios": 30295564.0
+   "valor_contado": 33858564.0,
+   "ingreso_bitrix_de_esos_negocios": 33858564.0
   },
   "4": {
    "tipo_venta": "IFT",
@@ -609,19 +609,6 @@
    "motivo": "No esta en la etapa ganada"
   },
   {
-   "id": "40904",
-   "pipeline": "VENTA EMPRESARIAL",
-   "etapa": "AFINACIÓN PROPUESTA",
-   "asesor": "Karen Liseth Cantillo De la Cruz",
-   "fecha_facturacion": null,
-   "fecha_cierre": "2026-12-17",
-   "fecha_creacion": "2026-12-17",
-   "semantica": "P",
-   "ingreso": 3563000.0,
-   "titulo": "ER INGENIERIA & CONFORT S A S (40904)",
-   "motivo": "No esta en la etapa ganada"
-  },
-  {
    "id": "41073",
    "pipeline": "VENTA EMPRESARIAL",
    "etapa": "CERRADO PERDIDO",
@@ -660,6 +647,11 @@
     "negocios": 5,
     "valor_contado": 357800.0,
     "ingreso_bitrix": 357800.0
+   },
+   "Empresarial": {
+    "negocios": 1,
+    "valor_contado": 3563000.0,
+    "ingreso_bitrix": 3563000.0
    }
   },
   "Maria Jose Garcia Guaman": {
@@ -773,8 +765,8 @@
      "con_valor": 36
     },
     "Empresarial": {
-     "ventas": 14,
-     "con_valor": 3
+     "ventas": 15,
+     "con_valor": 4
     },
     "IFT": {
      "ventas": 6,
@@ -819,8 +811,8 @@
      "con_valor": 47
     },
     "Empresarial": {
-     "ventas": 14,
-     "con_valor": 5
+     "ventas": 15,
+     "con_valor": 6
     },
     "IFT": {
      "ventas": 6,
@@ -877,7 +869,7 @@
      "con_valor": 27
     },
     "Empresarial": {
-     "ventas": 14,
+     "ventas": 15,
      "con_valor": 0
     },
     "IFT": {
@@ -935,8 +927,8 @@
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 14,
-     "con_valor": 3
+     "ventas": 15,
+     "con_valor": 4
     },
     "IFT": {
      "ventas": 6,
@@ -944,6 +936,10 @@
     }
    },
    "ejemplos": [
+    {
+     "crudo": "TEYUNA",
+     "texto": "TEYUNA"
+    },
     {
      "crudo": "ZONA RESTRIGIDA BOMBERO AEROCIVIL",
      "texto": "ZONA RESTRIGIDA BOMBERO AEROCIVIL"
@@ -969,7 +965,7 @@
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 14,
+     "ventas": 15,
      "con_valor": 3
     },
     "IFT": {
@@ -1015,8 +1011,8 @@
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 14,
-     "con_valor": 3
+     "ventas": 15,
+     "con_valor": 4
     },
     "IFT": {
      "ventas": 6,
@@ -1024,6 +1020,14 @@
     }
    },
    "ejemplos": [
+    {
+     "crudo": {
+      "id": 58564,
+      "showUrl": "/bitrix/components/bitrix/crm.deal.show/show_file.php?ownerId=40904&fieldName=UF_CRM_1698765695579&dynamic=Y&fileId=58564",
+      "downloadUrl": "/bitrix/components/bitrix/crm.deal.show/show_file.php?auth=&ownerId=40904&fieldName=UF_CRM_1698765695579&dynamic=Y&fileId=58564"
+     },
+     "texto": "{'id': 58564, 'showUrl': '/bitrix/components/bitrix/crm.deal.show/show_file.php?ownerId=40904&fieldName=UF_CRM_1698765695579&dynamic=Y&fileId=58564', 'downloadUrl': '/bitrix/components/bitrix/crm.deal.show/show_file.php?auth=&ownerId=40904&fieldName=UF_CRM_1698765695579&dynamic=Y&fileId=58564'}"
+    },
     {
      "crudo": {
       "id": 58776,
@@ -1061,7 +1065,7 @@
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 14,
+     "ventas": 15,
      "con_valor": 0
     },
     "IFT": {
@@ -1082,7 +1086,7 @@
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 14,
+     "ventas": 15,
      "con_valor": 0
     },
     "IFT": {
@@ -1103,7 +1107,7 @@
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 14,
+     "ventas": 15,
      "con_valor": 0
     },
     "IFT": {
@@ -1124,7 +1128,7 @@
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 14,
+     "ventas": 15,
      "con_valor": 0
     },
     "IFT": {
@@ -1145,7 +1149,7 @@
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 14,
+     "ventas": 15,
      "con_valor": 0
     },
     "IFT": {
@@ -1166,7 +1170,7 @@
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 14,
+     "ventas": 15,
      "con_valor": 0
     },
     "IFT": {
@@ -1187,7 +1191,7 @@
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 14,
+     "ventas": 15,
      "con_valor": 0
     },
     "IFT": {
@@ -1208,7 +1212,7 @@
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 14,
+     "ventas": 15,
      "con_valor": 0
     },
     "IFT": {
@@ -1229,8 +1233,8 @@
      "con_valor": 82
     },
     "Empresarial": {
-     "ventas": 14,
-     "con_valor": 14
+     "ventas": 15,
+     "con_valor": 15
     },
     "IFT": {
      "ventas": 6,
@@ -1275,7 +1279,7 @@
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 14,
+     "ventas": 15,
      "con_valor": 0
     },
     "IFT": {
@@ -1296,7 +1300,7 @@
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 14,
+     "ventas": 15,
      "con_valor": 0
     },
     "IFT": {
@@ -1317,7 +1321,7 @@
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 14,
+     "ventas": 15,
      "con_valor": 0
     },
     "IFT": {
