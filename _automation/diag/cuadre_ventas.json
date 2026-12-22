@@ -1,5 +1,5 @@
 {
- "generado_utc": "2026-12-22 02:30 UTC",
+ "generado_utc": "2026-12-22 07:06 UTC",
  "rango": {
   "desde": "2026-12-01",
   "hasta": "2026-12-31",
@@ -17,10 +17,10 @@
   "1": {
    "tipo_venta": "Empresarial",
    "etapa_contada": "CERRADO GANADO",
-   "negocios_contados": 19,
+   "negocios_contados": 20,
    "otras_etapas_con_fecha_en_el_mes": {},
-   "valor_contado": 52379564.0,
-   "ingreso_bitrix_de_esos_negocios": 52379564.0
+   "valor_contado": 60395364.0,
+   "ingreso_bitrix_de_esos_negocios": 60395364.0
   },
   "4": {
    "tipo_venta": "IFT",
@@ -603,6 +603,102 @@
    "producto": "Gaseosa Pet 400 mlt ",
    "precio": 5000.0,
    "cantidad": 190.0
+  },
+  {
+   "id": "41156",
+   "pipeline": "VENTA EMPRESARIAL",
+   "etapa": "CERRADO GANADO",
+   "asesor": "Bienvenida Lopez Hurtado",
+   "fecha_facturacion": "2026-12-17",
+   "fecha_cierre": "2026-12-21",
+   "fecha_creacion": "2026-12-21",
+   "semantica": "S",
+   "ingreso": 8015800.0,
+   "titulo": "UNIDAD ADMINISTRATIVA ESPECIAL DE AERONAUTICA CIVIL (41156)",
+   "motivo": "Precio/cantidad sospechosos",
+   "producto": "Sillas vestidas",
+   "precio": 3500.0,
+   "cantidad": 106.0
+  },
+  {
+   "id": "41156",
+   "pipeline": "VENTA EMPRESARIAL",
+   "etapa": "CERRADO GANADO",
+   "asesor": "Bienvenida Lopez Hurtado",
+   "fecha_facturacion": "2026-12-17",
+   "fecha_cierre": "2026-12-21",
+   "fecha_creacion": "2026-12-21",
+   "semantica": "S",
+   "ingreso": 8015800.0,
+   "titulo": "UNIDAD ADMINISTRATIVA ESPECIAL DE AERONAUTICA CIVIL (41156)",
+   "motivo": "Precio/cantidad sospechosos",
+   "producto": "Refrigerio am (Dedito de queso - Jugo de fruta natural )",
+   "precio": 7000.0,
+   "cantidad": 106.0
+  },
+  {
+   "id": "41156",
+   "pipeline": "VENTA EMPRESARIAL",
+   "etapa": "CERRADO GANADO",
+   "asesor": "Bienvenida Lopez Hurtado",
+   "fecha_facturacion": "2026-12-17",
+   "fecha_cierre": "2026-12-21",
+   "fecha_creacion": "2026-12-21",
+   "semantica": "S",
+   "ingreso": 8015800.0,
+   "titulo": "UNIDAD ADMINISTRATIVA ESPECIAL DE AERONAUTICA CIVIL (41156)",
+   "motivo": "Precio/cantidad sospechosos",
+   "producto": "Almuerzo: Parrillada Mixta: Carne de res 150 gr - Pechuga 150 gr – Butifarra – Chorizo - Plátano maduro - Mazorca grillada - Papa",
+   "precio": 36000.0,
+   "cantidad": 106.0
+  },
+  {
+   "id": "41156",
+   "pipeline": "VENTA EMPRESARIAL",
+   "etapa": "CERRADO GANADO",
+   "asesor": "Bienvenida Lopez Hurtado",
+   "fecha_facturacion": "2026-12-17",
+   "fecha_cierre": "2026-12-21",
+   "fecha_creacion": "2026-12-21",
+   "semantica": "S",
+   "ingreso": 8015800.0,
+   "titulo": "UNIDAD ADMINISTRATIVA ESPECIAL DE AERONAUTICA CIVIL (41156)",
+   "motivo": "Precio/cantidad sospechosos",
+   "producto": "Gaseosas Pet 400 Ml.",
+   "precio": 5000.0,
+   "cantidad": 106.0
+  },
+  {
+   "id": "41156",
+   "pipeline": "VENTA EMPRESARIAL",
+   "etapa": "CERRADO GANADO",
+   "asesor": "Bienvenida Lopez Hurtado",
+   "fecha_facturacion": "2026-12-17",
+   "fecha_cierre": "2026-12-21",
+   "fecha_creacion": "2026-12-21",
+   "semantica": "S",
+   "ingreso": 8015800.0,
+   "titulo": "UNIDAD ADMINISTRATIVA ESPECIAL DE AERONAUTICA CIVIL (41156)",
+   "motivo": "Precio/cantidad sospechosos",
+   "producto": "Refrigerio pm (Arepa rellena con pollo - Jugo de fruta natural)",
+   "precio": 8500.0,
+   "cantidad": 106.0
+  },
+  {
+   "id": "41156",
+   "pipeline": "VENTA EMPRESARIAL",
+   "etapa": "CERRADO GANADO",
+   "asesor": "Bienvenida Lopez Hurtado",
+   "fecha_facturacion": "2026-12-17",
+   "fecha_cierre": "2026-12-21",
+   "fecha_creacion": "2026-12-21",
+   "semantica": "S",
+   "ingreso": 8015800.0,
+   "titulo": "UNIDAD ADMINISTRATIVA ESPECIAL DE AERONAUTICA CIVIL (41156)",
+   "motivo": "Precio/cantidad sospechosos",
+   "producto": "Agua Botella Pet 600 Ml.",
+   "precio": 3300.0,
+   "cantidad": 106.0
   }
  ],
  "no_ganados_del_mes": [
@@ -796,9 +892,9 @@
     "ingreso_bitrix": 4257400.0
    },
    "Empresarial": {
-    "negocios": 4,
-    "valor_contado": 4321000.0,
-    "ingreso_bitrix": 4321000.0
+    "negocios": 5,
+    "valor_contado": 12336800.0,
+    "ingreso_bitrix": 12336800.0
    }
   },
   "Martha Lorena Celedon de la Rosa": {
@@ -893,7 +989,7 @@
      "con_valor": 36
     },
     "Empresarial": {
-     "ventas": 19,
+     "ventas": 20,
      "con_valor": 4
     },
     "IFT": {
@@ -939,8 +1035,8 @@
      "con_valor": 47
     },
     "Empresarial": {
-     "ventas": 19,
-     "con_valor": 6
+     "ventas": 20,
+     "con_valor": 7
     },
     "IFT": {
      "ventas": 6,
@@ -997,7 +1093,7 @@
      "con_valor": 27
     },
     "Empresarial": {
-     "ventas": 19,
+     "ventas": 20,
      "con_valor": 0
     },
     "IFT": {
@@ -1055,7 +1151,7 @@
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 19,
+     "ventas": 20,
      "con_valor": 4
     },
     "IFT": {
@@ -1093,7 +1189,7 @@
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 19,
+     "ventas": 20,
      "con_valor": 3
     },
     "IFT": {
@@ -1139,7 +1235,7 @@
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 19,
+     "ventas": 20,
      "con_valor": 4
     },
     "IFT": {
@@ -1193,7 +1289,7 @@
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 19,
+     "ventas": 20,
      "con_valor": 0
     },
     "IFT": {
@@ -1214,7 +1310,7 @@
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 19,
+     "ventas": 20,
      "con_valor": 0
     },
     "IFT": {
@@ -1235,7 +1331,7 @@
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 19,
+     "ventas": 20,
      "con_valor": 0
     },
     "IFT": {
@@ -1256,7 +1352,7 @@
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 19,
+     "ventas": 20,
      "con_valor": 0
     },
     "IFT": {
@@ -1277,7 +1373,7 @@
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 19,
+     "ventas": 20,
      "con_valor": 0
     },
     "IFT": {
@@ -1298,7 +1394,7 @@
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 19,
+     "ventas": 20,
      "con_valor": 0
     },
     "IFT": {
@@ -1319,7 +1415,7 @@
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 19,
+     "ventas": 20,
      "con_valor": 0
     },
     "IFT": {
@@ -1340,7 +1436,7 @@
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 19,
+     "ventas": 20,
      "con_valor": 0
     },
     "IFT": {
@@ -1361,8 +1457,8 @@
      "con_valor": 82
     },
     "Empresarial": {
-     "ventas": 19,
-     "con_valor": 19
+     "ventas": 20,
+     "con_valor": 20
     },
     "IFT": {
      "ventas": 6,
@@ -1407,7 +1503,7 @@
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 19,
+     "ventas": 20,
      "con_valor": 0
     },
     "IFT": {
@@ -1428,7 +1524,7 @@
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 19,
+     "ventas": 20,
      "con_valor": 0
     },
     "IFT": {
@@ -1449,7 +1545,7 @@
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 19,
+     "ventas": 20,
      "con_valor": 0
     },
     "IFT": {
