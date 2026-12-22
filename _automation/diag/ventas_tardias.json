@@ -304,6 +304,14 @@
    "decision": "ya contada en su mes (mismo ID de negocio)"
   },
   {
+   "negocio": "39641",
+   "asesor": "Karen Liseth Cantillo De la Cruz",
+   "mes_facturacion": "2026-11",
+   "fecha_facturacion": "2026-11-30",
+   "valor": 2210445.0,
+   "decision": "ya contada en su mes (mismo ID de negocio)"
+  },
+  {
    "negocio": "39975",
    "asesor": "Holman Marin Romero",
    "mes_facturacion": "2026-11",

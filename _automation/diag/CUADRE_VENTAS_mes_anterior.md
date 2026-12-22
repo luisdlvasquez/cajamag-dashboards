@@ -1,4 +1,4 @@
-# Cuadre de ventas 2026-11 (corrida 2026-12-22 18:16 UTC)
+# Cuadre de ventas 2026-11 (corrida 2026-12-22 23:33 UTC)
 
 Rango: 2026-11-01 a 2026-11-30. Se cuentan los negocios en la etapa ganada de cada pipeline de ventas con Fecha de facturacion dentro del rango.
 
@@ -14,7 +14,7 @@ Mismo archivo y mismo valor = casi seguro venta duplicada. Mismo archivo con val
 
 ## Totales contados por pipeline
 - Individual (pipeline 2, etapa CERRADO GANADO): 273 negocios, $55.431.792
-- Empresarial (pipeline 1, etapa CERRADO GANADO): 28 negocios, $45.317.100
+- Empresarial (pipeline 1, etapa CERRADO GANADO): 28 negocios, $45.561.045
 - IFT (pipeline 4, etapa CERRADO MATRICULARO): 6 negocios, $228.000
 
 ## Por asesor (valor contado vs Ingreso en Bitrix de esos mismos negocios)
@@ -27,7 +27,7 @@ Mismo archivo y mismo valor = casi seguro venta duplicada. Mismo archivo con val
 | Holman Marin Romero | Empresarial | 5 | $6.934.600 | $6.934.600 |
 | Holman Marin Romero | Individual | 20 | $4.451.900 | $4.451.900 |
 | Jessica Luque Garcia | Individual | 5 | $251.500 | $251.500 |
-| Karen Liseth Cantillo De la Cruz | Empresarial | 2 | $4.149.800 | $4.149.800 |
+| Karen Liseth Cantillo De la Cruz | Empresarial | 2 | $4.393.745 | $4.393.745 |
 | Karen Liseth Cantillo De la Cruz | Individual | 18 | $1.655.600 | $1.655.600 |
 | Maria Jose Garcia Guaman | Individual | 24 | $18.773.100 | $18.773.100 |
 | Martha Cabrera Montes | Empresarial | 4 | $4.138.200 | $4.138.200 |

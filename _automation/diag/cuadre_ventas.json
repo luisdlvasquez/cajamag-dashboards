@@ -1,5 +1,5 @@
 {
- "generado_utc": "2026-12-22 18:21 UTC",
+ "generado_utc": "2026-12-22 23:39 UTC",
  "rango": {
   "desde": "2026-12-01",
   "hasta": "2026-12-31",
@@ -9,18 +9,18 @@
   "2": {
    "tipo_venta": "Individual",
    "etapa_contada": "CERRADO GANADO",
-   "negocios_contados": 82,
+   "negocios_contados": 87,
    "otras_etapas_con_fecha_en_el_mes": {},
-   "valor_contado": 71523610.79,
-   "ingreso_bitrix_de_esos_negocios": 71523610.79
+   "valor_contado": 73163310.79,
+   "ingreso_bitrix_de_esos_negocios": 73163310.79
   },
   "1": {
    "tipo_venta": "Empresarial",
    "etapa_contada": "CERRADO GANADO",
    "negocios_contados": 20,
    "otras_etapas_con_fecha_en_el_mes": {},
-   "valor_contado": 60395364.0,
-   "ingreso_bitrix_de_esos_negocios": 60395364.0
+   "valor_contado": 60782154.0,
+   "ingreso_bitrix_de_esos_negocios": 60782154.0
   },
   "4": {
    "tipo_venta": "IFT",
@@ -384,6 +384,19 @@
    "motivo": "Fecha de facturacion 2026-11-24 fuera del mes (cerrado 2026-12-09)"
   },
   {
+   "id": "39641",
+   "pipeline": "VENTA EMPRESARIAL",
+   "etapa": "CERRADO GANADO",
+   "asesor": "Karen Liseth Cantillo De la Cruz",
+   "fecha_facturacion": "2026-11-30",
+   "fecha_cierre": "2026-12-22",
+   "fecha_creacion": "2026-11-30",
+   "semantica": "S",
+   "ingreso": 2210445.0,
+   "titulo": "MADERAS DISEÑO Y CONSTRUCCION S A S (39641)",
+   "motivo": "Fecha de facturacion 2026-11-30 fuera del mes (cerrado 2026-12-22)"
+  },
+  {
    "id": "39975",
    "pipeline": "VENTA EMPRESARIAL",
    "etapa": "CERRADO GANADO",
@@ -582,7 +595,7 @@
    "fecha_creacion": "2026-12-21",
    "semantica": "S",
    "ingreso": 5903000.0,
-   "titulo": " (41153)",
+   "titulo": "Clinica Avidanti",
    "motivo": "Precio/cantidad sospechosos",
    "producto": "Almuerzo: 150 gr de pollo - 150 gr Cerdo- papa cocida- marzorca y salsa criolla",
    "precio": 26000.0,
@@ -598,7 +611,7 @@
    "fecha_creacion": "2026-12-21",
    "semantica": "S",
    "ingreso": 5903000.0,
-   "titulo": " (41153)",
+   "titulo": "Clinica Avidanti",
    "motivo": "Precio/cantidad sospechosos",
    "producto": "Gaseosa Pet 400 mlt ",
    "precio": 5000.0,
@@ -844,6 +857,19 @@
    "ingreso": 2169085.0,
    "titulo": "ASOCIACION DE PADRES DE FAMILIA DE HOGARES COMUNITARIOS DE BIENESTAR KENNEDY (41073)",
    "motivo": "No esta en la etapa ganada"
+  },
+  {
+   "id": "41205",
+   "pipeline": "VENTA EMPRESARIAL",
+   "etapa": "IDENTIFICACIÓN NECESIDADES",
+   "asesor": "Karen Liseth Cantillo De la Cruz",
+   "fecha_facturacion": null,
+   "fecha_cierre": "2026-12-22",
+   "fecha_creacion": "2026-12-22",
+   "semantica": "P",
+   "ingreso": 2268310.0,
+   "titulo": "CONSTRUCTORA BELL LIMITADA (41205)",
+   "motivo": "No esta en la etapa ganada"
   }
  ],
  "por_asesor": {
@@ -874,8 +900,8 @@
    },
    "Empresarial": {
     "negocios": 1,
-    "valor_contado": 3563000.0,
-    "ingreso_bitrix": 3563000.0
+    "valor_contado": 3949790.0,
+    "ingreso_bitrix": 3949790.0
    }
   },
   "Maria Jose Garcia Guaman": {
@@ -923,9 +949,9 @@
   },
   "Victoria Manjarres Jimenez": {
    "Individual": {
-    "negocios": 3,
-    "valor_contado": 2297900.0,
-    "ingreso_bitrix": 2297900.0
+    "negocios": 6,
+    "valor_contado": 2411900.0,
+    "ingreso_bitrix": 2411900.0
    },
    "Empresarial": {
     "negocios": 1,
@@ -947,9 +973,9 @@
   },
   "Elicenith Carvajalino Del Toro": {
    "Individual": {
-    "negocios": 2,
-    "valor_contado": 115000.0,
-    "ingreso_bitrix": 115000.0
+    "negocios": 4,
+    "valor_contado": 1640700.0,
+    "ingreso_bitrix": 1640700.0
    }
   }
  },
@@ -985,7 +1011,7 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 82,
+     "ventas": 87,
      "con_valor": 36
     },
     "Empresarial": {
@@ -1031,7 +1057,7 @@
    "opciones_en_lista": 18,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 82,
+     "ventas": 87,
      "con_valor": 47
     },
     "Empresarial": {
@@ -1089,7 +1115,7 @@
    "opciones_en_lista": 28,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 82,
+     "ventas": 87,
      "con_valor": 27
     },
     "Empresarial": {
@@ -1147,7 +1173,7 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 82,
+     "ventas": 87,
      "con_valor": 0
     },
     "Empresarial": {
@@ -1185,7 +1211,7 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 82,
+     "ventas": 87,
      "con_valor": 0
     },
     "Empresarial": {
@@ -1231,7 +1257,7 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 82,
+     "ventas": 87,
      "con_valor": 0
     },
     "Empresarial": {
@@ -1285,7 +1311,7 @@
    "opciones_en_lista": 7,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 82,
+     "ventas": 87,
      "con_valor": 0
     },
     "Empresarial": {
@@ -1306,7 +1332,7 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 82,
+     "ventas": 87,
      "con_valor": 0
     },
     "Empresarial": {
@@ -1327,7 +1353,7 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 82,
+     "ventas": 87,
      "con_valor": 0
     },
     "Empresarial": {
@@ -1348,7 +1374,7 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 82,
+     "ventas": 87,
      "con_valor": 0
     },
     "Empresarial": {
@@ -1369,7 +1395,7 @@
    "opciones_en_lista": 13,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 82,
+     "ventas": 87,
      "con_valor": 0
     },
     "Empresarial": {
@@ -1390,7 +1416,7 @@
    "opciones_en_lista": 2,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 82,
+     "ventas": 87,
      "con_valor": 0
     },
     "Empresarial": {
@@ -1411,7 +1437,7 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 82,
+     "ventas": 87,
      "con_valor": 0
     },
     "Empresarial": {
@@ -1432,7 +1458,7 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 82,
+     "ventas": 87,
      "con_valor": 0
     },
     "Empresarial": {
@@ -1453,8 +1479,8 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 82,
-     "con_valor": 82
+     "ventas": 87,
+     "con_valor": 87
     },
     "Empresarial": {
      "ventas": 20,
@@ -1499,7 +1525,7 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 82,
+     "ventas": 87,
      "con_valor": 0
     },
     "Empresarial": {
@@ -1520,7 +1546,7 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 82,
+     "ventas": 87,
      "con_valor": 0
     },
     "Empresarial": {
@@ -1541,7 +1567,7 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 82,
+     "ventas": 87,
      "con_valor": 0
     },
     "Empresarial": {
