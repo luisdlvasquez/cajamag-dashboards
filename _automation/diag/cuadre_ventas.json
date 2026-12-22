@@ -1,5 +1,5 @@
 {
- "generado_utc": "2026-12-21 20:33 UTC",
+ "generado_utc": "2026-12-22 02:30 UTC",
  "rango": {
   "desde": "2026-12-01",
   "hasta": "2026-12-31",
@@ -17,10 +17,10 @@
   "1": {
    "tipo_venta": "Empresarial",
    "etapa_contada": "CERRADO GANADO",
-   "negocios_contados": 15,
+   "negocios_contados": 19,
    "otras_etapas_con_fecha_en_el_mes": {},
-   "valor_contado": 33858564.0,
-   "ingreso_bitrix_de_esos_negocios": 33858564.0
+   "valor_contado": 52379564.0,
+   "ingreso_bitrix_de_esos_negocios": 52379564.0
   },
   "4": {
    "tipo_venta": "IFT",
@@ -475,6 +475,134 @@
    "producto": "Gaseosa Pet 400 mlt",
    "precio": 5000.0,
    "cantidad": 125.0
+  },
+  {
+   "id": "41149",
+   "pipeline": "VENTA EMPRESARIAL",
+   "etapa": "CERRADO GANADO",
+   "asesor": "Holman Marin Romero",
+   "fecha_facturacion": "2026-12-18",
+   "fecha_cierre": "2026-12-21",
+   "fecha_creacion": "2026-12-21",
+   "semantica": "S",
+   "ingreso": 3330000.0,
+   "titulo": "BIENESTAR IPS S A S (41149)",
+   "motivo": "Precio/cantidad sospechosos",
+   "producto": "Gaseosa Pet 400 mlt ",
+   "precio": 5000.0,
+   "cantidad": 107.0
+  },
+  {
+   "id": "41149",
+   "pipeline": "VENTA EMPRESARIAL",
+   "etapa": "CERRADO GANADO",
+   "asesor": "Holman Marin Romero",
+   "fecha_facturacion": "2026-12-18",
+   "fecha_cierre": "2026-12-21",
+   "fecha_creacion": "2026-12-21",
+   "semantica": "S",
+   "ingreso": 3330000.0,
+   "titulo": "BIENESTAR IPS S A S (41149)",
+   "motivo": "Precio/cantidad sospechosos",
+   "producto": "Almuerzo: 150 gr de pollo - 150 gr Cerdo- papa cocida- marzorca y salsa criolla",
+   "precio": 26000.0,
+   "cantidad": 107.0
+  },
+  {
+   "id": "41150",
+   "pipeline": "VENTA EMPRESARIAL",
+   "etapa": "CERRADO GANADO",
+   "asesor": "Holman Marin Romero",
+   "fecha_facturacion": "2026-12-18",
+   "fecha_cierre": "2026-12-21",
+   "fecha_creacion": "2026-12-21",
+   "semantica": "S",
+   "ingreso": 4625000.0,
+   "titulo": "ORGANIZACION CLINICA GENERAL DEL NORTE S A (41150)",
+   "motivo": "Precio/cantidad sospechosos",
+   "producto": "Almuerzo: 150 gr de pollo - 150 gr Cerdo- papa cocida- marzorca y salsa criolla",
+   "precio": 26000.0,
+   "cantidad": 122.0
+  },
+  {
+   "id": "41150",
+   "pipeline": "VENTA EMPRESARIAL",
+   "etapa": "CERRADO GANADO",
+   "asesor": "Holman Marin Romero",
+   "fecha_facturacion": "2026-12-18",
+   "fecha_cierre": "2026-12-21",
+   "fecha_creacion": "2026-12-21",
+   "semantica": "S",
+   "ingreso": 4625000.0,
+   "titulo": "ORGANIZACION CLINICA GENERAL DEL NORTE S A (41150)",
+   "motivo": "Precio/cantidad sospechosos",
+   "producto": " Gaseosa Pet 400 mlt ",
+   "precio": 5000.0,
+   "cantidad": 122.0
+  },
+  {
+   "id": "41151",
+   "pipeline": "VENTA EMPRESARIAL",
+   "etapa": "CERRADO GANADO",
+   "asesor": "Holman Marin Romero",
+   "fecha_facturacion": "2026-12-18",
+   "fecha_cierre": "2026-12-21",
+   "fecha_creacion": "2026-12-21",
+   "semantica": "S",
+   "ingreso": 4663000.0,
+   "titulo": "CLINICA LA MILAGROSA SA (41151)",
+   "motivo": "Precio/cantidad sospechosos",
+   "producto": "Gaseosa Pet 400 mlt ",
+   "precio": 5000.0,
+   "cantidad": 150.0
+  },
+  {
+   "id": "41151",
+   "pipeline": "VENTA EMPRESARIAL",
+   "etapa": "CERRADO GANADO",
+   "asesor": "Holman Marin Romero",
+   "fecha_facturacion": "2026-12-18",
+   "fecha_cierre": "2026-12-21",
+   "fecha_creacion": "2026-12-21",
+   "semantica": "S",
+   "ingreso": 4663000.0,
+   "titulo": "CLINICA LA MILAGROSA SA (41151)",
+   "motivo": "Precio/cantidad sospechosos",
+   "producto": "Almuerzo: 150 gr de pollo - 150 gr Cerdo- papa cocida- marzorca y salsa criolla",
+   "precio": 26000.0,
+   "cantidad": 150.0
+  },
+  {
+   "id": "41153",
+   "pipeline": "VENTA EMPRESARIAL",
+   "etapa": "CERRADO GANADO",
+   "asesor": "Holman Marin Romero",
+   "fecha_facturacion": "2026-12-18",
+   "fecha_cierre": "2026-12-21",
+   "fecha_creacion": "2026-12-21",
+   "semantica": "S",
+   "ingreso": 5903000.0,
+   "titulo": " (41153)",
+   "motivo": "Precio/cantidad sospechosos",
+   "producto": "Almuerzo: 150 gr de pollo - 150 gr Cerdo- papa cocida- marzorca y salsa criolla",
+   "precio": 26000.0,
+   "cantidad": 190.0
+  },
+  {
+   "id": "41153",
+   "pipeline": "VENTA EMPRESARIAL",
+   "etapa": "CERRADO GANADO",
+   "asesor": "Holman Marin Romero",
+   "fecha_facturacion": "2026-12-18",
+   "fecha_cierre": "2026-12-21",
+   "fecha_creacion": "2026-12-21",
+   "semantica": "S",
+   "ingreso": 5903000.0,
+   "titulo": " (41153)",
+   "motivo": "Precio/cantidad sospechosos",
+   "producto": "Gaseosa Pet 400 mlt ",
+   "precio": 5000.0,
+   "cantidad": 190.0
   }
  ],
  "no_ganados_del_mes": [
@@ -692,9 +820,9 @@
     "ingreso_bitrix": 138000.0
    },
    "Empresarial": {
-    "negocios": 4,
-    "valor_contado": 12277000.0,
-    "ingreso_bitrix": 12277000.0
+    "negocios": 8,
+    "valor_contado": 30798000.0,
+    "ingreso_bitrix": 30798000.0
    }
   },
   "Victoria Manjarres Jimenez": {
@@ -765,7 +893,7 @@
      "con_valor": 36
     },
     "Empresarial": {
-     "ventas": 15,
+     "ventas": 19,
      "con_valor": 4
     },
     "IFT": {
@@ -811,7 +939,7 @@
      "con_valor": 47
     },
     "Empresarial": {
-     "ventas": 15,
+     "ventas": 19,
      "con_valor": 6
     },
     "IFT": {
@@ -869,7 +997,7 @@
      "con_valor": 27
     },
     "Empresarial": {
-     "ventas": 15,
+     "ventas": 19,
      "con_valor": 0
     },
     "IFT": {
@@ -927,7 +1055,7 @@
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 15,
+     "ventas": 19,
      "con_valor": 4
     },
     "IFT": {
@@ -965,7 +1093,7 @@
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 15,
+     "ventas": 19,
      "con_valor": 3
     },
     "IFT": {
@@ -1011,7 +1139,7 @@
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 15,
+     "ventas": 19,
      "con_valor": 4
     },
     "IFT": {
@@ -1065,7 +1193,7 @@
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 15,
+     "ventas": 19,
      "con_valor": 0
     },
     "IFT": {
@@ -1086,7 +1214,7 @@
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 15,
+     "ventas": 19,
      "con_valor": 0
     },
     "IFT": {
@@ -1107,7 +1235,7 @@
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 15,
+     "ventas": 19,
      "con_valor": 0
     },
     "IFT": {
@@ -1128,7 +1256,7 @@
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 15,
+     "ventas": 19,
      "con_valor": 0
     },
     "IFT": {
@@ -1149,7 +1277,7 @@
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 15,
+     "ventas": 19,
      "con_valor": 0
     },
     "IFT": {
@@ -1170,7 +1298,7 @@
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 15,
+     "ventas": 19,
      "con_valor": 0
     },
     "IFT": {
@@ -1191,7 +1319,7 @@
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 15,
+     "ventas": 19,
      "con_valor": 0
     },
     "IFT": {
@@ -1212,7 +1340,7 @@
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 15,
+     "ventas": 19,
      "con_valor": 0
     },
     "IFT": {
@@ -1233,8 +1361,8 @@
      "con_valor": 82
     },
     "Empresarial": {
-     "ventas": 15,
-     "con_valor": 15
+     "ventas": 19,
+     "con_valor": 19
     },
     "IFT": {
      "ventas": 6,
@@ -1279,7 +1407,7 @@
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 15,
+     "ventas": 19,
      "con_valor": 0
     },
     "IFT": {
@@ -1300,7 +1428,7 @@
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 15,
+     "ventas": 19,
      "con_valor": 0
     },
     "IFT": {
@@ -1321,7 +1449,7 @@
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 15,
+     "ventas": 19,
      "con_valor": 0
     },
     "IFT": {
