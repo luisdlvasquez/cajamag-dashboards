@@ -1,5 +1,5 @@
 {
- "generado_utc": "2026-12-23 06:33 UTC",
+ "generado_utc": "2026-12-23 18:19 UTC",
  "rango": {
   "desde": "2026-12-01",
   "hasta": "2026-12-31",
@@ -19,8 +19,8 @@
    "etapa_contada": "CERRADO GANADO",
    "negocios_contados": 20,
    "otras_etapas_con_fecha_en_el_mes": {},
-   "valor_contado": 60782154.0,
-   "ingreso_bitrix_de_esos_negocios": 60782154.0
+   "valor_contado": 60857154.0,
+   "ingreso_bitrix_de_esos_negocios": 60857154.0
   },
   "4": {
    "tipo_venta": "IFT",
@@ -943,8 +943,8 @@
    },
    "Empresarial": {
     "negocios": 8,
-    "valor_contado": 30798000.0,
-    "ingreso_bitrix": 30798000.0
+    "valor_contado": 30873000.0,
+    "ingreso_bitrix": 30873000.0
    }
   },
   "Victoria Manjarres Jimenez": {

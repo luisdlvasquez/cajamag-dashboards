@@ -1,4 +1,4 @@
-# Cuadre de ventas 2026-12 (corrida 2026-12-23 06:33 UTC)
+# Cuadre de ventas 2026-12 (corrida 2026-12-23 18:19 UTC)
 
 Rango: 2026-12-01 a 2026-12-31. Se cuentan los negocios en la etapa ganada de cada pipeline de ventas con Fecha de facturacion dentro del rango.
 
@@ -20,7 +20,7 @@ Mismo archivo y mismo valor = casi seguro venta duplicada. Mismo archivo con val
 
 ## Totales contados por pipeline
 - Individual (pipeline 2, etapa CERRADO GANADO): 87 negocios, $73.163.311
-- Empresarial (pipeline 1, etapa CERRADO GANADO): 20 negocios, $60.782.154
+- Empresarial (pipeline 1, etapa CERRADO GANADO): 20 negocios, $60.857.154
 - IFT (pipeline 4, etapa CERRADO MATRICULARO): 6 negocios, $2.014.800
 
 ## Por asesor (valor contado vs Ingreso en Bitrix de esos mismos negocios)
@@ -30,7 +30,7 @@ Mismo archivo y mismo valor = casi seguro venta duplicada. Mismo archivo con val
 | Bienvenida Lopez Hurtado | Individual | 27 | $4.257.400 | $4.257.400 |
 | Eliana Del Socorro Atuesta Oñate | Individual | 1 | $45.516.411 | $45.516.411 |
 | Elicenith Carvajalino Del Toro | Individual | 4 | $1.640.700 | $1.640.700 |
-| Holman Marin Romero | Empresarial | 8 | $30.798.000 | $30.798.000 |
+| Holman Marin Romero | Empresarial | 8 | $30.873.000 | $30.873.000 |
 | Holman Marin Romero | Individual | 2 | $138.000 | $138.000 |
 | Karen Liseth Cantillo De la Cruz | Empresarial | 1 | $3.949.790 | $3.949.790 |
 | Karen Liseth Cantillo De la Cruz | Individual | 5 | $357.800 | $357.800 |
