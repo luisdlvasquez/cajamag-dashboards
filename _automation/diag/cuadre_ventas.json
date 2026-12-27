@@ -1,5 +1,5 @@
 {
- "generado_utc": "2026-12-27 06:29 UTC",
+ "generado_utc": "2026-12-27 17:40 UTC",
  "rango": {
   "desde": "2026-12-01",
   "hasta": "2026-12-31",
@@ -17,10 +17,10 @@
   "1": {
    "tipo_venta": "Empresarial",
    "etapa_contada": "CERRADO GANADO",
-   "negocios_contados": 20,
+   "negocios_contados": 21,
    "otras_etapas_con_fecha_en_el_mes": {},
-   "valor_contado": 60857154.0,
-   "ingreso_bitrix_de_esos_negocios": 60857154.0
+   "valor_contado": 63125464.0,
+   "ingreso_bitrix_de_esos_negocios": 63125464.0
   },
   "4": {
    "tipo_venta": "IFT",
@@ -857,19 +857,6 @@
    "ingreso": 2169085.0,
    "titulo": "ASOCIACION DE PADRES DE FAMILIA DE HOGARES COMUNITARIOS DE BIENESTAR KENNEDY (41073)",
    "motivo": "No esta en la etapa ganada"
-  },
-  {
-   "id": "41205",
-   "pipeline": "VENTA EMPRESARIAL",
-   "etapa": "IDENTIFICACIÓN NECESIDADES",
-   "asesor": "Karen Liseth Cantillo De la Cruz",
-   "fecha_facturacion": null,
-   "fecha_cierre": "2026-12-22",
-   "fecha_creacion": "2026-12-22",
-   "semantica": "P",
-   "ingreso": 2268310.0,
-   "titulo": "CONSTRUCTORA BELL LIMITADA (41205)",
-   "motivo": "No esta en la etapa ganada"
   }
  ],
  "por_asesor": {
@@ -899,9 +886,9 @@
     "ingreso_bitrix": 357800.0
    },
    "Empresarial": {
-    "negocios": 1,
-    "valor_contado": 3949790.0,
-    "ingreso_bitrix": 3949790.0
+    "negocios": 2,
+    "valor_contado": 6218100.0,
+    "ingreso_bitrix": 6218100.0
    }
   },
   "Maria Jose Garcia Guaman": {
@@ -1015,8 +1002,8 @@
      "con_valor": 36
     },
     "Empresarial": {
-     "ventas": 20,
-     "con_valor": 4
+     "ventas": 21,
+     "con_valor": 5
     },
     "IFT": {
      "ventas": 6,
@@ -1061,8 +1048,8 @@
      "con_valor": 49
     },
     "Empresarial": {
-     "ventas": 20,
-     "con_valor": 7
+     "ventas": 21,
+     "con_valor": 8
     },
     "IFT": {
      "ventas": 6,
@@ -1119,7 +1106,7 @@
      "con_valor": 27
     },
     "Empresarial": {
-     "ventas": 20,
+     "ventas": 21,
      "con_valor": 0
     },
     "IFT": {
@@ -1177,8 +1164,8 @@
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 20,
-     "con_valor": 4
+     "ventas": 21,
+     "con_valor": 5
     },
     "IFT": {
      "ventas": 6,
@@ -1201,6 +1188,10 @@
     {
      "crudo": "OFICINA ADMINISTRATIVA AERONAUTICA CIVIL",
      "texto": "OFICINA ADMINISTRATIVA AERONAUTICA CIVIL"
+    },
+    {
+     "crudo": "TEYUNA",
+     "texto": "TEYUNA"
     }
    ]
   },
@@ -1215,7 +1206,7 @@
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 20,
+     "ventas": 21,
      "con_valor": 3
     },
     "IFT": {
@@ -1261,8 +1252,8 @@
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 20,
-     "con_valor": 4
+     "ventas": 21,
+     "con_valor": 5
     },
     "IFT": {
      "ventas": 6,
@@ -1301,6 +1292,14 @@
       "downloadUrl": "/bitrix/components/bitrix/crm.deal.show/show_file.php?auth=&ownerId=41086&fieldName=UF_CRM_1698765695579&dynamic=Y&fileId=58791"
      },
      "texto": "{'id': 58791, 'showUrl': '/bitrix/components/bitrix/crm.deal.show/show_file.php?ownerId=41086&fieldName=UF_CRM_1698765695579&dynamic=Y&fileId=58791', 'downloadUrl': '/bitrix/components/bitrix/crm.deal.show/show_file.php?auth=&ownerId=41086&fieldName=UF_CRM_1698765695579&dynamic=Y&fileId=58791'}"
+    },
+    {
+     "crudo": {
+      "id": 59119,
+      "showUrl": "/bitrix/components/bitrix/crm.deal.show/show_file.php?ownerId=41205&fieldName=UF_CRM_1698765695579&dynamic=Y&fileId=59119",
+      "downloadUrl": "/bitrix/components/bitrix/crm.deal.show/show_file.php?auth=&ownerId=41205&fieldName=UF_CRM_1698765695579&dynamic=Y&fileId=59119"
+     },
+     "texto": "{'id': 59119, 'showUrl': '/bitrix/components/bitrix/crm.deal.show/show_file.php?ownerId=41205&fieldName=UF_CRM_1698765695579&dynamic=Y&fileId=59119', 'downloadUrl': '/bitrix/components/bitrix/crm.deal.show/show_file.php?auth=&ownerId=41205&fieldName=UF_CRM_1698765695579&dynamic=Y&fileId=59119'}"
     }
    ]
   },
@@ -1315,7 +1314,7 @@
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 20,
+     "ventas": 21,
      "con_valor": 0
     },
     "IFT": {
@@ -1336,7 +1335,7 @@
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 20,
+     "ventas": 21,
      "con_valor": 0
     },
     "IFT": {
@@ -1357,7 +1356,7 @@
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 20,
+     "ventas": 21,
      "con_valor": 0
     },
     "IFT": {
@@ -1378,7 +1377,7 @@
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 20,
+     "ventas": 21,
      "con_valor": 0
     },
     "IFT": {
@@ -1399,7 +1398,7 @@
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 20,
+     "ventas": 21,
      "con_valor": 0
     },
     "IFT": {
@@ -1420,7 +1419,7 @@
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 20,
+     "ventas": 21,
      "con_valor": 0
     },
     "IFT": {
@@ -1441,7 +1440,7 @@
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 20,
+     "ventas": 21,
      "con_valor": 0
     },
     "IFT": {
@@ -1462,7 +1461,7 @@
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 20,
+     "ventas": 21,
      "con_valor": 0
     },
     "IFT": {
@@ -1483,8 +1482,8 @@
      "con_valor": 89
     },
     "Empresarial": {
-     "ventas": 20,
-     "con_valor": 20
+     "ventas": 21,
+     "con_valor": 21
     },
     "IFT": {
      "ventas": 6,
@@ -1529,7 +1528,7 @@
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 20,
+     "ventas": 21,
      "con_valor": 0
     },
     "IFT": {
@@ -1550,7 +1549,7 @@
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 20,
+     "ventas": 21,
      "con_valor": 0
     },
     "IFT": {
@@ -1571,7 +1570,7 @@
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 20,
+     "ventas": 21,
      "con_valor": 0
     },
     "IFT": {
