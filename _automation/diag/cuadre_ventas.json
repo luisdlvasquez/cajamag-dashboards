@@ -1,5 +1,5 @@
 {
- "generado_utc": "2026-12-28 21:48 UTC",
+ "generado_utc": "2026-12-29 04:31 UTC",
  "rango": {
   "desde": "2026-12-01",
   "hasta": "2026-12-31",
@@ -9,18 +9,18 @@
   "2": {
    "tipo_venta": "Individual",
    "etapa_contada": "CERRADO GANADO",
-   "negocios_contados": 92,
+   "negocios_contados": 93,
    "otras_etapas_con_fecha_en_el_mes": {},
-   "valor_contado": 73407310.79,
-   "ingreso_bitrix_de_esos_negocios": 73407310.79
+   "valor_contado": 76763967.79,
+   "ingreso_bitrix_de_esos_negocios": 76763967.79
   },
   "1": {
    "tipo_venta": "Empresarial",
    "etapa_contada": "CERRADO GANADO",
-   "negocios_contados": 23,
+   "negocios_contados": 24,
    "otras_etapas_con_fecha_en_el_mes": {},
-   "valor_contado": 65776864.0,
-   "ingreso_bitrix_de_esos_negocios": 65776864.0
+   "valor_contado": 66001364.0,
+   "ingreso_bitrix_de_esos_negocios": 66001364.0
   },
   "4": {
    "tipo_venta": "IFT",
@@ -905,9 +905,9 @@
     "ingreso_bitrix": 4257400.0
    },
    "Empresarial": {
-    "negocios": 5,
-    "valor_contado": 12336800.0,
-    "ingreso_bitrix": 12336800.0
+    "negocios": 6,
+    "valor_contado": 12561300.0,
+    "ingreso_bitrix": 12561300.0
    }
   },
   "Martha Lorena Celedon de la Rosa": {
@@ -960,9 +960,9 @@
   },
   "Elicenith Carvajalino Del Toro": {
    "Individual": {
-    "negocios": 7,
-    "valor_contado": 1754700.0,
-    "ingreso_bitrix": 1754700.0
+    "negocios": 8,
+    "valor_contado": 5111357.0,
+    "ingreso_bitrix": 5111357.0
    }
   }
  },
@@ -998,12 +998,12 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 92,
+     "ventas": 93,
      "con_valor": 37
     },
     "Empresarial": {
-     "ventas": 23,
-     "con_valor": 5
+     "ventas": 24,
+     "con_valor": 6
     },
     "IFT": {
      "ventas": 6,
@@ -1044,12 +1044,12 @@
    "opciones_en_lista": 18,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 92,
-     "con_valor": 52
+     "ventas": 93,
+     "con_valor": 53
     },
     "Empresarial": {
-     "ventas": 23,
-     "con_valor": 8
+     "ventas": 24,
+     "con_valor": 9
     },
     "IFT": {
      "ventas": 6,
@@ -1102,11 +1102,11 @@
    "opciones_en_lista": 28,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 92,
+     "ventas": 93,
      "con_valor": 27
     },
     "Empresarial": {
-     "ventas": 23,
+     "ventas": 24,
      "con_valor": 0
     },
     "IFT": {
@@ -1160,12 +1160,12 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 92,
+     "ventas": 93,
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 23,
-     "con_valor": 5
+     "ventas": 24,
+     "con_valor": 6
     },
     "IFT": {
      "ventas": 6,
@@ -1192,6 +1192,10 @@
     {
      "crudo": "TEYUNA",
      "texto": "TEYUNA"
+    },
+    {
+     "crudo": "VACUNACION CAJAMAG",
+     "texto": "VACUNACION CAJAMAG"
     }
    ]
   },
@@ -1202,11 +1206,11 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 92,
+     "ventas": 93,
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 23,
+     "ventas": 24,
      "con_valor": 3
     },
     "IFT": {
@@ -1248,11 +1252,11 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 92,
+     "ventas": 93,
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 23,
+     "ventas": 24,
      "con_valor": 5
     },
     "IFT": {
@@ -1310,11 +1314,11 @@
    "opciones_en_lista": 7,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 92,
+     "ventas": 93,
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 23,
+     "ventas": 24,
      "con_valor": 0
     },
     "IFT": {
@@ -1331,11 +1335,11 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 92,
+     "ventas": 93,
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 23,
+     "ventas": 24,
      "con_valor": 0
     },
     "IFT": {
@@ -1352,11 +1356,11 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 92,
+     "ventas": 93,
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 23,
+     "ventas": 24,
      "con_valor": 0
     },
     "IFT": {
@@ -1373,11 +1377,11 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 92,
+     "ventas": 93,
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 23,
+     "ventas": 24,
      "con_valor": 0
     },
     "IFT": {
@@ -1394,11 +1398,11 @@
    "opciones_en_lista": 13,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 92,
+     "ventas": 93,
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 23,
+     "ventas": 24,
      "con_valor": 0
     },
     "IFT": {
@@ -1415,11 +1419,11 @@
    "opciones_en_lista": 2,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 92,
+     "ventas": 93,
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 23,
+     "ventas": 24,
      "con_valor": 0
     },
     "IFT": {
@@ -1436,11 +1440,11 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 92,
+     "ventas": 93,
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 23,
+     "ventas": 24,
      "con_valor": 0
     },
     "IFT": {
@@ -1457,11 +1461,11 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 92,
+     "ventas": 93,
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 23,
+     "ventas": 24,
      "con_valor": 0
     },
     "IFT": {
@@ -1478,12 +1482,12 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 92,
-     "con_valor": 92
+     "ventas": 93,
+     "con_valor": 93
     },
     "Empresarial": {
-     "ventas": 23,
-     "con_valor": 23
+     "ventas": 24,
+     "con_valor": 24
     },
     "IFT": {
      "ventas": 6,
@@ -1524,11 +1528,11 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 92,
+     "ventas": 93,
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 23,
+     "ventas": 24,
      "con_valor": 0
     },
     "IFT": {
@@ -1545,11 +1549,11 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 92,
+     "ventas": 93,
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 23,
+     "ventas": 24,
      "con_valor": 0
     },
     "IFT": {
@@ -1566,11 +1570,11 @@
    "opciones_en_lista": 0,
    "por_tipo_venta": {
     "Individual": {
-     "ventas": 92,
+     "ventas": 93,
      "con_valor": 0
     },
     "Empresarial": {
-     "ventas": 23,
+     "ventas": 24,
      "con_valor": 0
     },
     "IFT": {
