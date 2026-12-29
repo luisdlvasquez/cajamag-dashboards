@@ -1,4 +1,4 @@
-# Cuadre de ventas 2026-12 (corrida 2026-12-29 07:43 UTC)
+# Cuadre de ventas 2026-12 (corrida 2026-12-29 19:11 UTC)
 
 Rango: 2026-12-01 a 2026-12-31. Se cuentan los negocios en la etapa ganada de cada pipeline de ventas con Fecha de facturacion dentro del rango.
 
@@ -14,21 +14,24 @@ Posibles ventas no contadas, por asesor (revisar con Operaciones):
 - Martha Cabrera Montes: $1.635.100
 - Oriana Yadith Felizzola Ortega: $16.200
 
-## El mismo soporte de pago en mas de un negocio: 1 casos (0 con el mismo valor)
+## El mismo soporte de pago en mas de un negocio: 3 casos (0 con el mismo valor)
 Mismo archivo y mismo valor = casi seguro venta duplicada. Mismo archivo con valores distintos suele ser un solo pago para varias compras.
+- #31557 Bienvenida Lopez Hurtado $6.988.100 (2026-12-17); #41428 Bienvenida Lopez Hurtado $10.494.200 (2026-12-17); #41429 Bienvenida Lopez Hurtado $6.610.700 (2026-12-17)
+- #31557 Bienvenida Lopez Hurtado $6.988.100 (2026-12-17); #41428 Bienvenida Lopez Hurtado $10.494.200 (2026-12-17); #41429 Bienvenida Lopez Hurtado $6.610.700 (2026-12-17); #41430 Bienvenida Lopez Hurtado $2.697.200 (2026-12-29)
 - #41079 Bienvenida Lopez Hurtado $1.765.000 (2026-12-11); #41083 Bienvenida Lopez Hurtado $1.041.000 (2026-12-11); #41086 Bienvenida Lopez Hurtado $388.000 (2026-12-14); #41156 Bienvenida Lopez Hurtado $8.015.800 (2026-12-17)
 
 ## Totales contados por pipeline
-- Individual (pipeline 2, etapa CERRADO GANADO): 93 negocios, $76.763.968
-- Empresarial (pipeline 1, etapa CERRADO GANADO): 24 negocios, $66.001.364
+- Individual (pipeline 2, etapa CERRADO GANADO): 94 negocios, $77.530.157
+- Empresarial (pipeline 1, etapa CERRADO GANADO): 29 negocios, $93.479.064
 - IFT (pipeline 4, etapa CERRADO MATRICULARO): 6 negocios, $2.014.800
 
 ## Por asesor (valor contado vs Ingreso en Bitrix de esos mismos negocios)
 | Asesor | Tipo | Negocios | Contado | Ingreso Bitrix |
 |---|---|---:|---:|---:|
-| Bienvenida Lopez Hurtado | Empresarial | 6 | $12.561.300 | $12.561.300 |
-| Bienvenida Lopez Hurtado | Individual | 27 | $4.257.400 | $4.257.400 |
-| Eliana Del Socorro Atuesta Oñate | Individual | 1 | $45.516.411 | $45.516.411 |
+| Bienvenida Lopez Hurtado | Empresarial | 10 | $39.351.500 | $39.351.500 |
+| Bienvenida Lopez Hurtado | Individual | 26 | $2.096.800 | $2.096.800 |
+| Eliana Del Socorro Atuesta Oñate | Individual | 1 | $45.658.200 | $45.658.200 |
+| Elicenith Carvajalino Del Toro | Empresarial | 1 | $687.500 | $687.500 |
 | Elicenith Carvajalino Del Toro | Individual | 8 | $5.111.357 | $5.111.357 |
 | Holman Marin Romero | Empresarial | 8 | $30.873.000 | $30.873.000 |
 | Holman Marin Romero | Individual | 2 | $138.000 | $138.000 |
@@ -37,7 +40,7 @@ Mismo archivo y mismo valor = casi seguro venta duplicada. Mismo archivo con val
 | Maria Jose Garcia Guaman | Individual | 29 | $15.128.500 | $15.128.500 |
 | Martha Cabrera Montes | Individual | 5 | $316.800 | $316.800 |
 | Martha Lorena Celedon de la Rosa | Empresarial | 4 | $5.645.800 | $5.645.800 |
-| Martha Lorena Celedon de la Rosa | Individual | 2 | $156.200 | $156.200 |
+| Martha Lorena Celedon de la Rosa | Individual | 4 | $2.941.200 | $2.941.200 |
 | Oriana Yadith Felizzola Ortega | Empresarial | 3 | $4.583.264 | $4.583.264 |
 | Oriana Yadith Felizzola Ortega | Individual | 7 | $3.331.600 | $3.331.600 |
 | Victoria Manjarres Jimenez | Empresarial | 1 | $6.700.000 | $6.700.000 |
@@ -133,45 +136,45 @@ Ninguno.
 | 30843 | Maria Jose Garcia Guaman | VENTA INDIVIDUAL | CERRADO GANADO | 2026-09-01 | 2026-09-01 | 2026-09-01 | $7.092.700 | Revision puntual [cat 2, stage C2:WON, fact. cruda '2026-08-31T19:00:00-05:00'] |
 
 ## Campos de servicio en Bitrix (cuantas ventas contadas los traen llenos)
-- Fecha de prestación del servicio (UF_CRM_1679953828661, tipo date, multiple=False, 0 opciones): Individual: 37/93, Empresarial: 6/24, IFT: 0/6
+- Fecha de prestación del servicio (UF_CRM_1679953828661, tipo date, multiple=False, 0 opciones): Individual: 37/94, Empresarial: 7/29, IFT: 0/6
     - crudo '2026-06-28T19:00:00-05:00' -> '2026-06-28T19:00:00-05:00'
     - crudo '2026-11-30T19:00:00-05:00' -> '2026-11-30T19:00:00-05:00'
     - crudo '2026-11-30T19:00:00-05:00' -> '2026-11-30T19:00:00-05:00'
-- Servicios a utilizar (UF_CRM_1681146110054, tipo enumeration, multiple=True, 18 opciones): Individual: 53/93, Empresarial: 9/24, IFT: 0/6
+- Servicios a utilizar (UF_CRM_1681146110054, tipo enumeration, multiple=True, 18 opciones): Individual: 53/94, Empresarial: 12/29, IFT: 0/6
     - crudo [97] -> 'Recreación'
     - crudo [102] -> 'Turismo Social'
     - crudo [97] -> 'Recreación'
-- Servicios a cotizar (UF_CRM_1681146530307, tipo enumeration, multiple=True, 28 opciones): Individual: 27/93, Empresarial: 0/24, IFT: 0/6
+- Servicios a cotizar (UF_CRM_1681146530307, tipo enumeration, multiple=True, 28 opciones): Individual: 26/94, Empresarial: 0/29, IFT: 0/6
     - crudo [8506] -> 'RECREACION. STA MTA'
     - crudo [8511] -> 'DEPORTES STA MTA'
     - crudo [8506] -> 'RECREACION. STA MTA'
-- Lugar de prestación del servicio (UF_CRM_1681147127230, tipo string, multiple=False, 0 opciones): Individual: 0/93, Empresarial: 6/24, IFT: 0/6
+- Lugar de prestación del servicio (UF_CRM_1681147127230, tipo string, multiple=False, 0 opciones): Individual: 0/94, Empresarial: 7/29, IFT: 0/6
+    - crudo 'CABAÑAS DE AERONAUTICA' -> 'CABAÑAS DE AERONAUTICA'
     - crudo 'TEYUNA' -> 'TEYUNA'
     - crudo 'ZONA RESTRIGIDA BOMBERO AEROCIVIL' -> 'ZONA RESTRIGIDA BOMBERO AEROCIVIL'
-    - crudo 'OFICINA ADMINISTRATIVA AERONAUTICA CIVIL' -> 'OFICINA ADMINISTRATIVA AERONAUTICA CIVIL'
-- Orden de servicio (UF_CRM_1681148244917, tipo file, multiple=False, 0 opciones): Individual: 0/93, Empresarial: 3/24, IFT: 0/6
+- Orden de servicio (UF_CRM_1681148244917, tipo file, multiple=False, 0 opciones): Individual: 0/94, Empresarial: 3/29, IFT: 0/6
     - crudo {'id': 58783, 'showUrl': '/bitrix/components/bitrix/crm.deal.show/show_file.php?ownerId=41079&fieldName=UF_CRM_1681148244917&dynamic=Y&fileId=58783', 'downloadUrl': '/bitrix/components/bitrix/crm.deal.show/show_file.php?auth=&ownerId=41079&fieldName=UF_CRM_1681148244917&dynamic=Y&fileId=58783'} -> "{'id': 58783, 'showUrl': '/bitrix/components/bitrix/crm.deal.show/show_file.php?ownerId=41079&fieldName=UF_CRM_1681148244917&dynamic=Y&fileId=58783', 'downloadUrl': '/bitrix/components/bitrix/crm.deal.show/show_file.php?auth=&ownerId=41079&fieldName=UF_CRM_1681148244917&dynamic=Y&fileId=58783'}"
     - crudo {'id': 58785, 'showUrl': '/bitrix/components/bitrix/crm.deal.show/show_file.php?ownerId=41083&fieldName=UF_CRM_1681148244917&dynamic=Y&fileId=58785', 'downloadUrl': '/bitrix/components/bitrix/crm.deal.show/show_file.php?auth=&ownerId=41083&fieldName=UF_CRM_1681148244917&dynamic=Y&fileId=58785'} -> "{'id': 58785, 'showUrl': '/bitrix/components/bitrix/crm.deal.show/show_file.php?ownerId=41083&fieldName=UF_CRM_1681148244917&dynamic=Y&fileId=58785', 'downloadUrl': '/bitrix/components/bitrix/crm.deal.show/show_file.php?auth=&ownerId=41083&fieldName=UF_CRM_1681148244917&dynamic=Y&fileId=58785'}"
     - crudo {'id': 58792, 'showUrl': '/bitrix/components/bitrix/crm.deal.show/show_file.php?ownerId=41086&fieldName=UF_CRM_1681148244917&dynamic=Y&fileId=58792', 'downloadUrl': '/bitrix/components/bitrix/crm.deal.show/show_file.php?auth=&ownerId=41086&fieldName=UF_CRM_1681148244917&dynamic=Y&fileId=58792'} -> "{'id': 58792, 'showUrl': '/bitrix/components/bitrix/crm.deal.show/show_file.php?ownerId=41086&fieldName=UF_CRM_1681148244917&dynamic=Y&fileId=58792', 'downloadUrl': '/bitrix/components/bitrix/crm.deal.show/show_file.php?auth=&ownerId=41086&fieldName=UF_CRM_1681148244917&dynamic=Y&fileId=58792'}"
-- Cotización servicio (UF_CRM_1698765695579, tipo file, multiple=False, 0 opciones): Individual: 0/93, Empresarial: 5/24, IFT: 0/6
+- Cotización servicio (UF_CRM_1698765695579, tipo file, multiple=False, 0 opciones): Individual: 0/94, Empresarial: 6/29, IFT: 0/6
     - crudo {'id': 58564, 'showUrl': '/bitrix/components/bitrix/crm.deal.show/show_file.php?ownerId=40904&fieldName=UF_CRM_1698765695579&dynamic=Y&fileId=58564', 'downloadUrl': '/bitrix/components/bitrix/crm.deal.show/show_file.php?auth=&ownerId=40904&fieldName=UF_CRM_1698765695579&dynamic=Y&fileId=58564'} -> "{'id': 58564, 'showUrl': '/bitrix/components/bitrix/crm.deal.show/show_file.php?ownerId=40904&fieldName=UF_CRM_1698765695579&dynamic=Y&fileId=58564', 'downloadUrl': '/bitrix/components/bitrix/crm.deal.show/show_file.php?auth=&ownerId=40904&fieldName=UF_CRM_1698765695579&dynamic=Y&fileId=58564'}"
     - crudo {'id': 58776, 'showUrl': '/bitrix/components/bitrix/crm.deal.show/show_file.php?ownerId=41079&fieldName=UF_CRM_1698765695579&dynamic=Y&fileId=58776', 'downloadUrl': '/bitrix/components/bitrix/crm.deal.show/show_file.php?auth=&ownerId=41079&fieldName=UF_CRM_1698765695579&dynamic=Y&fileId=58776'} -> "{'id': 58776, 'showUrl': '/bitrix/components/bitrix/crm.deal.show/show_file.php?ownerId=41079&fieldName=UF_CRM_1698765695579&dynamic=Y&fileId=58776', 'downloadUrl': '/bitrix/components/bitrix/crm.deal.show/show_file.php?auth=&ownerId=41079&fieldName=UF_CRM_1698765695579&dynamic=Y&fileId=58776'}"
     - crudo {'id': 58784, 'showUrl': '/bitrix/components/bitrix/crm.deal.show/show_file.php?ownerId=41083&fieldName=UF_CRM_1698765695579&dynamic=Y&fileId=58784', 'downloadUrl': '/bitrix/components/bitrix/crm.deal.show/show_file.php?auth=&ownerId=41083&fieldName=UF_CRM_1698765695579&dynamic=Y&fileId=58784'} -> "{'id': 58784, 'showUrl': '/bitrix/components/bitrix/crm.deal.show/show_file.php?ownerId=41083&fieldName=UF_CRM_1698765695579&dynamic=Y&fileId=58784', 'downloadUrl': '/bitrix/components/bitrix/crm.deal.show/show_file.php?auth=&ownerId=41083&fieldName=UF_CRM_1698765695579&dynamic=Y&fileId=58784'}"
-- Servicios (UF_CRM_1743799505479, tipo enumeration, multiple=True, 7 opciones): Individual: 0/93, Empresarial: 0/24, IFT: 0/6
-- Presentación portafolio de servicios (UF_CRM_1746571632920, tipo double, multiple=False, 0 opciones): Individual: 0/93, Empresarial: 0/24, IFT: 0/6
-- Feria de servicios (UF_CRM_1746571663870, tipo double, multiple=False, 0 opciones): Individual: 0/93, Empresarial: 0/24, IFT: 0/6
-- Charla de servicios (UF_CRM_1746571681662, tipo double, multiple=False, 0 opciones): Individual: 0/93, Empresarial: 0/24, IFT: 0/6
-- Servicio o área solicitante (UF_CRM_68B71BBA2BFC7, tipo enumeration, multiple=False, 13 opciones): Individual: 0/93, Empresarial: 0/24, IFT: 0/6
-- En cumplimiento de la Ley 1581 de 2012, autorizo que la información suministrada sea utilizada por Cajamag para realizar inscripción a su Agencia de Empleo y promoción de los servicios y actividades de la Caja.                                  (UF_CRM_1757437583566, tipo enumeration, multiple=False, 2 opciones): Individual: 0/93, Empresarial: 0/24, IFT: 0/6
-- Fecha orden de servicio (UF_CRM_1759868249553, tipo date, multiple=False, 0 opciones): Individual: 0/93, Empresarial: 0/24, IFT: 0/6
-- Orden de Servicio (UF_CRM_1759868270967, tipo file, multiple=False, 0 opciones): Individual: 0/93, Empresarial: 0/24, IFT: 0/6
-- Aprobación Servicios Sociales (P) (UF_CRM_1774136849, tipo boolean, multiple=False, 0 opciones): Individual: 93/93, Empresarial: 24/24, IFT: 6/6
+- Servicios (UF_CRM_1743799505479, tipo enumeration, multiple=True, 7 opciones): Individual: 0/94, Empresarial: 0/29, IFT: 0/6
+- Presentación portafolio de servicios (UF_CRM_1746571632920, tipo double, multiple=False, 0 opciones): Individual: 0/94, Empresarial: 0/29, IFT: 0/6
+- Feria de servicios (UF_CRM_1746571663870, tipo double, multiple=False, 0 opciones): Individual: 0/94, Empresarial: 0/29, IFT: 0/6
+- Charla de servicios (UF_CRM_1746571681662, tipo double, multiple=False, 0 opciones): Individual: 0/94, Empresarial: 0/29, IFT: 0/6
+- Servicio o área solicitante (UF_CRM_68B71BBA2BFC7, tipo enumeration, multiple=False, 13 opciones): Individual: 0/94, Empresarial: 0/29, IFT: 0/6
+- En cumplimiento de la Ley 1581 de 2012, autorizo que la información suministrada sea utilizada por Cajamag para realizar inscripción a su Agencia de Empleo y promoción de los servicios y actividades de la Caja.                                  (UF_CRM_1757437583566, tipo enumeration, multiple=False, 2 opciones): Individual: 0/94, Empresarial: 0/29, IFT: 0/6
+- Fecha orden de servicio (UF_CRM_1759868249553, tipo date, multiple=False, 0 opciones): Individual: 0/94, Empresarial: 0/29, IFT: 0/6
+- Orden de Servicio (UF_CRM_1759868270967, tipo file, multiple=False, 0 opciones): Individual: 0/94, Empresarial: 0/29, IFT: 0/6
+- Aprobación Servicios Sociales (P) (UF_CRM_1774136849, tipo boolean, multiple=False, 0 opciones): Individual: 94/94, Empresarial: 29/29, IFT: 6/6
     - crudo '0' -> '0'
     - crudo '0' -> '0'
     - crudo '0' -> '0'
-- Fecha sugerida por el servicio para iniciar la promoción (p) (UF_CRM_1775067706043, tipo date, multiple=False, 0 opciones): Individual: 0/93, Empresarial: 0/24, IFT: 0/6
-- Fecha de visto bueno del servicio (p) (UF_CRM_1776784114702, tipo date, multiple=False, 0 opciones): Individual: 0/93, Empresarial: 0/24, IFT: 0/6
-- Fecha sugerida por el servicio para iniciar promoción  (UF_CRM_1783756151828, tipo date, multiple=False, 0 opciones): Individual: 0/93, Empresarial: 0/24, IFT: 0/6
+- Fecha sugerida por el servicio para iniciar la promoción (p) (UF_CRM_1775067706043, tipo date, multiple=False, 0 opciones): Individual: 0/94, Empresarial: 0/29, IFT: 0/6
+- Fecha de visto bueno del servicio (p) (UF_CRM_1776784114702, tipo date, multiple=False, 0 opciones): Individual: 0/94, Empresarial: 0/29, IFT: 0/6
+- Fecha sugerida por el servicio para iniciar promoción  (UF_CRM_1783756151828, tipo date, multiple=False, 0 opciones): Individual: 0/94, Empresarial: 0/29, IFT: 0/6
 
 ## Ventas contadas por seccion del catalogo de productos de Bitrix
 Sin datos (las lineas no traen producto del catalogo).
