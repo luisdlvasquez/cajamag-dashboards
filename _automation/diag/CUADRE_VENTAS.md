@@ -1,4 +1,4 @@
-# Cuadre de ventas 2027-01 (corrida 2027-01-02 01:01 UTC)
+# Cuadre de ventas 2027-01 (corrida 2027-01-02 07:04 UTC)
 
 Rango: 2027-01-01 a 2027-01-31. Se cuentan los negocios en la etapa ganada de cada pipeline de ventas con Fecha de facturacion dentro del rango.
 
